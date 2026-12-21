@@ -1,6 +1,16 @@
 [
  {
   "date": "2026-12-21",
+  "version": "2.2",
+  "changes": [
+   "AI tools directory with 272 tools, services, models, courses and certifications",
+   "Search, category, pricing, type, stage and role filters, sorted by popularity",
+   "A page for every tool with links, licence, GitHub stars, alternatives, roles and where it fits in the stack",
+   "GitHub links, licences and stars checked through the GitHub API"
+  ]
+ },
+ {
+  "date": "2026-12-21",
   "version": "2.1",
   "changes": [
    "Content moved into data files with one master technology catalog",

@@ -9,9 +9,11 @@ An interactive guide to the AI engineering tech stack, from first line of code t
 A static site served by GitHub Pages. Content and code are kept apart:
 
 ```
-index.html          page structure and section headings
+index.html          the stack guide
+tools.html          the AI tools directory (a tool's page is tools.html#tool-<id>)
 css/site.css        look and layout
-js/app.js           loads the data and renders every section
+js/app.js           loads the data and renders the guide
+js/directory.js     renders the directory and tool pages
 data/               all content, one JSON file per subject
   technologies.json   master catalog: every tool and technique, with licence, hosting, cost and readiness where classified
   categories.json     the 56 categories in 9 learning stages

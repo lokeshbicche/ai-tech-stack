@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Tools Directory · AI Tech Stack</title>
+<meta name="description" content="A searchable directory of AI tools, frameworks, models, cloud services, courses and certifications, with pricing, licences, GitHub stars and where each fits in the AI tech stack.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<main>
+<p class="crumbs"><a href="index.html">AI Tech Stack guide</a> <span>›</span> <a href="#top" id="crumbdir">Tools directory</a></p>
+<div id="dirview">
+<h1 id="top">AI tools directory</h1>
+<p class="lead">Every tool, framework, model, cloud service, course and certification from the AI Tech Stack guide in one place. Search, filter by what you need, and open any tool to see pricing, licence, alternatives and where it fits in the stack.</p>
+<div class="read" id="dread"></div>
+<div class="tools"><input type="search" id="dq" placeholder="Search tools, e.g. vector database, voice, LangGraph" aria-label="Search the directory"></div>
+<nav class="dcats" id="dcats" aria-label="Categories"></nav>
+<div class="filters"><label>Pricing<select id="dp" class="btn"></select></label><label>Type<select id="dk" class="btn"></select></label><label>Learning stage<select id="ds" class="btn"></select></label><label>Used by role<select id="dr" class="btn"></select></label><label>Sort<select id="dsort" class="btn"><option value="pop">Most popular</option><option value="az">A to Z</option><option value="men">Most mentioned in the guide</option></select></label></div>
+<div class="tools"><p class="sum" id="dsum" aria-live="polite"></p><button class="btn" id="dreset" type="button">Clear filters</button></div>
+<section class="dgrid" id="dgrid" aria-label="Tools"></section>
+<p class="note">Popularity uses GitHub stars where a tool is open source, then how often the guide mentions it. Descriptions are our own. Pricing, licences and links were checked on 21 December 2026; GitHub data comes from the GitHub API on the same day. Confirm details on each tool's site before you buy.</p>
+</div>
+<article id="detail" hidden></article>
+</main>
+<script src="js/directory.js"></script>
+</body>
+</html>

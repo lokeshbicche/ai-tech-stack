@@ -9,7 +9,16 @@
   "cost": "How you pay",
   "readiness": "High, Medium or Early: see methodology on the page",
   "verified": "Date classification was last checked",
-  "aliases": "Other names used for it on the page"
+  "aliases": "Other names used for it on the page",
+  "kind": "tool, library, service, model, standard, course, book or certification",
+  "directory": "Category in the tools directory",
+  "pricing": "Free, Open source, Freemium, Paid or Usage-based",
+  "description": "One-line summary",
+  "website": "Official site",
+  "github": "Source repository, checked on GitHub",
+  "stars": "GitHub stars when checked",
+  "lastCommit": "Date of the latest push when checked",
+  "archived": "True if the GitHub repository is archived"
  },
  "items": [
   {
@@ -220,7 +229,17 @@
    ],
    "categories": [
     "api-development"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Agent infrastructure",
+   "pricing": "Open source",
+   "description": "Fast Python web framework for building typed APIs",
+   "website": "https://fastapi.tiangolo.com",
+   "github": "https://github.com/fastapi/fastapi",
+   "stars": 105609,
+   "lastCommit": "2026-12-21",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "pydantic",
@@ -230,7 +249,17 @@
    ],
    "categories": [
     "api-development"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Agent infrastructure",
+   "pricing": "Open source",
+   "description": "Data validation with Python type hints; the backbone of structured LLM output",
+   "website": "https://docs.pydantic.dev",
+   "github": "https://github.com/pydantic/pydantic",
+   "stars": 30015,
+   "lastCommit": "2026-12-18",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "dependency-injection",
@@ -300,7 +329,13 @@
    ],
    "categories": [
     "cloud-fundamentals-and-networking"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Cloud and GPUs",
+   "pricing": "Usage-based",
+   "description": "Virtual servers on AWS, including GPU instances",
+   "website": "https://aws.amazon.com/ec2/",
+   "verified": "2026-12-21"
   },
   {
    "id": "s3",
@@ -398,7 +433,13 @@
    ],
    "categories": [
     "cloud-fundamentals-and-networking"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Cloud and GPUs",
+   "pricing": "Free",
+   "description": "Spending alerts and budgets for an AWS account",
+   "website": "https://aws.amazon.com/aws-cost-management/aws-budgets/",
+   "verified": "2026-12-21"
   },
   {
    "id": "gcp-cloud-run",
@@ -408,7 +449,13 @@
    ],
    "categories": [
     "cloud-fundamentals-and-networking"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Cloud and GPUs",
+   "pricing": "Usage-based",
+   "description": "Run containers on Google Cloud without managing servers",
+   "website": "https://cloud.google.com/run",
+   "verified": "2026-12-21"
   },
   {
    "id": "azure",
@@ -418,7 +465,13 @@
    ],
    "categories": [
     "cloud-fundamentals-and-networking"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Cloud and GPUs",
+   "pricing": "Usage-based",
+   "description": "Microsoft's cloud platform",
+   "website": "https://azure.microsoft.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "neoclouds-coreweave-lambda-nebius",
@@ -450,7 +503,13 @@
    "categories": [
     "hosted-model-apis",
     "ai-applications"
-   ]
+   ],
+   "kind": "model",
+   "directory": "Models and APIs",
+   "pricing": "Freemium",
+   "description": "Anthropic's family of AI models, available in apps and through an API",
+   "website": "https://claude.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "openai",
@@ -460,7 +519,13 @@
    ],
    "categories": [
     "hosted-model-apis"
-   ]
+   ],
+   "kind": "model",
+   "directory": "Models and APIs",
+   "pricing": "Usage-based",
+   "description": "OpenAI's GPT models through an API",
+   "website": "https://platform.openai.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "gemini",
@@ -470,7 +535,13 @@
    ],
    "categories": [
     "hosted-model-apis"
-   ]
+   ],
+   "kind": "model",
+   "directory": "Models and APIs",
+   "pricing": "Freemium",
+   "description": "Google's multimodal model family through the Gemini API",
+   "website": "https://ai.google.dev",
+   "verified": "2026-12-21"
   },
   {
    "id": "mistral",
@@ -480,7 +551,13 @@
    ],
    "categories": [
     "hosted-model-apis"
-   ]
+   ],
+   "kind": "model",
+   "directory": "Models and APIs",
+   "pricing": "Usage-based",
+   "description": "European model provider with API and open-weight models",
+   "website": "https://mistral.ai",
+   "verified": "2026-12-21"
   },
   {
    "id": "groq",
@@ -492,7 +569,13 @@
    "categories": [
     "hosted-model-apis",
     "neoclouds-ai-first-gpu-clouds"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Models and APIs",
+   "pricing": "Usage-based",
+   "description": "Very fast inference for open models on custom chips",
+   "website": "https://groq.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "sarvam-ai",
@@ -504,7 +587,13 @@
    "categories": [
     "hosted-model-apis",
     "voice-ai"
-   ]
+   ],
+   "kind": "model",
+   "directory": "Models and APIs",
+   "pricing": "Usage-based",
+   "description": "Indian-language speech and text models",
+   "website": "https://www.sarvam.ai",
+   "verified": "2026-12-21"
   },
   {
    "id": "llama",
@@ -514,7 +603,16 @@
    ],
    "categories": [
     "open-and-small-models"
-   ]
+   ],
+   "kind": "model",
+   "directory": "Models and APIs",
+   "pricing": "Free",
+   "description": "Meta's open-weight model family",
+   "website": "https://www.llama.com",
+   "github": "https://github.com/meta-llama/llama-models",
+   "stars": 7746,
+   "lastCommit": "2026-02-11",
+   "verified": "2026-12-21"
   },
   {
    "id": "qwen",
@@ -524,7 +622,16 @@
    ],
    "categories": [
     "open-and-small-models"
-   ]
+   ],
+   "kind": "model",
+   "directory": "Models and APIs",
+   "pricing": "Free",
+   "description": "Alibaba's open-weight model family",
+   "website": "https://qwenlm.github.io",
+   "github": "https://github.com/QwenLM/Qwen3",
+   "stars": 27833,
+   "lastCommit": "2026-01-09",
+   "verified": "2026-12-21"
   },
   {
    "id": "deepseek",
@@ -534,7 +641,17 @@
    ],
    "categories": [
     "open-and-small-models"
-   ]
+   ],
+   "kind": "model",
+   "directory": "Models and APIs",
+   "pricing": "Freemium",
+   "description": "Open-weight models with a low-cost API",
+   "website": "https://www.deepseek.com",
+   "github": "https://github.com/deepseek-ai/DeepSeek-V3",
+   "stars": 105049,
+   "lastCommit": "2025-08-28",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "gemma",
@@ -544,7 +661,13 @@
    ],
    "categories": [
     "open-and-small-models"
-   ]
+   ],
+   "kind": "model",
+   "directory": "Models and APIs",
+   "pricing": "Free",
+   "description": "Google's small open-weight models",
+   "website": "https://ai.google.dev/gemma",
+   "verified": "2026-12-21"
   },
   {
    "id": "phi",
@@ -554,7 +677,13 @@
    ],
    "categories": [
     "open-and-small-models"
-   ]
+   ],
+   "kind": "model",
+   "directory": "Models and APIs",
+   "pricing": "Free",
+   "description": "Microsoft's small language models",
+   "website": "https://azure.microsoft.com/products/phi",
+   "verified": "2026-12-21"
   },
   {
    "id": "mistral-open-weights",
@@ -824,7 +953,17 @@
    ],
    "categories": [
     "ai-native-sdlc-and-specs"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Coding agents",
+   "pricing": "Open source",
+   "description": "Toolkit for spec-driven development with coding agents",
+   "website": "https://github.com/github/spec-kit",
+   "github": "https://github.com/github/spec-kit",
+   "stars": 156454,
+   "lastCommit": "2026-12-17",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "kiro-specs",
@@ -844,7 +983,17 @@
    ],
    "categories": [
     "ai-native-sdlc-and-specs"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Coding agents",
+   "pricing": "Open source",
+   "description": "Lightweight spec workflow for AI coding assistants",
+   "website": "https://github.com/Fission-AI/OpenSpec",
+   "github": "https://github.com/Fission-AI/OpenSpec",
+   "stars": 77527,
+   "lastCommit": "2026-12-21",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "bmad",
@@ -854,7 +1003,16 @@
    ],
    "categories": [
     "ai-native-sdlc-and-specs"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Coding agents",
+   "pricing": "Open source",
+   "description": "Agile method with planning and architect agents for AI-driven development",
+   "website": "https://github.com/bmad-code-org/BMAD-METHOD",
+   "github": "https://github.com/bmad-code-org/BMAD-METHOD",
+   "stars": 57118,
+   "lastCommit": "2026-12-21",
+   "verified": "2026-12-21"
   },
   {
    "id": "prds-with-acceptance-criteria",
@@ -940,7 +1098,12 @@
    "hosting": "Local CLI and cloud",
    "cost": "Subscription or API",
    "readiness": "High",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "tool",
+   "directory": "Coding agents",
+   "pricing": "Paid",
+   "description": "Anthropic's agentic coding tool for the terminal, IDE and web",
+   "website": "https://claude.com/product/claude-code"
   },
   {
    "id": "cursor-bugbot",
@@ -959,7 +1122,12 @@
    "hosting": "Desktop app",
    "cost": "Subscription",
    "readiness": "High",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "tool",
+   "directory": "Coding agents",
+   "pricing": "Freemium",
+   "description": "AI code editor with agents and the Bugbot pull request reviewer",
+   "website": "https://cursor.com"
   },
   {
    "id": "openai-codex-cli-and-cloud",
@@ -969,7 +1137,17 @@
    ],
    "categories": [
     "ai-coding-agents"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Coding agents",
+   "pricing": "Paid",
+   "description": "OpenAI's coding agent for the terminal and the cloud",
+   "website": "https://openai.com/codex/",
+   "github": "https://github.com/openai/codex",
+   "stars": 139485,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "github-copilot-agent",
@@ -988,7 +1166,12 @@
    "hosting": "SaaS",
    "cost": "Subscription",
    "readiness": "High",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "tool",
+   "directory": "Coding agents",
+   "pricing": "Freemium",
+   "description": "GitHub's AI pair programmer and coding agent",
+   "website": "https://github.com/features/copilot"
   },
   {
    "id": "windsurf",
@@ -998,7 +1181,13 @@
    ],
    "categories": [
     "ai-coding-agents"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Coding agents",
+   "pricing": "Freemium",
+   "description": "AI-native code editor with an agent mode",
+   "website": "https://windsurf.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "jetbrains-ai",
@@ -1008,7 +1197,13 @@
    ],
    "categories": [
     "ai-coding-agents"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Coding agents",
+   "pricing": "Freemium",
+   "description": "AI assistant and agent inside JetBrains IDEs",
+   "website": "https://www.jetbrains.com/ai/",
+   "verified": "2026-12-21"
   },
   {
    "id": "google-antigravity-ide",
@@ -1018,7 +1213,13 @@
    ],
    "categories": [
     "ai-coding-agents"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Coding agents",
+   "pricing": "Freemium",
+   "description": "Google's agent-first development environment",
+   "website": "https://antigravity.google",
+   "verified": "2026-12-21"
   },
   {
    "id": "kiro",
@@ -1028,7 +1229,13 @@
    ],
    "categories": [
     "ai-coding-agents"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Coding agents",
+   "pricing": "Freemium",
+   "description": "AWS's agentic IDE built around specs and tasks",
+   "website": "https://kiro.dev",
+   "verified": "2026-12-21"
   },
   {
    "id": "devin",
@@ -1038,7 +1245,13 @@
    ],
    "categories": [
     "ai-coding-agents"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Coding agents",
+   "pricing": "Paid",
+   "description": "Autonomous software engineering agent from Cognition",
+   "website": "https://devin.ai",
+   "verified": "2026-12-21"
   },
   {
    "id": "openclaw",
@@ -1084,7 +1297,15 @@
    "hosting": "VS Code extension",
    "cost": "Free, pay for model",
    "readiness": "Medium",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "tool",
+   "directory": "Coding agents",
+   "pricing": "Open source",
+   "description": "Open-source coding agent for VS Code; bring your own model",
+   "website": "https://cline.bot",
+   "github": "https://github.com/cline/cline",
+   "stars": 72273,
+   "lastCommit": "2026-12-21"
   },
   {
    "id": "opencode",
@@ -1094,7 +1315,17 @@
    ],
    "categories": [
     "open-source-coding-agents"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Coding agents",
+   "pricing": "Open source",
+   "description": "Open-source coding agent for the terminal",
+   "website": "https://opencode.ai",
+   "github": "https://github.com/anomalyco/opencode",
+   "stars": 234983,
+   "lastCommit": "2026-12-21",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "aider",
@@ -1110,7 +1341,15 @@
    "hosting": "Local",
    "cost": "Free, pay for model",
    "readiness": "Medium",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "tool",
+   "directory": "Coding agents",
+   "pricing": "Open source",
+   "description": "AI pair programming in your terminal, works with any model",
+   "website": "https://aider.chat",
+   "github": "https://github.com/Aider-AI/aider",
+   "stars": 50562,
+   "lastCommit": "2026-05-22"
   },
   {
    "id": "lovable",
@@ -1120,7 +1359,13 @@
    ],
    "categories": [
     "app-builders-low-code-and-quick-uis"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "App builders",
+   "pricing": "Freemium",
+   "description": "Build full-stack web apps by chatting",
+   "website": "https://lovable.dev",
+   "verified": "2026-12-21"
   },
   {
    "id": "bolt",
@@ -1130,7 +1375,13 @@
    ],
    "categories": [
     "app-builders-low-code-and-quick-uis"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "App builders",
+   "pricing": "Freemium",
+   "description": "Prompt, run and deploy web apps in the browser",
+   "website": "https://bolt.new",
+   "verified": "2026-12-21"
   },
   {
    "id": "replit",
@@ -1140,7 +1391,13 @@
    ],
    "categories": [
     "app-builders-low-code-and-quick-uis"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "App builders",
+   "pricing": "Freemium",
+   "description": "Online IDE with an agent that builds and hosts apps",
+   "website": "https://replit.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "n8n",
@@ -1156,7 +1413,15 @@
    "hosting": "Self-host or cloud",
    "cost": "Free self-host, paid cloud",
    "readiness": "Medium",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "tool",
+   "directory": "App builders",
+   "pricing": "Freemium",
+   "description": "Workflow automation with AI agent nodes; self-host or cloud",
+   "website": "https://n8n.io",
+   "github": "https://github.com/n8n-io/n8n",
+   "stars": 214848,
+   "lastCommit": "2026-12-21"
   },
   {
    "id": "langflow",
@@ -1166,7 +1431,17 @@
    ],
    "categories": [
     "app-builders-low-code-and-quick-uis"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "App builders",
+   "pricing": "Open source",
+   "description": "Visual builder for AI agents and RAG flows",
+   "website": "https://www.langflow.org",
+   "github": "https://github.com/langflow-ai/langflow",
+   "stars": 157408,
+   "lastCommit": "2026-12-21",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "streamlit",
@@ -1176,7 +1451,17 @@
    ],
    "categories": [
     "app-builders-low-code-and-quick-uis"
-   ]
+   ],
+   "kind": "library",
+   "directory": "App builders",
+   "pricing": "Open source",
+   "description": "Turn Python scripts into data and AI web apps",
+   "website": "https://streamlit.io",
+   "github": "https://github.com/streamlit/streamlit",
+   "stars": 46865,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "gradio",
@@ -1186,7 +1471,17 @@
    ],
    "categories": [
     "app-builders-low-code-and-quick-uis"
-   ]
+   ],
+   "kind": "library",
+   "directory": "App builders",
+   "pricing": "Open source",
+   "description": "Quick web UIs for machine learning models",
+   "website": "https://www.gradio.app",
+   "github": "https://github.com/gradio-app/gradio",
+   "stars": 44360,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "linters",
@@ -1226,7 +1521,13 @@
    ],
    "categories": [
     "code-quality-and-ci-cd"
-   ]
+   ],
+   "kind": "service",
+   "directory": "DevOps and deployment",
+   "pricing": "Freemium",
+   "description": "CI/CD built into GitHub",
+   "website": "https://github.com/features/actions",
+   "verified": "2026-12-21"
   },
   {
    "id": "ai-review-bots",
@@ -1262,7 +1563,15 @@
    "hosting": "Self-host or managed",
    "cost": "Free, paid platform",
    "readiness": "High",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "library",
+   "directory": "Agent frameworks",
+   "pricing": "Open source",
+   "description": "Build stateful, controllable agents as graphs",
+   "website": "https://www.langchain.com/langgraph",
+   "github": "https://github.com/langchain-ai/langgraph",
+   "stars": 46599,
+   "lastCommit": "2026-12-20"
   },
   {
    "id": "claude-agent-sdk",
@@ -1278,7 +1587,15 @@
    "hosting": "Self-host",
    "cost": "Free SDK, pay per token",
    "readiness": "High",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "library",
+   "directory": "Agent frameworks",
+   "pricing": "Open source",
+   "description": "Build agents on the same harness as Claude Code",
+   "website": "https://docs.claude.com/en/docs/agent-sdk/overview",
+   "github": "https://github.com/anthropics/claude-agent-sdk-python",
+   "stars": 8834,
+   "lastCommit": "2026-12-18"
   },
   {
    "id": "openai-agents-sdk",
@@ -1294,7 +1611,15 @@
    "hosting": "Self-host",
    "cost": "Free SDK, pay per token",
    "readiness": "High",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "library",
+   "directory": "Agent frameworks",
+   "pricing": "Open source",
+   "description": "Lightweight framework for multi-agent workflows",
+   "website": "https://openai.github.io/openai-agents-python/",
+   "github": "https://github.com/openai/openai-agents-python",
+   "stars": 31452,
+   "lastCommit": "2026-12-21"
   },
   {
    "id": "google-adk",
@@ -1304,7 +1629,17 @@
    ],
    "categories": [
     "agent-frameworks-and-patterns"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Agent frameworks",
+   "pricing": "Open source",
+   "description": "Google's Agent Development Kit",
+   "website": "https://google.github.io/adk-docs/",
+   "github": "https://github.com/google/adk-python",
+   "stars": 22769,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "aws-strands",
@@ -1314,7 +1649,13 @@
    ],
    "categories": [
     "agent-frameworks-and-patterns"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Agent frameworks",
+   "pricing": "Open source",
+   "description": "Model-driven agent SDK from AWS",
+   "website": "https://strandsagents.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "langchain-lcel",
@@ -1324,7 +1665,17 @@
    ],
    "categories": [
     "agent-frameworks-and-patterns"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Agent frameworks",
+   "pricing": "Open source",
+   "description": "Framework for LLM apps with integrations for most providers",
+   "website": "https://www.langchain.com",
+   "github": "https://github.com/langchain-ai/langchain",
+   "stars": 151029,
+   "lastCommit": "2026-12-21",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "llamaindex-workflows",
@@ -1344,7 +1695,17 @@
    ],
    "categories": [
     "agent-frameworks-and-patterns"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Agent frameworks",
+   "pricing": "Open source",
+   "description": "Framework for production RAG and agent pipelines",
+   "website": "https://haystack.deepset.ai",
+   "github": "https://github.com/deepset-ai/haystack",
+   "stars": 27296,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "crewai",
@@ -1360,7 +1721,15 @@
    "hosting": "Self-host or cloud",
    "cost": "Free, paid cloud",
    "readiness": "Medium",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "library",
+   "directory": "Agent frameworks",
+   "pricing": "Open source",
+   "description": "Orchestrate role-playing teams of agents",
+   "website": "https://www.crewai.com",
+   "github": "https://github.com/crewAIInc/crewAI",
+   "stars": 62098,
+   "lastCommit": "2026-12-21"
   },
   {
    "id": "microsoft-agent-framework",
@@ -1370,7 +1739,17 @@
    ],
    "categories": [
     "agent-frameworks-and-patterns"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Agent frameworks",
+   "pricing": "Open source",
+   "description": "Microsoft's framework for agents and multi-agent workflows",
+   "website": "https://github.com/microsoft/agent-framework",
+   "github": "https://github.com/microsoft/agent-framework",
+   "stars": 447,
+   "lastCommit": "2026-12-21",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "pydantic-ai",
@@ -1380,7 +1759,17 @@
    ],
    "categories": [
     "agent-frameworks-and-patterns"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Agent frameworks",
+   "pricing": "Open source",
+   "description": "Type-safe agent framework from the Pydantic team",
+   "website": "https://ai.pydantic.dev",
+   "github": "https://github.com/pydantic/pydantic-ai",
+   "stars": 21850,
+   "lastCommit": "2026-12-21",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "spring-ai",
@@ -1390,7 +1779,17 @@
    ],
    "categories": [
     "agent-frameworks-and-patterns"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Agent frameworks",
+   "pricing": "Open source",
+   "description": "AI integration for Java Spring applications",
+   "website": "https://spring.io/projects/spring-ai",
+   "github": "https://github.com/spring-projects/spring-ai",
+   "stars": 9770,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "langchain4j",
@@ -1400,7 +1799,17 @@
    ],
    "categories": [
     "agent-frameworks-and-patterns"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Agent frameworks",
+   "pricing": "Open source",
+   "description": "LLM and agent library for Java",
+   "website": "https://docs.langchain4j.dev",
+   "github": "https://github.com/langchain4j/langchain4j",
+   "stars": 13537,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "react",
@@ -1540,7 +1949,17 @@
    ],
    "categories": [
     "tools-and-agent-interop"
-   ]
+   ],
+   "kind": "standard",
+   "directory": "Agent infrastructure",
+   "pricing": "Open source",
+   "description": "Open protocol for agents to communicate across vendors",
+   "website": "https://a2a-protocol.org",
+   "github": "https://github.com/a2aproject/A2A",
+   "stars": 27033,
+   "lastCommit": "2026-12-16",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "mem0",
@@ -1556,7 +1975,15 @@
    "hosting": "Self-host or cloud",
    "cost": "Free, paid cloud",
    "readiness": "Medium",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "library",
+   "directory": "Agent infrastructure",
+   "pricing": "Open source",
+   "description": "Long-term memory layer for AI agents",
+   "website": "https://mem0.ai",
+   "github": "https://github.com/mem0ai/mem0",
+   "stars": 70789,
+   "lastCommit": "2026-12-16"
   },
   {
    "id": "letta",
@@ -1566,7 +1993,17 @@
    ],
    "categories": [
     "agent-memory"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Agent infrastructure",
+   "pricing": "Open source",
+   "description": "Stateful agents with long-term memory",
+   "website": "https://www.letta.com",
+   "github": "https://github.com/letta-ai/letta",
+   "stars": 25792,
+   "lastCommit": "2026-10-18",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "llamaindex-memory",
@@ -1598,7 +2035,17 @@
    "categories": [
     "agent-memory",
     "knowledge-graphs"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Agent infrastructure",
+   "pricing": "Open source",
+   "description": "Temporal knowledge graphs for agent memory",
+   "website": "https://www.getzep.com",
+   "github": "https://github.com/getzep/graphiti",
+   "stars": 33726,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "redis",
@@ -1609,7 +2056,16 @@
    "categories": [
     "agent-memory",
     "workflows-queues-and-triggers"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Agent infrastructure",
+   "pricing": "Freemium",
+   "description": "In-memory database for caching, queues, memory and vectors",
+   "website": "https://redis.io",
+   "github": "https://github.com/redis/redis",
+   "stars": 78107,
+   "lastCommit": "2026-12-18",
+   "verified": "2026-12-21"
   },
   {
    "id": "temporal",
@@ -1625,7 +2081,15 @@
    "hosting": "Self-host or cloud",
    "cost": "Free, paid cloud",
    "readiness": "High",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "tool",
+   "directory": "Agent infrastructure",
+   "pricing": "Open source",
+   "description": "Durable execution for long-running workflows and agents",
+   "website": "https://temporal.io",
+   "github": "https://github.com/temporalio/temporal",
+   "stars": 25200,
+   "lastCommit": "2026-12-21"
   },
   {
    "id": "inngest",
@@ -1635,7 +2099,16 @@
    ],
    "categories": [
     "workflows-queues-and-triggers"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Agent infrastructure",
+   "pricing": "Freemium",
+   "description": "Durable background jobs and AI workflows",
+   "website": "https://www.inngest.com",
+   "github": "https://github.com/inngest/inngest",
+   "stars": 6145,
+   "lastCommit": "2026-12-21",
+   "verified": "2026-12-21"
   },
   {
    "id": "kafka",
@@ -1647,7 +2120,17 @@
    "categories": [
     "workflows-queues-and-triggers",
     "data-engineering-and-lakehouse"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Documents and data",
+   "pricing": "Open source",
+   "description": "Distributed event streaming platform",
+   "website": "https://kafka.apache.org",
+   "github": "https://github.com/apache/kafka",
+   "stars": 34527,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "nats",
@@ -1657,7 +2140,17 @@
    ],
    "categories": [
     "workflows-queues-and-triggers"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Agent infrastructure",
+   "pricing": "Open source",
+   "description": "Lightweight messaging for services and agents",
+   "website": "https://nats.io",
+   "github": "https://github.com/nats-io/nats-server",
+   "stars": 21409,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "bullmq",
@@ -1667,7 +2160,17 @@
    ],
    "categories": [
     "workflows-queues-and-triggers"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Agent infrastructure",
+   "pricing": "Open source",
+   "description": "Redis-based job queue for Node.js",
+   "website": "https://bullmq.io",
+   "github": "https://github.com/taskforcesh/bullmq",
+   "stars": 9692,
+   "lastCommit": "2026-12-21",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "celery",
@@ -1677,7 +2180,16 @@
    ],
    "categories": [
     "workflows-queues-and-triggers"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Agent infrastructure",
+   "pricing": "Open source",
+   "description": "Distributed task queue for Python",
+   "website": "https://docs.celeryq.dev",
+   "github": "https://github.com/celery/celery",
+   "stars": 29387,
+   "lastCommit": "2026-12-21",
+   "verified": "2026-12-21"
   },
   {
    "id": "schedules",
@@ -1697,7 +2209,13 @@
    ],
    "categories": [
     "sandboxes-and-computer-use"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "DevOps and deployment",
+   "pricing": "Freemium",
+   "description": "Package and run apps in containers",
+   "website": "https://www.docker.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "e2b",
@@ -1707,7 +2225,17 @@
    ],
    "categories": [
     "sandboxes-and-computer-use"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Agent infrastructure",
+   "pricing": "Freemium",
+   "description": "Secure cloud sandboxes for running AI-generated code",
+   "website": "https://e2b.dev",
+   "github": "https://github.com/e2b-dev/E2B",
+   "stars": 15320,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "firecracker",
@@ -1717,7 +2245,17 @@
    ],
    "categories": [
     "sandboxes-and-computer-use"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Agent infrastructure",
+   "pricing": "Open source",
+   "description": "Lightweight microVMs for isolating workloads",
+   "website": "https://firecracker-microvm.github.io",
+   "github": "https://github.com/firecracker-microvm/firecracker",
+   "stars": 38642,
+   "lastCommit": "2026-12-18",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "gvisor",
@@ -1727,7 +2265,17 @@
    ],
    "categories": [
     "sandboxes-and-computer-use"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Agent infrastructure",
+   "pricing": "Open source",
+   "description": "Application kernel that sandboxes containers",
+   "website": "https://gvisor.dev",
+   "github": "https://github.com/gvisor/gvisor",
+   "stars": 20367,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "daytona",
@@ -1737,7 +2285,13 @@
    ],
    "categories": [
     "sandboxes-and-computer-use"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Agent infrastructure",
+   "pricing": "Freemium",
+   "description": "Sandboxes for running AI-generated code",
+   "website": "https://www.daytona.io",
+   "verified": "2026-12-21"
   },
   {
    "id": "modal",
@@ -1749,7 +2303,13 @@
    "categories": [
     "sandboxes-and-computer-use",
     "neoclouds-ai-first-gpu-clouds"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Cloud and GPUs",
+   "pricing": "Usage-based",
+   "description": "Serverless GPUs and sandboxes for AI workloads",
+   "website": "https://modal.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "playwright",
@@ -1761,7 +2321,17 @@
    "categories": [
     "sandboxes-and-computer-use",
     "testing-evals-and-load"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Evaluation and observability",
+   "pricing": "Open source",
+   "description": "Browser automation and end-to-end testing",
+   "website": "https://playwright.dev",
+   "github": "https://github.com/microsoft/playwright",
+   "stars": 103049,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "browser-use",
@@ -1771,7 +2341,17 @@
    ],
    "categories": [
     "sandboxes-and-computer-use"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Agent infrastructure",
+   "pricing": "Open source",
+   "description": "Let AI agents control a web browser",
+   "website": "https://browser-use.com",
+   "github": "https://github.com/browser-use/browser-use",
+   "stars": 124036,
+   "lastCommit": "2026-12-21",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "docling",
@@ -1787,7 +2367,15 @@
    "hosting": "Self-host",
    "cost": "Free",
    "readiness": "Medium",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "library",
+   "directory": "Documents and data",
+   "pricing": "Open source",
+   "description": "Convert PDFs and office files into structured data for AI",
+   "website": "https://docling-project.github.io/docling/",
+   "github": "https://github.com/docling-project/docling",
+   "stars": 72240,
+   "lastCommit": "2026-12-21"
   },
   {
    "id": "ocr-pipelines",
@@ -1857,7 +2445,17 @@
    ],
    "categories": [
     "vision-and-multimodal"
-   ]
+   ],
+   "kind": "model",
+   "directory": "Models and APIs",
+   "pricing": "Free",
+   "description": "Model that links images and text",
+   "website": "https://openai.com/index/clip/",
+   "github": "https://github.com/openai/CLIP",
+   "stars": 34746,
+   "lastCommit": "2026-03-25",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "colpali",
@@ -1867,7 +2465,17 @@
    ],
    "categories": [
     "vision-and-multimodal"
-   ]
+   ],
+   "kind": "model",
+   "directory": "RAG and search",
+   "pricing": "Free",
+   "description": "Retrieve documents by their page images",
+   "website": "https://huggingface.co/vidore",
+   "github": "https://github.com/illuin-tech/colpali",
+   "stars": 2871,
+   "lastCommit": "2026-09-21",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "colqwen",
@@ -1913,7 +2521,15 @@
    "hosting": "Self-host or managed Postgres",
    "cost": "Free",
    "readiness": "High",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "library",
+   "directory": "RAG and search",
+   "pricing": "Open source",
+   "description": "Vector similarity search inside PostgreSQL",
+   "website": "https://github.com/pgvector/pgvector",
+   "github": "https://github.com/pgvector/pgvector",
+   "stars": 24080,
+   "lastCommit": "2026-12-20"
   },
   {
    "id": "sqlite-vec",
@@ -1923,7 +2539,17 @@
    ],
    "categories": [
     "vector-search-and-retrieval"
-   ]
+   ],
+   "kind": "library",
+   "directory": "RAG and search",
+   "pricing": "Open source",
+   "description": "Vector search extension for SQLite",
+   "website": "https://github.com/asg017/sqlite-vec",
+   "github": "https://github.com/asg017/sqlite-vec",
+   "stars": 8315,
+   "lastCommit": "2026-05-18",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "faiss",
@@ -1933,7 +2559,17 @@
    ],
    "categories": [
     "vector-search-and-retrieval"
-   ]
+   ],
+   "kind": "library",
+   "directory": "RAG and search",
+   "pricing": "Open source",
+   "description": "Fast similarity search library from Meta",
+   "website": "https://faiss.ai",
+   "github": "https://github.com/facebookresearch/faiss",
+   "stars": 42160,
+   "lastCommit": "2026-12-19",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "qdrant",
@@ -1949,7 +2585,15 @@
    "hosting": "Self-host or cloud",
    "cost": "Free, paid cloud",
    "readiness": "High",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "tool",
+   "directory": "RAG and search",
+   "pricing": "Open source",
+   "description": "Vector database with filtering; self-host or cloud",
+   "website": "https://qdrant.tech",
+   "github": "https://github.com/qdrant/qdrant",
+   "stars": 36123,
+   "lastCommit": "2026-12-21"
   },
   {
    "id": "milvus",
@@ -1965,7 +2609,15 @@
    "hosting": "Self-host or cloud",
    "cost": "Free, paid cloud",
    "readiness": "High",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "tool",
+   "directory": "RAG and search",
+   "pricing": "Open source",
+   "description": "Scalable vector database",
+   "website": "https://milvus.io",
+   "github": "https://github.com/milvus-io/milvus",
+   "stars": 46921,
+   "lastCommit": "2026-12-21"
   },
   {
    "id": "weaviate",
@@ -1981,7 +2633,15 @@
    "hosting": "Self-host or cloud",
    "cost": "Free, paid cloud",
    "readiness": "High",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "tool",
+   "directory": "RAG and search",
+   "pricing": "Open source",
+   "description": "Vector database with hybrid search",
+   "website": "https://weaviate.io",
+   "github": "https://github.com/weaviate/weaviate",
+   "stars": 17003,
+   "lastCommit": "2026-12-21"
   },
   {
    "id": "pinecone",
@@ -1997,7 +2657,12 @@
    "hosting": "SaaS",
    "cost": "Usage-based",
    "readiness": "High",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "service",
+   "directory": "RAG and search",
+   "pricing": "Freemium",
+   "description": "Fully managed vector database",
+   "website": "https://www.pinecone.io"
   },
   {
    "id": "chroma",
@@ -2013,7 +2678,15 @@
    "hosting": "Self-host or cloud",
    "cost": "Free, paid cloud",
    "readiness": "Medium",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "tool",
+   "directory": "RAG and search",
+   "pricing": "Open source",
+   "description": "Simple embedding database for AI apps",
+   "website": "https://www.trychroma.com",
+   "github": "https://github.com/chroma-core/chroma",
+   "stars": 29926,
+   "lastCommit": "2026-12-18"
   },
   {
    "id": "lancedb",
@@ -2023,7 +2696,17 @@
    ],
    "categories": [
     "vector-search-and-retrieval"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "RAG and search",
+   "pricing": "Open source",
+   "description": "Embedded multimodal vector database",
+   "website": "https://lancedb.com",
+   "github": "https://github.com/lancedb/lancedb",
+   "stars": 12120,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "bm25",
@@ -2084,7 +2767,13 @@
    "categories": [
     "vector-search-and-retrieval",
     "data-sources-and-web-apis"
-   ]
+   ],
+   "kind": "service",
+   "directory": "RAG and search",
+   "pricing": "Freemium",
+   "description": "Web search API built for AI agents",
+   "website": "https://www.tavily.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "neo4j",
@@ -2094,7 +2783,17 @@
    ],
    "categories": [
     "knowledge-graphs"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "RAG and search",
+   "pricing": "Freemium",
+   "description": "Graph database for knowledge graphs and GraphRAG",
+   "website": "https://neo4j.com",
+   "github": "https://github.com/neo4j/neo4j",
+   "stars": 17578,
+   "lastCommit": "2026-12-10",
+   "license": "GPL-3.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "auradb",
@@ -2104,7 +2803,13 @@
    ],
    "categories": [
     "knowledge-graphs"
-   ]
+   ],
+   "kind": "service",
+   "directory": "RAG and search",
+   "pricing": "Freemium",
+   "description": "Neo4j's managed cloud graph database",
+   "website": "https://neo4j.com/product/auradb/",
+   "verified": "2026-12-21"
   },
   {
    "id": "cypher",
@@ -2124,7 +2829,13 @@
    ],
    "categories": [
     "knowledge-graphs"
-   ]
+   ],
+   "kind": "service",
+   "directory": "RAG and search",
+   "pricing": "Usage-based",
+   "description": "Managed graph database on AWS",
+   "website": "https://aws.amazon.com/neptune/",
+   "verified": "2026-12-21"
   },
   {
    "id": "graphrag",
@@ -2134,7 +2845,17 @@
    ],
    "categories": [
     "knowledge-graphs"
-   ]
+   ],
+   "kind": "library",
+   "directory": "RAG and search",
+   "pricing": "Open source",
+   "description": "Microsoft's graph-based RAG method and library",
+   "website": "https://microsoft.github.io/graphrag/",
+   "github": "https://github.com/microsoft/graphrag",
+   "stars": 37170,
+   "lastCommit": "2026-12-21",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "ontologies",
@@ -2174,7 +2895,13 @@
    ],
    "categories": [
     "enterprise-integrations"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Productivity and business",
+   "pricing": "Freemium",
+   "description": "Issue and project tracking",
+   "website": "https://www.atlassian.com/software/jira",
+   "verified": "2026-12-21"
   },
   {
    "id": "soap-with-zeep",
@@ -2204,7 +2931,17 @@
    ],
    "categories": [
     "enterprise-integrations"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Documents and data",
+   "pricing": "Open source",
+   "description": "Python SQL toolkit and ORM",
+   "website": "https://www.sqlalchemy.org",
+   "github": "https://github.com/sqlalchemy/sqlalchemy",
+   "stars": 12368,
+   "lastCommit": "2026-12-17",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "pyodbc",
@@ -2245,7 +2982,16 @@
    "categories": [
     "business-data-storage-and-text-to-sql",
     "data-engineering-and-lakehouse"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Documents and data",
+   "pricing": "Open source",
+   "description": "The open-source relational database",
+   "website": "https://www.postgresql.org",
+   "github": "https://github.com/postgres/postgres",
+   "stars": 23255,
+   "lastCommit": "2026-12-21",
+   "verified": "2026-12-21"
   },
   {
    "id": "s3-compatible-object-storage-minio",
@@ -2255,7 +3001,18 @@
    ],
    "categories": [
     "business-data-storage-and-text-to-sql"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Documents and data",
+   "pricing": "Open source",
+   "description": "S3-compatible object storage you can self-host",
+   "website": "https://min.io",
+   "github": "https://github.com/minio/minio",
+   "stars": 61228,
+   "lastCommit": "2026-04-24",
+   "archived": true,
+   "license": "AGPL-3.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "text-to-sql",
@@ -2305,7 +3062,13 @@
    ],
    "categories": [
     "business-data-storage-and-text-to-sql"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Productivity and business",
+   "pricing": "Freemium",
+   "description": "Online spreadsheets",
+   "website": "https://workspace.google.com/products/sheets/",
+   "verified": "2026-12-21"
   },
   {
    "id": "crm-sync",
@@ -2325,7 +3088,17 @@
    ],
    "categories": [
     "data-engineering-and-lakehouse"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Documents and data",
+   "pricing": "Open source",
+   "description": "Large-scale data processing engine",
+   "website": "https://spark.apache.org",
+   "github": "https://github.com/apache/spark",
+   "stars": 44825,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "apache-iceberg",
@@ -2335,7 +3108,17 @@
    ],
    "categories": [
     "data-engineering-and-lakehouse"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Documents and data",
+   "pricing": "Open source",
+   "description": "Open table format for data lakehouses",
+   "website": "https://iceberg.apache.org",
+   "github": "https://github.com/apache/iceberg",
+   "stars": 9517,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "data-catalogs-and-governance",
@@ -2365,7 +3148,13 @@
    ],
    "categories": [
     "data-sources-and-web-apis"
-   ]
+   ],
+   "kind": "service",
+   "directory": "RAG and search",
+   "pricing": "Freemium",
+   "description": "Search engine results as an API",
+   "website": "https://serpapi.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "web-search-and-crawl-apis",
@@ -2405,7 +3194,17 @@
    ],
    "categories": [
     "testing-evals-and-load"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Evaluation and observability",
+   "pricing": "Open source",
+   "description": "Python testing framework",
+   "website": "https://pytest.org",
+   "github": "https://github.com/pytest-dev/pytest",
+   "stars": 14968,
+   "lastCommit": "2026-12-21",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "promptfoo",
@@ -2421,7 +3220,15 @@
    "hosting": "Local or CI",
    "cost": "Free, paid enterprise",
    "readiness": "Medium",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "tool",
+   "directory": "Evaluation and observability",
+   "pricing": "Open source",
+   "description": "Test, compare and red-team prompts and models",
+   "website": "https://www.promptfoo.dev",
+   "github": "https://github.com/promptfoo/promptfoo",
+   "stars": 28689,
+   "lastCommit": "2026-12-21"
   },
   {
    "id": "deepeval",
@@ -2437,7 +3244,15 @@
    "hosting": "Library plus cloud",
    "cost": "Free, paid cloud",
    "readiness": "Medium",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "library",
+   "directory": "Evaluation and observability",
+   "pricing": "Open source",
+   "description": "Unit-test style evaluation for LLM apps",
+   "website": "https://deepeval.com",
+   "github": "https://github.com/confident-ai/deepeval",
+   "stars": 20377,
+   "lastCommit": "2026-12-21"
   },
   {
    "id": "langsmith",
@@ -2455,7 +3270,12 @@
    "hosting": "SaaS or enterprise self-host",
    "cost": "Free tier, paid",
    "readiness": "High",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "service",
+   "directory": "Evaluation and observability",
+   "pricing": "Freemium",
+   "description": "Tracing, evals and monitoring for LLM apps",
+   "website": "https://www.langchain.com/langsmith"
   },
   {
    "id": "braintrust",
@@ -2465,7 +3285,13 @@
    ],
    "categories": [
     "testing-evals-and-load"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Evaluation and observability",
+   "pricing": "Freemium",
+   "description": "Evals and observability platform for AI products",
+   "website": "https://www.braintrust.dev",
+   "verified": "2026-12-21"
   },
   {
    "id": "ragas",
@@ -2481,7 +3307,15 @@
    "hosting": "Library",
    "cost": "Free",
    "readiness": "Medium",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "library",
+   "directory": "Evaluation and observability",
+   "pricing": "Open source",
+   "description": "Metrics for evaluating RAG pipelines",
+   "website": "https://docs.ragas.io",
+   "github": "https://github.com/vibrantlabsai/ragas",
+   "stars": 16656,
+   "lastCommit": "2026-11-14"
   },
   {
    "id": "synthetic-test-sets",
@@ -2521,7 +3355,17 @@
    ],
    "categories": [
     "testing-evals-and-load"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Evaluation and observability",
+   "pricing": "Open source",
+   "description": "Load testing for APIs and services",
+   "website": "https://k6.io",
+   "github": "https://github.com/grafana/k6",
+   "stars": 32590,
+   "lastCommit": "2026-12-21",
+   "license": "AGPL-3.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "guidellm",
@@ -2531,7 +3375,17 @@
    ],
    "categories": [
     "testing-evals-and-load"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Evaluation and observability",
+   "pricing": "Open source",
+   "description": "Benchmark LLM serving performance",
+   "website": "https://github.com/vllm-project/guidellm",
+   "github": "https://github.com/vllm-project/guidellm",
+   "stars": 1862,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "garak",
@@ -2541,7 +3395,17 @@
    ],
    "categories": [
     "red-teaming-and-guardrails"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Security and identity",
+   "pricing": "Open source",
+   "description": "LLM vulnerability scanner from NVIDIA",
+   "website": "https://garak.ai",
+   "github": "https://github.com/NVIDIA/garak",
+   "stars": 11399,
+   "lastCommit": "2026-12-17",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "pyrit",
@@ -2551,7 +3415,17 @@
    ],
    "categories": [
     "red-teaming-and-guardrails"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Security and identity",
+   "pricing": "Open source",
+   "description": "Microsoft's red-teaming toolkit for generative AI",
+   "website": "https://azure.github.io/PyRIT/",
+   "github": "https://github.com/microsoft/PyRIT",
+   "stars": 5410,
+   "lastCommit": "2026-12-21",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "nemo-guardrails-colang",
@@ -2570,7 +3444,15 @@
    "hosting": "Self-host",
    "cost": "Free",
    "readiness": "Medium",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "library",
+   "directory": "Security and identity",
+   "pricing": "Open source",
+   "description": "Programmable guardrails for LLM apps",
+   "website": "https://docs.nvidia.com/nemo/guardrails/",
+   "github": "https://github.com/NVIDIA-NeMo/Guardrails",
+   "stars": 7740,
+   "lastCommit": "2026-12-18"
   },
   {
    "id": "llama-guard",
@@ -2580,7 +3462,13 @@
    ],
    "categories": [
     "red-teaming-and-guardrails"
-   ]
+   ],
+   "kind": "model",
+   "directory": "Security and identity",
+   "pricing": "Free",
+   "description": "Safety classifier model from Meta",
+   "website": "https://www.llama.com/docs/model-cards-and-prompt-formats/llama-guard-4/",
+   "verified": "2026-12-21"
   },
   {
    "id": "guardrails-ai",
@@ -2590,7 +3478,17 @@
    ],
    "categories": [
     "red-teaming-and-guardrails"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Security and identity",
+   "pricing": "Open source",
+   "description": "Validate and correct LLM outputs",
+   "website": "https://www.guardrailsai.com",
+   "github": "https://github.com/guardrails-ai/guardrails",
+   "stars": 7705,
+   "lastCommit": "2026-12-15",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "aws-bedrock-guardrails",
@@ -2600,7 +3498,13 @@
    ],
    "categories": [
     "red-teaming-and-guardrails"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Security and identity",
+   "pricing": "Usage-based",
+   "description": "Managed safety filters for Bedrock apps",
+   "website": "https://aws.amazon.com/bedrock/guardrails/",
+   "verified": "2026-12-21"
   },
   {
    "id": "openai-moderation-api",
@@ -2610,7 +3514,13 @@
    ],
    "categories": [
     "red-teaming-and-guardrails"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Security and identity",
+   "pricing": "Free",
+   "description": "Free classifier for harmful content",
+   "website": "https://platform.openai.com/docs/guides/moderation",
+   "verified": "2026-12-21"
   },
   {
    "id": "owasp-llm-and-agentic-top-10",
@@ -2639,7 +3549,15 @@
    "hosting": "Self-host",
    "cost": "Free",
    "readiness": "High",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "library",
+   "directory": "Security and identity",
+   "pricing": "Open source",
+   "description": "Detect and mask personal data in text and images",
+   "website": "https://microsoft.github.io/presidio/",
+   "github": "https://github.com/data-privacy-stack/presidio",
+   "stars": 12434,
+   "lastCommit": "2026-12-21"
   },
   {
    "id": "custom-regex-recognizers",
@@ -2709,7 +3627,13 @@
    ],
    "categories": [
     "identity-and-access"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Security and identity",
+   "pricing": "Freemium",
+   "description": "Microsoft's cloud identity and SSO",
+   "website": "https://www.microsoft.com/security/business/identity-access/microsoft-entra-id",
+   "verified": "2026-12-21"
   },
   {
    "id": "keycloak",
@@ -2725,7 +3649,15 @@
    "hosting": "Self-host",
    "cost": "Free",
    "readiness": "High",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "tool",
+   "directory": "Security and identity",
+   "pricing": "Open source",
+   "description": "Open-source identity and access management",
+   "website": "https://www.keycloak.org",
+   "github": "https://github.com/keycloak/keycloak",
+   "stars": 38481,
+   "lastCommit": "2026-12-21"
   },
   {
    "id": "auth0",
@@ -2735,7 +3667,13 @@
    ],
    "categories": [
     "identity-and-access"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Security and identity",
+   "pricing": "Freemium",
+   "description": "Managed login and identity from Okta",
+   "website": "https://auth0.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "zitadel",
@@ -2745,7 +3683,17 @@
    ],
    "categories": [
     "identity-and-access"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Security and identity",
+   "pricing": "Open source",
+   "description": "Identity platform; self-host or cloud",
+   "website": "https://zitadel.com",
+   "github": "https://github.com/zitadel/zitadel",
+   "stars": 15885,
+   "lastCommit": "2026-12-21",
+   "license": "AGPL-3.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "rbac",
@@ -2775,7 +3723,13 @@
    ],
    "categories": [
     "secrets-and-policy"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Security and identity",
+   "pricing": "Freemium",
+   "description": "Secrets management from HashiCorp",
+   "website": "https://www.hashicorp.com/products/vault",
+   "verified": "2026-12-21"
   },
   {
    "id": "openbao",
@@ -2785,7 +3739,17 @@
    ],
    "categories": [
     "secrets-and-policy"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Security and identity",
+   "pricing": "Open source",
+   "description": "Community fork of Vault for secrets management",
+   "website": "https://openbao.org",
+   "github": "https://github.com/openbao/openbao",
+   "stars": 9764,
+   "lastCommit": "2026-12-19",
+   "license": "MPL-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "infisical",
@@ -2795,7 +3759,16 @@
    ],
    "categories": [
     "secrets-and-policy"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Security and identity",
+   "pricing": "Open source",
+   "description": "Open-source secrets manager",
+   "website": "https://infisical.com",
+   "github": "https://github.com/Infisical/infisical",
+   "stars": 34363,
+   "lastCommit": "2026-12-21",
+   "verified": "2026-12-21"
   },
   {
    "id": "opa",
@@ -2805,7 +3778,17 @@
    ],
    "categories": [
     "secrets-and-policy"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Security and identity",
+   "pricing": "Open source",
+   "description": "Policy as code engine",
+   "website": "https://www.openpolicyagent.org",
+   "github": "https://github.com/open-policy-agent/opa",
+   "stars": 12610,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "cedar",
@@ -2815,7 +3798,17 @@
    ],
    "categories": [
     "secrets-and-policy"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Security and identity",
+   "pricing": "Open source",
+   "description": "Authorization policy language from AWS",
+   "website": "https://www.cedarpolicy.com",
+   "github": "https://github.com/cedar-policy/cedar",
+   "stars": 1970,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "audit-trails",
@@ -2935,7 +3928,17 @@
    ],
    "categories": [
     "containers-and-deployment"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "DevOps and deployment",
+   "pricing": "Open source",
+   "description": "Run multi-container apps from one file",
+   "website": "https://docs.docker.com/compose/",
+   "github": "https://github.com/docker/compose",
+   "stars": 39401,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "nginx",
@@ -2945,7 +3948,17 @@
    ],
    "categories": [
     "containers-and-deployment"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "DevOps and deployment",
+   "pricing": "Open source",
+   "description": "Web server, reverse proxy and API gateway",
+   "website": "https://nginx.org",
+   "github": "https://github.com/nginx/nginx",
+   "stars": 34564,
+   "lastCommit": "2026-12-17",
+   "license": "BSD-2-Clause",
+   "verified": "2026-12-21"
   },
   {
    "id": "bentoml",
@@ -2955,7 +3968,17 @@
    ],
    "categories": [
     "containers-and-deployment"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Serving and inference",
+   "pricing": "Open source",
+   "description": "Package and serve models as APIs",
+   "website": "https://www.bentoml.com",
+   "github": "https://github.com/bentoml/BentoML",
+   "stars": 8991,
+   "lastCommit": "2026-12-10",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "aws-ecs-and-fargate",
@@ -2965,7 +3988,13 @@
    ],
    "categories": [
     "containers-and-deployment"
-   ]
+   ],
+   "kind": "service",
+   "directory": "DevOps and deployment",
+   "pricing": "Usage-based",
+   "description": "Run containers on AWS without managing servers",
+   "website": "https://aws.amazon.com/fargate/",
+   "verified": "2026-12-21"
   },
   {
    "id": "load-balancers",
@@ -2985,7 +4014,16 @@
    ],
    "categories": [
     "containers-and-deployment"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "DevOps and deployment",
+   "pricing": "Freemium",
+   "description": "Infrastructure as code",
+   "website": "https://www.terraform.io",
+   "github": "https://github.com/hashicorp/terraform",
+   "stars": 50542,
+   "lastCommit": "2026-12-16",
+   "verified": "2026-12-21"
   },
   {
    "id": "kubernetes",
@@ -2995,7 +4033,17 @@
    ],
    "categories": [
     "containers-and-deployment"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "DevOps and deployment",
+   "pricing": "Open source",
+   "description": "Container orchestration",
+   "website": "https://kubernetes.io",
+   "github": "https://github.com/kubernetes/kubernetes",
+   "stars": 127849,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "helm",
@@ -3005,7 +4053,17 @@
    ],
    "categories": [
     "containers-and-deployment"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "DevOps and deployment",
+   "pricing": "Open source",
+   "description": "Package manager for Kubernetes",
+   "website": "https://helm.sh",
+   "github": "https://github.com/helm/helm",
+   "stars": 30793,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "argo-cd",
@@ -3015,7 +4073,17 @@
    ],
    "categories": [
     "containers-and-deployment"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "DevOps and deployment",
+   "pricing": "Open source",
+   "description": "GitOps continuous delivery for Kubernetes",
+   "website": "https://argo-cd.readthedocs.io",
+   "github": "https://github.com/argoproj/argo-cd",
+   "stars": 24866,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "keda",
@@ -3025,7 +4093,17 @@
    ],
    "categories": [
     "containers-and-deployment"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "DevOps and deployment",
+   "pricing": "Open source",
+   "description": "Event-driven autoscaling for Kubernetes",
+   "website": "https://keda.sh",
+   "github": "https://github.com/kedacore/keda",
+   "stars": 10790,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "karpenter",
@@ -3035,7 +4113,17 @@
    ],
    "categories": [
     "containers-and-deployment"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "DevOps and deployment",
+   "pricing": "Open source",
+   "description": "Fast node autoscaling for Kubernetes",
+   "website": "https://karpenter.sh",
+   "github": "https://github.com/kubernetes-sigs/karpenter",
+   "stars": 2329,
+   "lastCommit": "2026-12-18",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "gemini-cloud-assist",
@@ -3045,7 +4133,13 @@
    ],
    "categories": [
     "containers-and-deployment"
-   ]
+   ],
+   "kind": "service",
+   "directory": "DevOps and deployment",
+   "pricing": "Freemium",
+   "description": "AI assistant for operating Google Cloud",
+   "website": "https://cloud.google.com/products/gemini/cloud-assist",
+   "verified": "2026-12-21"
   },
   {
    "id": "opentelemetry",
@@ -3055,7 +4149,17 @@
    ],
    "categories": [
     "observability"
-   ]
+   ],
+   "kind": "standard",
+   "directory": "Evaluation and observability",
+   "pricing": "Open source",
+   "description": "Open standard for traces, metrics and logs",
+   "website": "https://opentelemetry.io",
+   "github": "https://github.com/open-telemetry/opentelemetry-collector",
+   "stars": 7905,
+   "lastCommit": "2026-12-18",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "langfuse",
@@ -3071,7 +4175,15 @@
    "hosting": "Self-host or cloud",
    "cost": "Free self-host, paid cloud",
    "readiness": "High",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "tool",
+   "directory": "Evaluation and observability",
+   "pricing": "Open source",
+   "description": "LLM tracing, evals, prompt management and cost tracking",
+   "website": "https://langfuse.com",
+   "github": "https://github.com/langfuse/langfuse",
+   "stars": 38882,
+   "lastCommit": "2026-12-21"
   },
   {
    "id": "agentops",
@@ -3081,7 +4193,17 @@
    ],
    "categories": [
     "observability"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Evaluation and observability",
+   "pricing": "Freemium",
+   "description": "Monitoring and replay for AI agents",
+   "website": "https://www.agentops.ai",
+   "github": "https://github.com/AgentOps-AI/agentops",
+   "stars": 6022,
+   "lastCommit": "2026-06-25",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "opik",
@@ -3091,7 +4213,17 @@
    ],
    "categories": [
     "observability"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Evaluation and observability",
+   "pricing": "Open source",
+   "description": "LLM tracing and evaluation from Comet",
+   "website": "https://www.comet.com/site/products/opik/",
+   "github": "https://github.com/comet-ml/opik",
+   "stars": 23686,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "logfire",
@@ -3101,7 +4233,17 @@
    ],
    "categories": [
     "observability"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Evaluation and observability",
+   "pricing": "Freemium",
+   "description": "Observability from the Pydantic team",
+   "website": "https://pydantic.dev/logfire",
+   "github": "https://github.com/pydantic/logfire",
+   "stars": 4606,
+   "lastCommit": "2026-12-19",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "arize-phoenix",
@@ -3117,7 +4259,15 @@
    "hosting": "Self-host or cloud",
    "cost": "Free, paid cloud",
    "readiness": "Medium",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "tool",
+   "directory": "Evaluation and observability",
+   "pricing": "Open source",
+   "description": "LLM tracing and evaluation",
+   "website": "https://phoenix.arize.com",
+   "github": "https://github.com/Arize-ai/phoenix",
+   "stars": 12749,
+   "lastCommit": "2026-12-21"
   },
   {
    "id": "prometheus",
@@ -3127,7 +4277,17 @@
    ],
    "categories": [
     "observability"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Evaluation and observability",
+   "pricing": "Open source",
+   "description": "Metrics and alerting",
+   "website": "https://prometheus.io",
+   "github": "https://github.com/prometheus/prometheus",
+   "stars": 68479,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "grafana",
@@ -3137,7 +4297,17 @@
    ],
    "categories": [
     "observability"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Evaluation and observability",
+   "pricing": "Freemium",
+   "description": "Dashboards for metrics, logs and traces",
+   "website": "https://grafana.com",
+   "github": "https://github.com/grafana/grafana",
+   "stars": 78644,
+   "lastCommit": "2026-12-21",
+   "license": "AGPL-3.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "sentry",
@@ -3147,7 +4317,16 @@
    ],
    "categories": [
     "observability"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Evaluation and observability",
+   "pricing": "Freemium",
+   "description": "Error and performance monitoring",
+   "website": "https://sentry.io",
+   "github": "https://github.com/getsentry/sentry",
+   "stars": 46017,
+   "lastCommit": "2026-12-21",
+   "verified": "2026-12-21"
   },
   {
    "id": "litellm",
@@ -3163,7 +4342,15 @@
    "hosting": "Self-host",
    "cost": "Free, paid enterprise",
    "readiness": "High",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "tool",
+   "directory": "Gateways and routing",
+   "pricing": "Open source",
+   "description": "One API and gateway for 100+ model providers, with budgets",
+   "website": "https://www.litellm.ai",
+   "github": "https://github.com/BerriAI/litellm",
+   "stars": 65443,
+   "lastCommit": "2026-12-21"
   },
   {
    "id": "portkey",
@@ -3179,7 +4366,15 @@
    "hosting": "Self-host or cloud",
    "cost": "Free tier, paid",
    "readiness": "Medium",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "service",
+   "directory": "Gateways and routing",
+   "pricing": "Freemium",
+   "description": "AI gateway with routing, guardrails and observability",
+   "website": "https://portkey.ai",
+   "github": "https://github.com/Portkey-AI/gateway",
+   "stars": 13539,
+   "lastCommit": "2026-11-20"
   },
   {
    "id": "routellm",
@@ -3189,7 +4384,17 @@
    ],
    "categories": [
     "llm-gateway-and-routing"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Gateways and routing",
+   "pricing": "Open source",
+   "description": "Route each request to a cheaper or stronger model",
+   "website": "https://github.com/lm-sys/RouteLLM",
+   "github": "https://github.com/lm-sys/RouteLLM",
+   "stars": 5796,
+   "lastCommit": "2024-08-10",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "rate-limits",
@@ -3230,7 +4435,17 @@
    ],
    "categories": [
     "api-gateway"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Gateways and routing",
+   "pricing": "Freemium",
+   "description": "API gateway with AI plugins",
+   "website": "https://konghq.com",
+   "github": "https://github.com/Kong/kong",
+   "stars": 44527,
+   "lastCommit": "2026-12-15",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "nginx-2",
@@ -3346,7 +4561,12 @@
    "hosting": "Managed cloud",
    "cost": "Pay per token",
    "readiness": "High",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "service",
+   "directory": "Cloud AI platforms",
+   "pricing": "Usage-based",
+   "description": "Managed foundation models and agents on AWS",
+   "website": "https://aws.amazon.com/bedrock/"
   },
   {
    "id": "google-vertex-ai",
@@ -3362,7 +4582,12 @@
    "hosting": "Managed cloud",
    "cost": "Pay per token",
    "readiness": "High",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "service",
+   "directory": "Cloud AI platforms",
+   "pricing": "Usage-based",
+   "description": "Google Cloud's AI platform for models and agents",
+   "website": "https://cloud.google.com/vertex-ai"
   },
   {
    "id": "azure-ai-foundry",
@@ -3378,7 +4603,12 @@
    "hosting": "Managed cloud",
    "cost": "Pay per token",
    "readiness": "High",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "service",
+   "directory": "Cloud AI platforms",
+   "pricing": "Usage-based",
+   "description": "Microsoft's platform for building AI apps and agents",
+   "website": "https://ai.azure.com"
   },
   {
    "id": "azure-openai",
@@ -3388,7 +4618,13 @@
    ],
    "categories": [
     "cloud-ai-platforms"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Cloud AI platforms",
+   "pricing": "Usage-based",
+   "description": "OpenAI models hosted in Azure",
+   "website": "https://azure.microsoft.com/products/ai-services/openai-service",
+   "verified": "2026-12-21"
   },
   {
    "id": "neocloud-inference-apis-together-ai-fireworks-ai-groq",
@@ -3414,7 +4650,12 @@
    "hosting": "GPU cloud",
    "cost": "Per GPU hour or reserved",
    "readiness": "High",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "service",
+   "directory": "Cloud and GPUs",
+   "pricing": "Usage-based",
+   "description": "AI-first GPU cloud",
+   "website": "https://www.coreweave.com"
   },
   {
    "id": "nebius",
@@ -3430,7 +4671,12 @@
    "hosting": "GPU cloud",
    "cost": "Per GPU hour or reserved",
    "readiness": "High",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "service",
+   "directory": "Cloud and GPUs",
+   "pricing": "Usage-based",
+   "description": "AI cloud with GPUs and managed inference",
+   "website": "https://nebius.com"
   },
   {
    "id": "crusoe",
@@ -3440,7 +4686,13 @@
    ],
    "categories": [
     "neoclouds-ai-first-gpu-clouds"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Cloud and GPUs",
+   "pricing": "Usage-based",
+   "description": "GPU cloud powered by low-carbon energy",
+   "website": "https://www.crusoe.ai",
+   "verified": "2026-12-21"
   },
   {
    "id": "together-ai",
@@ -3456,7 +4708,12 @@
    "hosting": "Model API and GPU cloud",
    "cost": "Pay per token or GPU hour",
    "readiness": "Medium",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "service",
+   "directory": "Cloud and GPUs",
+   "pricing": "Usage-based",
+   "description": "Inference API and GPU clusters for open models",
+   "website": "https://www.together.ai"
   },
   {
    "id": "runpod",
@@ -3472,7 +4729,12 @@
    "hosting": "GPU cloud",
    "cost": "Per GPU second or hour",
    "readiness": "Medium",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "service",
+   "directory": "Cloud and GPUs",
+   "pricing": "Usage-based",
+   "description": "On-demand and serverless GPUs",
+   "website": "https://www.runpod.io"
   },
   {
    "id": "vast-ai",
@@ -3488,7 +4750,12 @@
    "hosting": "GPU marketplace",
    "cost": "Per GPU hour",
    "readiness": "Early",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "service",
+   "directory": "Cloud and GPUs",
+   "pricing": "Usage-based",
+   "description": "Marketplace for renting GPUs",
+   "website": "https://vast.ai"
   },
   {
    "id": "fireworks-ai",
@@ -3498,7 +4765,13 @@
    ],
    "categories": [
     "neoclouds-ai-first-gpu-clouds"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Cloud and GPUs",
+   "pricing": "Usage-based",
+   "description": "Fast inference platform for open models",
+   "website": "https://fireworks.ai",
+   "verified": "2026-12-21"
   },
   {
    "id": "yotta-shakti-cloud-india",
@@ -3508,7 +4781,13 @@
    ],
    "categories": [
     "neoclouds-ai-first-gpu-clouds"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Cloud and GPUs",
+   "pricing": "Usage-based",
+   "description": "Indian GPU cloud",
+   "website": "https://yotta.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "e2e-networks-india",
@@ -3518,7 +4797,13 @@
    ],
    "categories": [
     "neoclouds-ai-first-gpu-clouds"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Cloud and GPUs",
+   "pricing": "Usage-based",
+   "description": "Indian cloud with GPU instances",
+   "website": "https://www.e2enetworks.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "nvidia-dgx-cloud-lepton",
@@ -3528,7 +4813,13 @@
    ],
    "categories": [
     "neoclouds-ai-first-gpu-clouds"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Cloud and GPUs",
+   "pricing": "Usage-based",
+   "description": "NVIDIA marketplace for GPU capacity across clouds",
+   "website": "https://www.nvidia.com/en-us/data-center/dgx-cloud-lepton/",
+   "verified": "2026-12-21"
   },
   {
    "id": "vllm",
@@ -3544,7 +4835,15 @@
    "hosting": "Self-host",
    "cost": "Free, pay for GPUs",
    "readiness": "High",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "library",
+   "directory": "Serving and inference",
+   "pricing": "Open source",
+   "description": "High-throughput LLM serving engine",
+   "website": "https://vllm.ai",
+   "github": "https://github.com/vllm-project/vllm",
+   "stars": 99263,
+   "lastCommit": "2026-12-21"
   },
   {
    "id": "sglang",
@@ -3560,7 +4859,15 @@
    "hosting": "Self-host",
    "cost": "Free, pay for GPUs",
    "readiness": "Medium",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "library",
+   "directory": "Serving and inference",
+   "pricing": "Open source",
+   "description": "Fast serving framework for LLMs and VLMs",
+   "website": "https://docs.sglang.ai",
+   "github": "https://github.com/sgl-project/sglang",
+   "stars": 40074,
+   "lastCommit": "2026-12-21"
   },
   {
    "id": "tensorrt-llm",
@@ -3570,7 +4877,16 @@
    ],
    "categories": [
     "inference-engines"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Serving and inference",
+   "pricing": "Open source",
+   "description": "NVIDIA's optimised LLM inference library",
+   "website": "https://nvidia.github.io/TensorRT-LLM/",
+   "github": "https://github.com/NVIDIA/TensorRT-LLM",
+   "stars": 15325,
+   "lastCommit": "2026-12-21",
+   "verified": "2026-12-21"
   },
   {
    "id": "nvidia-triton",
@@ -3580,7 +4896,17 @@
    ],
    "categories": [
     "inference-engines"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Serving and inference",
+   "pricing": "Open source",
+   "description": "Inference server for many model types",
+   "website": "https://developer.nvidia.com/triton-inference-server",
+   "github": "https://github.com/triton-inference-server/server",
+   "stars": 11220,
+   "lastCommit": "2026-12-21",
+   "license": "BSD-3-Clause",
+   "verified": "2026-12-21"
   },
   {
    "id": "llama-cpp",
@@ -3590,7 +4916,17 @@
    ],
    "categories": [
     "inference-engines"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Serving and inference",
+   "pricing": "Open source",
+   "description": "Run LLMs on CPUs and laptops in C/C++",
+   "website": "https://github.com/ggml-org/llama.cpp",
+   "github": "https://github.com/ggml-org/llama.cpp",
+   "stars": 140074,
+   "lastCommit": "2026-12-21",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "ollama",
@@ -3606,7 +4942,15 @@
    "hosting": "Local",
    "cost": "Free",
    "readiness": "Medium",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "tool",
+   "directory": "Serving and inference",
+   "pricing": "Open source",
+   "description": "Run open models locally with one command",
+   "website": "https://ollama.com",
+   "github": "https://github.com/ollama/ollama",
+   "stars": 190936,
+   "lastCommit": "2026-12-21"
   },
   {
    "id": "llm-d",
@@ -3616,7 +4960,17 @@
    ],
    "categories": [
     "inference-engines"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Serving and inference",
+   "pricing": "Open source",
+   "description": "Distributed LLM inference on Kubernetes",
+   "website": "https://llm-d.ai",
+   "github": "https://github.com/llm-d/llm-d",
+   "stars": 5515,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "nvidia-dynamo",
@@ -3626,7 +4980,16 @@
    ],
    "categories": [
     "inference-engines"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Serving and inference",
+   "pricing": "Open source",
+   "description": "Distributed inference framework from NVIDIA",
+   "website": "https://developer.nvidia.com/dynamo",
+   "github": "https://github.com/ai-dynamo/dynamo",
+   "stars": 8749,
+   "lastCommit": "2026-12-21",
+   "verified": "2026-12-21"
   },
   {
    "id": "continuous-batching",
@@ -3856,7 +5219,16 @@
    ],
    "categories": [
     "fine-tuning-and-alignment"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Training and fine-tuning",
+   "pricing": "Open source",
+   "description": "The most used deep learning framework",
+   "website": "https://pytorch.org",
+   "github": "https://github.com/pytorch/pytorch",
+   "stars": 106223,
+   "lastCommit": "2026-12-21",
+   "verified": "2026-12-21"
   },
   {
    "id": "jax",
@@ -3866,7 +5238,17 @@
    ],
    "categories": [
     "fine-tuning-and-alignment"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Training and fine-tuning",
+   "pricing": "Open source",
+   "description": "High-performance numerical computing and ML from Google",
+   "website": "https://docs.jax.dev",
+   "github": "https://github.com/jax-ml/jax",
+   "stars": 36816,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "hugging-face-transformers",
@@ -3876,7 +5258,17 @@
    ],
    "categories": [
     "fine-tuning-and-alignment"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Training and fine-tuning",
+   "pricing": "Open source",
+   "description": "Thousands of pretrained models in one library",
+   "website": "https://huggingface.co/docs/transformers",
+   "github": "https://github.com/huggingface/transformers",
+   "stars": 170090,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "peft",
@@ -3886,7 +5278,17 @@
    ],
    "categories": [
     "fine-tuning-and-alignment"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Training and fine-tuning",
+   "pricing": "Open source",
+   "description": "Parameter-efficient fine-tuning such as LoRA",
+   "website": "https://huggingface.co/docs/peft",
+   "github": "https://github.com/huggingface/peft",
+   "stars": 22042,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "unsloth",
@@ -3896,7 +5298,17 @@
    ],
    "categories": [
     "fine-tuning-and-alignment"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Training and fine-tuning",
+   "pricing": "Open source",
+   "description": "Faster, lower-memory fine-tuning",
+   "website": "https://unsloth.ai",
+   "github": "https://github.com/unslothai/unsloth",
+   "stars": 84864,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "trl",
@@ -3906,7 +5318,17 @@
    ],
    "categories": [
     "fine-tuning-and-alignment"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Training and fine-tuning",
+   "pricing": "Open source",
+   "description": "Train models with SFT, DPO and reinforcement learning",
+   "website": "https://huggingface.co/docs/trl",
+   "github": "https://github.com/huggingface/trl",
+   "stars": 20059,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "lora",
@@ -3956,7 +5378,17 @@
    ],
    "categories": [
     "fine-tuning-and-alignment"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Training and fine-tuning",
+   "pricing": "Open source",
+   "description": "Track experiments, register models and evaluate GenAI",
+   "website": "https://mlflow.org",
+   "github": "https://github.com/mlflow/mlflow",
+   "stars": 29319,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "weights-and-biases",
@@ -3966,7 +5398,13 @@
    ],
    "categories": [
     "fine-tuning-and-alignment"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Training and fine-tuning",
+   "pricing": "Freemium",
+   "description": "Experiment tracking and model management",
+   "website": "https://wandb.ai",
+   "verified": "2026-12-21"
   },
   {
    "id": "chatgpt",
@@ -3976,7 +5414,13 @@
    ],
    "categories": [
     "ai-applications"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "AI assistants",
+   "pricing": "Freemium",
+   "description": "OpenAI's AI assistant",
+   "website": "https://chatgpt.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "microsoft-copilot",
@@ -3986,7 +5430,13 @@
    ],
    "categories": [
     "ai-applications"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "AI assistants",
+   "pricing": "Freemium",
+   "description": "Microsoft's AI assistant across Windows and Microsoft 365",
+   "website": "https://copilot.microsoft.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "gemini-app",
@@ -3996,7 +5446,13 @@
    ],
    "categories": [
     "ai-applications"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "AI assistants",
+   "pricing": "Freemium",
+   "description": "Google's AI assistant",
+   "website": "https://gemini.google.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "vertical-ai-legal-health-finance",
@@ -4016,7 +5472,13 @@
    ],
    "categories": [
     "voice-ai"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Voice and communication",
+   "pricing": "Usage-based",
+   "description": "Platform for building voice AI agents",
+   "website": "https://vapi.ai",
+   "verified": "2026-12-21"
   },
   {
    "id": "retell",
@@ -4026,7 +5488,13 @@
    ],
    "categories": [
     "voice-ai"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Voice and communication",
+   "pricing": "Usage-based",
+   "description": "Voice agents for phone calls",
+   "website": "https://www.retellai.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "livekit",
@@ -4036,7 +5504,17 @@
    ],
    "categories": [
     "voice-ai"
-   ]
+   ],
+   "kind": "tool",
+   "directory": "Voice and communication",
+   "pricing": "Open source",
+   "description": "Real-time audio and video for voice AI agents",
+   "website": "https://livekit.io",
+   "github": "https://github.com/livekit/livekit",
+   "stars": 22794,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "pipecat",
@@ -4046,7 +5524,17 @@
    ],
    "categories": [
     "voice-ai"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Voice and communication",
+   "pricing": "Open source",
+   "description": "Framework for voice and multimodal conversational agents",
+   "website": "https://www.pipecat.ai",
+   "github": "https://github.com/pipecat-ai/pipecat",
+   "stars": 18020,
+   "lastCommit": "2026-12-21",
+   "license": "BSD-2-Clause",
+   "verified": "2026-12-21"
   },
   {
    "id": "whisper",
@@ -4056,7 +5544,17 @@
    ],
    "categories": [
     "voice-ai"
-   ]
+   ],
+   "kind": "model",
+   "directory": "Voice and communication",
+   "pricing": "Free",
+   "description": "Open speech recognition model",
+   "website": "https://openai.com/index/whisper/",
+   "github": "https://github.com/openai/whisper",
+   "stars": 115254,
+   "lastCommit": "2026-08-31",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "whisper-cpp",
@@ -4066,7 +5564,17 @@
    ],
    "categories": [
     "voice-ai"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Voice and communication",
+   "pricing": "Open source",
+   "description": "Whisper running fast on CPUs and devices",
+   "website": "https://github.com/ggml-org/whisper.cpp",
+   "github": "https://github.com/ggml-org/whisper.cpp",
+   "stars": 56315,
+   "lastCommit": "2026-12-11",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "moonshine",
@@ -4076,7 +5584,16 @@
    ],
    "categories": [
     "voice-ai"
-   ]
+   ],
+   "kind": "model",
+   "directory": "Voice and communication",
+   "pricing": "Free",
+   "description": "Small, fast speech recognition for edge devices",
+   "website": "https://github.com/moonshine-ai/moonshine",
+   "github": "https://github.com/moonshine-ai/moonshine",
+   "stars": 11759,
+   "lastCommit": "2026-11-10",
+   "verified": "2026-12-21"
   },
   {
    "id": "twilio",
@@ -4086,7 +5603,13 @@
    ],
    "categories": [
     "telephony-and-messaging"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Voice and communication",
+   "pricing": "Usage-based",
+   "description": "APIs for calls, SMS and WhatsApp",
+   "website": "https://www.twilio.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "exotel",
@@ -4096,7 +5619,13 @@
    ],
    "categories": [
     "telephony-and-messaging"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Voice and communication",
+   "pricing": "Paid",
+   "description": "Indian cloud telephony and messaging",
+   "website": "https://exotel.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "plivo",
@@ -4106,7 +5635,13 @@
    ],
    "categories": [
     "telephony-and-messaging"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Voice and communication",
+   "pricing": "Usage-based",
+   "description": "Voice and SMS APIs",
+   "website": "https://www.plivo.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "whatsapp-business-api",
@@ -4116,7 +5651,13 @@
    ],
    "categories": [
     "telephony-and-messaging"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Voice and communication",
+   "pricing": "Usage-based",
+   "description": "Send and receive WhatsApp messages from your systems",
+   "website": "https://business.whatsapp.com/products/platform",
+   "verified": "2026-12-21"
   },
   {
    "id": "sms",
@@ -4136,7 +5677,17 @@
    ],
    "categories": [
     "mobile-and-on-device-ai"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Mobile, desktop and edge",
+   "pricing": "Open source",
+   "description": "Build mobile apps in React",
+   "website": "https://expo.dev",
+   "github": "https://github.com/expo/expo",
+   "stars": 54199,
+   "lastCommit": "2026-12-21",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "executorch",
@@ -4146,7 +5697,16 @@
    ],
    "categories": [
     "mobile-and-on-device-ai"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Mobile, desktop and edge",
+   "pricing": "Open source",
+   "description": "Run PyTorch models on phones and edge devices",
+   "website": "https://pytorch.org/executorch/",
+   "github": "https://github.com/pytorch/executorch",
+   "stars": 5249,
+   "lastCommit": "2026-12-21",
+   "verified": "2026-12-21"
   },
   {
    "id": "llama-rn",
@@ -4156,7 +5716,17 @@
    ],
    "categories": [
     "mobile-and-on-device-ai"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Mobile, desktop and edge",
+   "pricing": "Open source",
+   "description": "llama.cpp for React Native",
+   "website": "https://github.com/mybigday/llama.rn",
+   "github": "https://github.com/mybigday/llama.rn",
+   "stars": 1091,
+   "lastCommit": "2026-12-21",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "litert",
@@ -4166,7 +5736,17 @@
    ],
    "categories": [
     "mobile-and-on-device-ai"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Mobile, desktop and edge",
+   "pricing": "Open source",
+   "description": "Google's on-device runtime, formerly TensorFlow Lite",
+   "website": "https://ai.google.dev/edge/litert",
+   "github": "https://github.com/google-ai-edge/LiteRT",
+   "stars": 3762,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "apple-foundation-models",
@@ -4176,7 +5756,13 @@
    ],
    "categories": [
     "mobile-and-on-device-ai"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Mobile, desktop and edge",
+   "pricing": "Free",
+   "description": "Apple's on-device model framework for apps",
+   "website": "https://developer.apple.com/documentation/foundationmodels",
+   "verified": "2026-12-21"
   },
   {
    "id": "edge-ai-devices",
@@ -4216,7 +5802,17 @@
    ],
    "categories": [
     "desktop-apps"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Mobile, desktop and edge",
+   "pricing": "Open source",
+   "description": "Small, secure desktop and mobile apps with a web UI",
+   "website": "https://tauri.app",
+   "github": "https://github.com/tauri-apps/tauri",
+   "stars": 113932,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "electron",
@@ -4226,7 +5822,17 @@
    ],
    "categories": [
     "desktop-apps"
-   ]
+   ],
+   "kind": "library",
+   "directory": "Mobile, desktop and edge",
+   "pricing": "Open source",
+   "description": "Desktop apps with web technologies",
+   "website": "https://www.electronjs.org",
+   "github": "https://github.com/electron/electron",
+   "stars": 124440,
+   "lastCommit": "2026-12-21",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "code-signing",
@@ -4266,7 +5872,13 @@
    ],
    "categories": [
     "saas-billing"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Payments and SaaS",
+   "pricing": "Usage-based",
+   "description": "Indian payments platform",
+   "website": "https://razorpay.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "paddle",
@@ -4276,7 +5888,13 @@
    ],
    "categories": [
     "saas-billing"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Payments and SaaS",
+   "pricing": "Usage-based",
+   "description": "Merchant of record for SaaS billing and tax",
+   "website": "https://www.paddle.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "dodo-payments",
@@ -4286,7 +5904,13 @@
    ],
    "categories": [
     "saas-billing"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Payments and SaaS",
+   "pricing": "Usage-based",
+   "description": "Merchant of record for global digital product sales",
+   "website": "https://dodopayments.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "revenuecat",
@@ -4296,7 +5920,13 @@
    ],
    "categories": [
     "saas-billing"
-   ]
+   ],
+   "kind": "service",
+   "directory": "Payments and SaaS",
+   "pricing": "Freemium",
+   "description": "In-app subscriptions for mobile apps",
+   "website": "https://www.revenuecat.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "webhooks-with-idempotency",
@@ -4428,7 +6058,15 @@
    "hosting": "Self-host or cloud",
    "cost": "Free, paid cloud",
    "readiness": "High",
-   "verified": "2026-12-21"
+   "verified": "2026-12-21",
+   "kind": "library",
+   "directory": "RAG and search",
+   "pricing": "Open source",
+   "description": "Data framework for RAG and agents over your documents",
+   "website": "https://www.llamaindex.ai",
+   "github": "https://github.com/run-llama/llama_index",
+   "stars": 53322,
+   "lastCommit": "2026-12-17"
   },
   {
    "id": "claude-code-plan-mode",
@@ -4470,7 +6108,17 @@
    "id": "mermaid-diagrams",
    "name": "Mermaid diagrams",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "library",
+   "directory": "Design and product",
+   "pricing": "Open source",
+   "description": "Diagrams from text",
+   "website": "https://mermaid.js.org",
+   "github": "https://github.com/mermaid-js/mermaid",
+   "stars": 91606,
+   "lastCommit": "2026-12-21",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "openai-codex",
@@ -4512,7 +6160,13 @@
    "id": "coderabbit",
    "name": "CodeRabbit",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "service",
+   "directory": "Coding agents",
+   "pricing": "Freemium",
+   "description": "AI code reviews on pull requests",
+   "website": "https://www.coderabbit.ai",
+   "verified": "2026-12-21"
   },
   {
    "id": "branch-protection",
@@ -4536,7 +6190,13 @@
    "id": "amazon-q-developer",
    "name": "Amazon Q Developer",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "tool",
+   "directory": "Coding agents",
+   "pricing": "Freemium",
+   "description": "AWS's AI assistant for building and operating on AWS",
+   "website": "https://aws.amazon.com/q/developer/",
+   "verified": "2026-12-21"
   },
   {
    "id": "microsoft-copilot-in-azure",
@@ -4554,13 +6214,25 @@
    "id": "databricks-assistant",
    "name": "Databricks Assistant",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "tool",
+   "directory": "Productivity and business",
+   "pricing": "Paid",
+   "description": "AI assistant inside Databricks",
+   "website": "https://www.databricks.com/product/databricks-assistant",
+   "verified": "2026-12-21"
   },
   {
    "id": "snowflake-cortex",
    "name": "Snowflake Cortex",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "service",
+   "directory": "Productivity and business",
+   "pricing": "Usage-based",
+   "description": "AI and LLM functions inside Snowflake",
+   "website": "https://www.snowflake.com/en/product/features/cortex/",
+   "verified": "2026-12-21"
   },
   {
    "id": "copilot-in-power-bi",
@@ -4578,7 +6250,13 @@
    "id": "tableau-ai",
    "name": "Tableau AI",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "tool",
+   "directory": "Productivity and business",
+   "pricing": "Paid",
+   "description": "AI features in Tableau analytics",
+   "website": "https://www.tableau.com/products/tableau-ai",
+   "verified": "2026-12-21"
   },
   {
    "id": "copilot-in-excel",
@@ -4596,19 +6274,44 @@
    "id": "jupyter-ai",
    "name": "Jupyter AI",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "library",
+   "directory": "Training and fine-tuning",
+   "pricing": "Open source",
+   "description": "Generative AI inside Jupyter notebooks",
+   "website": "https://jupyter-ai.readthedocs.io",
+   "github": "https://github.com/jupyterlab/jupyter-ai",
+   "stars": 4466,
+   "lastCommit": "2026-12-17",
+   "license": "BSD-3-Clause",
+   "verified": "2026-12-21"
   },
   {
    "id": "mcp",
    "name": "MCP",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "standard",
+   "directory": "Agent infrastructure",
+   "pricing": "Open source",
+   "description": "Open protocol that connects AI apps to tools and data",
+   "website": "https://modelcontextprotocol.io",
+   "github": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+   "stars": 9982,
+   "lastCommit": "2026-12-21",
+   "verified": "2026-12-21"
   },
   {
    "id": "microsoft-security-copilot",
    "name": "Microsoft Security Copilot",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "tool",
+   "directory": "Security and identity",
+   "pricing": "Paid",
+   "description": "AI assistant for security operations",
+   "website": "https://www.microsoft.com/security/business/ai-machine-learning/microsoft-security-copilot",
+   "verified": "2026-12-21"
   },
   {
    "id": "google-security-operations-gemini",
@@ -4620,43 +6323,85 @@
    "id": "v0",
    "name": "v0",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "tool",
+   "directory": "App builders",
+   "pricing": "Freemium",
+   "description": "Vercel's AI app and UI builder",
+   "website": "https://v0.app",
+   "verified": "2026-12-21"
   },
   {
    "id": "figma-make",
    "name": "Figma Make",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "tool",
+   "directory": "Design and product",
+   "pricing": "Freemium",
+   "description": "Prompt to working prototypes in Figma",
+   "website": "https://www.figma.com/make/",
+   "verified": "2026-12-21"
   },
   {
    "id": "notebooklm",
    "name": "NotebookLM",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "tool",
+   "directory": "AI assistants",
+   "pricing": "Freemium",
+   "description": "Google's research assistant grounded in your sources",
+   "website": "https://notebooklm.google",
+   "verified": "2026-12-21"
   },
   {
    "id": "jira-with-atlassian-rovo",
    "name": "Jira with Atlassian Rovo",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "tool",
+   "directory": "Productivity and business",
+   "pricing": "Paid",
+   "description": "Atlassian's AI agents and search across work tools",
+   "website": "https://www.atlassian.com/software/rovo",
+   "verified": "2026-12-21"
   },
   {
    "id": "linear",
    "name": "Linear",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "tool",
+   "directory": "Productivity and business",
+   "pricing": "Freemium",
+   "description": "Issue tracking for software teams, with AI features",
+   "website": "https://linear.app",
+   "verified": "2026-12-21"
   },
   {
    "id": "lucid-ai",
    "name": "Lucid AI",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "tool",
+   "directory": "Design and product",
+   "pricing": "Freemium",
+   "description": "Diagramming with AI in Lucidchart",
+   "website": "https://www.lucid.co",
+   "verified": "2026-12-21"
   },
   {
    "id": "zoom-ai-companion",
    "name": "Zoom AI Companion",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "tool",
+   "directory": "Productivity and business",
+   "pricing": "Paid",
+   "description": "Meeting summaries and assistance in Zoom",
+   "website": "https://www.zoom.com/en/products/ai-assistant/",
+   "verified": "2026-12-21"
   },
   {
    "id": "copilot-in-teams",
@@ -4668,13 +6413,25 @@
    "id": "figma-ai",
    "name": "Figma AI",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "tool",
+   "directory": "Design and product",
+   "pricing": "Freemium",
+   "description": "AI features inside Figma",
+   "website": "https://www.figma.com/ai/",
+   "verified": "2026-12-21"
   },
   {
    "id": "notion-ai",
    "name": "Notion AI",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "tool",
+   "directory": "Productivity and business",
+   "pricing": "Paid",
+   "description": "AI writing, search and agents in Notion",
+   "website": "https://www.notion.com/product/ai",
+   "verified": "2026-12-21"
   },
   {
    "id": "gemini-in-meet",
@@ -4686,7 +6443,13 @@
    "id": "mintlify",
    "name": "Mintlify",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "service",
+   "directory": "Productivity and business",
+   "pricing": "Freemium",
+   "description": "Documentation platform with AI features",
+   "website": "https://www.mintlify.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "fastapi-openapi-docs",
@@ -4698,13 +6461,25 @@
    "id": "servicenow-now-assist",
    "name": "ServiceNow Now Assist",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "tool",
+   "directory": "Productivity and business",
+   "pricing": "Paid",
+   "description": "Generative AI in ServiceNow workflows",
+   "website": "https://www.servicenow.com/now-platform/now-assist.html",
+   "verified": "2026-12-21"
   },
   {
    "id": "zendesk-ai",
    "name": "Zendesk AI",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "tool",
+   "directory": "Productivity and business",
+   "pricing": "Paid",
+   "description": "AI agents and assistance for customer service",
+   "website": "https://www.zendesk.com/service/ai/",
+   "verified": "2026-12-21"
   },
   {
    "id": "jira-service-management-with-rovo",
@@ -4758,13 +6533,33 @@
    "id": "label-studio",
    "name": "Label Studio",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "tool",
+   "directory": "Training and fine-tuning",
+   "pricing": "Open source",
+   "description": "Data labelling for any data type",
+   "website": "https://labelstud.io",
+   "github": "https://github.com/HumanSignal/label-studio",
+   "stars": 28908,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "argilla",
    "name": "Argilla",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "tool",
+   "directory": "Training and fine-tuning",
+   "pricing": "Open source",
+   "description": "Collaborate on data and feedback for AI",
+   "website": "https://argilla.io",
+   "github": "https://github.com/argilla-io/argilla",
+   "stars": 5243,
+   "lastCommit": "2026-12-14",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "synthetic-data",
@@ -4830,7 +6625,13 @@
    "id": "microsoft-copilot-studio",
    "name": "Microsoft Copilot Studio",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "tool",
+   "directory": "App builders",
+   "pricing": "Paid",
+   "description": "Low-code builder for agents in Microsoft 365",
+   "website": "https://www.microsoft.com/microsoft-copilot/microsoft-copilot-studio",
+   "verified": "2026-12-21"
   },
   {
    "id": "kpis-per-agent",
@@ -4842,25 +6643,60 @@
    "id": "hugging-face-datasets",
    "name": "Hugging Face Datasets",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "library",
+   "directory": "Training and fine-tuning",
+   "pricing": "Open source",
+   "description": "Load and share datasets for ML",
+   "website": "https://huggingface.co/docs/datasets",
+   "github": "https://github.com/huggingface/datasets",
+   "stars": 22270,
+   "lastCommit": "2026-12-17",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "distilabel",
    "name": "Distilabel",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "library",
+   "directory": "Training and fine-tuning",
+   "pricing": "Open source",
+   "description": "Generate synthetic data and AI feedback",
+   "website": "https://distilabel.argilla.io",
+   "github": "https://github.com/argilla-io/distilabel",
+   "stars": 3491,
+   "lastCommit": "2026-12-14",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "ros-2",
    "name": "ROS 2",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "library",
+   "directory": "Robotics and physical AI",
+   "pricing": "Open source",
+   "description": "Robot Operating System, the standard robotics middleware",
+   "website": "https://www.ros.org",
+   "github": "https://github.com/ros2/ros2",
+   "stars": 6520,
+   "lastCommit": "2026-12-17",
+   "verified": "2026-12-21"
   },
   {
    "id": "nvidia-isaac",
    "name": "NVIDIA Isaac",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "tool",
+   "directory": "Robotics and physical AI",
+   "pricing": "Free",
+   "description": "NVIDIA's platform for robot simulation and AI",
+   "website": "https://developer.nvidia.com/isaac",
+   "verified": "2026-12-21"
   },
   {
    "id": "vision-language-action-models",
@@ -4884,7 +6720,17 @@
    "id": "pandas",
    "name": "pandas",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "library",
+   "directory": "Documents and data",
+   "pricing": "Open source",
+   "description": "Data analysis in Python",
+   "website": "https://pandas.pydata.org",
+   "github": "https://github.com/pandas-dev/pandas",
+   "stars": 50865,
+   "lastCommit": "2026-12-20",
+   "license": "BSD-3-Clause",
+   "verified": "2026-12-21"
   },
   {
    "id": "feature-stores",
@@ -4896,25 +6742,61 @@
    "id": "scikit-learn",
    "name": "scikit-learn",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "library",
+   "directory": "Training and fine-tuning",
+   "pricing": "Open source",
+   "description": "Classic machine learning in Python",
+   "website": "https://scikit-learn.org",
+   "github": "https://github.com/scikit-learn/scikit-learn",
+   "stars": 68634,
+   "lastCommit": "2026-12-21",
+   "license": "BSD-3-Clause",
+   "verified": "2026-12-21"
   },
   {
    "id": "xgboost",
    "name": "XGBoost",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "library",
+   "directory": "Training and fine-tuning",
+   "pricing": "Open source",
+   "description": "Gradient boosting for tabular data",
+   "website": "https://xgboost.ai",
+   "github": "https://github.com/dmlc/xgboost",
+   "stars": 29107,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "tensorflow",
    "name": "TensorFlow",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "library",
+   "directory": "Training and fine-tuning",
+   "pricing": "Open source",
+   "description": "Google's machine learning framework",
+   "website": "https://www.tensorflow.org",
+   "github": "https://github.com/tensorflow/tensorflow",
+   "stars": 200286,
+   "lastCommit": "2026-12-21",
+   "license": "Apache-2.0",
+   "verified": "2026-12-21"
   },
   {
    "id": "aws-sagemaker",
    "name": "AWS SageMaker",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "service",
+   "directory": "Cloud AI platforms",
+   "pricing": "Usage-based",
+   "description": "Build, train and deploy ML on AWS",
+   "website": "https://aws.amazon.com/sagemaker/",
+   "verified": "2026-12-21"
   },
   {
    "id": "vertex-ai",
@@ -5082,7 +6964,13 @@
    "id": "arc-agi",
    "name": "ARC-AGI",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "tool",
+   "directory": "Evaluation and observability",
+   "pricing": "Free",
+   "description": "Benchmark of novel reasoning puzzles",
+   "website": "https://arcprize.org",
+   "verified": "2026-12-21"
   },
   {
    "id": "humanity-s-last-exam",
@@ -5094,7 +6982,17 @@
    "id": "swe-bench",
    "name": "SWE-bench",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "tool",
+   "directory": "Evaluation and observability",
+   "pricing": "Open source",
+   "description": "Benchmark of real GitHub issues for coding agents",
+   "website": "https://www.swebench.com",
+   "github": "https://github.com/SWE-bench/SWE-bench",
+   "stars": 6354,
+   "lastCommit": "2026-09-18",
+   "license": "MIT",
+   "verified": "2026-12-21"
   },
   {
    "id": "metr-task-length-evals",
@@ -5196,7 +7094,13 @@
    "id": "sqlite",
    "name": "SQLite",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "tool",
+   "directory": "Documents and data",
+   "pricing": "Open source",
+   "description": "Small, embedded SQL database",
+   "website": "https://sqlite.org",
+   "verified": "2026-12-21"
   },
   {
    "id": "postgresql-backups",
@@ -5238,157 +7142,316 @@
    "id": "google-ai-essentials-coursera",
    "name": "Google AI Essentials (Coursera)",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "course",
+   "directory": "Learning",
+   "pricing": "Paid",
+   "description": "Beginner course on using AI at work",
+   "website": "https://grow.google/ai-essentials/",
+   "verified": "2026-12-21"
   },
   {
    "id": "generative-ai-for-everyone-deeplearning-ai",
    "name": "Generative AI for Everyone (DeepLearning.AI)",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "course",
+   "directory": "Learning",
+   "pricing": "Freemium",
+   "description": "Non-technical introduction to generative AI by Andrew Ng",
+   "website": "https://www.deeplearning.ai/courses/generative-ai-for-everyone/",
+   "verified": "2026-12-21"
   },
   {
    "id": "anthropic-academy-courses",
    "name": "Anthropic Academy courses",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "course",
+   "directory": "Learning",
+   "pricing": "Free",
+   "description": "Free courses on building with Claude",
+   "website": "https://www.anthropic.com/learn",
+   "verified": "2026-12-21"
   },
   {
    "id": "co-intelligence-ethan-mollick",
    "name": "Co-Intelligence (Ethan Mollick)",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "book",
+   "directory": "Learning",
+   "pricing": "Paid",
+   "description": "Living and working with AI",
+   "website": "https://www.penguinrandomhouse.com/books/741805/co-intelligence-by-ethan-mollick/",
+   "verified": "2026-12-21"
   },
   {
    "id": "aws-certified-ai-practitioner-aif-c01",
    "name": "AWS Certified AI Practitioner (AIF-C01)",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "certification",
+   "directory": "Learning",
+   "pricing": "Paid",
+   "description": "Foundational AWS AI certification",
+   "website": "https://aws.amazon.com/certification/certified-ai-practitioner/",
+   "verified": "2026-12-21"
   },
   {
    "id": "microsoft-azure-ai-fundamentals",
    "name": "Microsoft Azure AI Fundamentals",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "certification",
+   "directory": "Learning",
+   "pricing": "Paid",
+   "description": "Foundational Azure AI certification",
+   "website": "https://learn.microsoft.com/credentials/",
+   "verified": "2026-12-21"
   },
   {
    "id": "google-cloud-generative-ai-leader",
    "name": "Google Cloud Generative AI Leader",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "certification",
+   "directory": "Learning",
+   "pricing": "Paid",
+   "description": "Business-focused generative AI certification",
+   "website": "https://cloud.google.com/learn/certification/generative-ai-leader",
+   "verified": "2026-12-21"
   },
   {
    "id": "deeplearning-ai-short-courses",
    "name": "DeepLearning.AI short courses",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "course",
+   "directory": "Learning",
+   "pricing": "Free",
+   "description": "Short hands-on courses on LLMs, RAG and agents",
+   "website": "https://www.deeplearning.ai/short-courses/",
+   "verified": "2026-12-21"
   },
   {
    "id": "hugging-face-llm-and-agents-courses",
    "name": "Hugging Face LLM and Agents courses",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "course",
+   "directory": "Learning",
+   "pricing": "Free",
+   "description": "Free courses on LLMs, agents and more",
+   "website": "https://huggingface.co/learn",
+   "verified": "2026-12-21"
   },
   {
    "id": "full-stack-deep-learning",
    "name": "Full Stack Deep Learning",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "course",
+   "directory": "Learning",
+   "pricing": "Free",
+   "description": "Course on building and shipping AI products",
+   "website": "https://fullstackdeeplearning.com",
+   "verified": "2026-12-21"
   },
   {
    "id": "roadmap-sh-ai-engineer",
    "name": "roadmap.sh AI Engineer",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "course",
+   "directory": "Learning",
+   "pricing": "Free",
+   "description": "Step-by-step AI engineer roadmap",
+   "website": "https://roadmap.sh/ai-engineer",
+   "verified": "2026-12-21"
   },
   {
    "id": "ai-engineering-chip-huyen",
    "name": "AI Engineering (Chip Huyen)",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "book",
+   "directory": "Learning",
+   "pricing": "Paid",
+   "description": "Building applications with foundation models",
+   "website": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
+   "verified": "2026-12-21"
   },
   {
    "id": "build-a-large-language-model-from-scratch-sebastian-raschka",
    "name": "Build a Large Language Model from Scratch (Sebastian Raschka)",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "book",
+   "directory": "Learning",
+   "pricing": "Paid",
+   "description": "Implement a GPT-style model step by step",
+   "website": "https://www.manning.com/books/build-a-large-language-model-from-scratch",
+   "github": "https://github.com/rasbt/LLMs-from-scratch",
+   "stars": 110321,
+   "lastCommit": "2026-12-17",
+   "verified": "2026-12-21"
   },
   {
    "id": "hands-on-large-language-models-alammar-and-grootendorst",
    "name": "Hands-On Large Language Models (Alammar and Grootendorst)",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "book",
+   "directory": "Learning",
+   "pricing": "Paid",
+   "description": "Visual, practical guide to LLMs",
+   "website": "https://www.oreilly.com/library/view/hands-on-large-language/9781098150952/",
+   "verified": "2026-12-21"
   },
   {
    "id": "aws-certified-generative-ai-developer-professional",
    "name": "AWS Certified Generative AI Developer – Professional",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "certification",
+   "directory": "Learning",
+   "pricing": "Paid",
+   "description": "Professional certification for building GenAI on AWS",
+   "website": "https://aws.amazon.com/certification/",
+   "verified": "2026-12-21"
   },
   {
    "id": "azure-ai-apps-and-agents-developer-successor-to-ai-102",
    "name": "Azure AI apps and agents developer (successor to AI-102)",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "certification",
+   "directory": "Learning",
+   "pricing": "Paid",
+   "description": "Azure certification for building AI apps and agents",
+   "website": "https://learn.microsoft.com/credentials/",
+   "verified": "2026-12-21"
   },
   {
    "id": "claude-certified-architect-foundations",
    "name": "Claude Certified Architect – Foundations",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "certification",
+   "directory": "Learning",
+   "pricing": "Paid",
+   "description": "Anthropic certification for designing Claude solutions",
+   "website": "https://www.anthropic.com/learn",
+   "verified": "2026-12-21"
   },
   {
    "id": "nvidia-generative-ai-llms-associate",
    "name": "NVIDIA Generative AI LLMs Associate",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "certification",
+   "directory": "Learning",
+   "pricing": "Paid",
+   "description": "NVIDIA associate certification for LLMs",
+   "website": "https://www.nvidia.com/en-us/learn/certification/",
+   "verified": "2026-12-21"
   },
   {
    "id": "machine-learning-specialization-andrew-ng",
    "name": "Machine Learning Specialization (Andrew Ng)",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "course",
+   "directory": "Learning",
+   "pricing": "Freemium",
+   "description": "Foundational machine learning course",
+   "website": "https://www.deeplearning.ai/courses/machine-learning-specialization/",
+   "verified": "2026-12-21"
   },
   {
    "id": "deep-learning-specialization",
    "name": "Deep Learning Specialization",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "course",
+   "directory": "Learning",
+   "pricing": "Freemium",
+   "description": "Neural networks and deep learning foundations",
+   "website": "https://www.deeplearning.ai/courses/deep-learning-specialization/",
+   "verified": "2026-12-21"
   },
   {
    "id": "fast-ai",
    "name": "fast.ai",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "course",
+   "directory": "Learning",
+   "pricing": "Free",
+   "description": "Practical deep learning course",
+   "website": "https://course.fast.ai",
+   "verified": "2026-12-21"
   },
   {
    "id": "stanford-cs336-language-modeling-from-scratch",
    "name": "Stanford CS336 Language Modeling from Scratch",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "course",
+   "directory": "Learning",
+   "pricing": "Free",
+   "description": "Build a language model from the ground up",
+   "website": "https://stanford-cs336.github.io",
+   "verified": "2026-12-21"
   },
   {
    "id": "designing-machine-learning-systems-chip-huyen",
    "name": "Designing Machine Learning Systems (Chip Huyen)",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "book",
+   "directory": "Learning",
+   "pricing": "Paid",
+   "description": "Production ML system design",
+   "website": "https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/",
+   "verified": "2026-12-21"
   },
   {
    "id": "hands-on-machine-learning-aur-lien-g-ron",
    "name": "Hands-On Machine Learning (Aurélien Géron)",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "book",
+   "directory": "Learning",
+   "pricing": "Paid",
+   "description": "Practical ML with scikit-learn and deep learning",
+   "website": "https://www.oreilly.com/library/view/hands-on-machine-learning/9781098125967/",
+   "verified": "2026-12-21"
   },
   {
    "id": "google-cloud-professional-machine-learning-engineer",
    "name": "Google Cloud Professional Machine Learning Engineer",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "certification",
+   "directory": "Learning",
+   "pricing": "Paid",
+   "description": "Professional ML certification on Google Cloud",
+   "website": "https://cloud.google.com/learn/certification/machine-learning-engineer",
+   "verified": "2026-12-21"
   },
   {
    "id": "aws-certified-machine-learning-engineer-associate",
    "name": "AWS Certified Machine Learning Engineer – Associate",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "certification",
+   "directory": "Learning",
+   "pricing": "Paid",
+   "description": "Associate certification for ML engineering on AWS",
+   "website": "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/",
+   "verified": "2026-12-21"
   },
   {
    "id": "vllm-and-kubernetes-docs",
@@ -5412,31 +7475,61 @@
    "id": "designing-data-intensive-applications-martin-kleppmann",
    "name": "Designing Data-Intensive Applications (Martin Kleppmann)",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "book",
+   "directory": "Learning",
+   "pricing": "Paid",
+   "description": "Foundations of reliable, scalable data systems",
+   "website": "https://dataintensive.net",
+   "verified": "2026-12-21"
   },
   {
    "id": "certified-kubernetes-administrator-cka",
    "name": "Certified Kubernetes Administrator (CKA)",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "certification",
+   "directory": "Learning",
+   "pricing": "Paid",
+   "description": "Kubernetes administration certification",
+   "website": "https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/",
+   "verified": "2026-12-21"
   },
   {
    "id": "hashicorp-terraform-associate",
    "name": "HashiCorp Terraform Associate",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "certification",
+   "directory": "Learning",
+   "pricing": "Paid",
+   "description": "Terraform infrastructure-as-code certification",
+   "website": "https://developer.hashicorp.com/certifications/infrastructure-automation",
+   "verified": "2026-12-21"
   },
   {
    "id": "nvidia-agentic-ai-professional",
    "name": "NVIDIA Agentic AI Professional",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "certification",
+   "directory": "Learning",
+   "pricing": "Paid",
+   "description": "NVIDIA professional certification for agentic AI",
+   "website": "https://www.nvidia.com/en-us/learn/certification/",
+   "verified": "2026-12-21"
   },
   {
    "id": "owasp-genai-security-project",
    "name": "OWASP GenAI Security Project",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "course",
+   "directory": "Learning",
+   "pricing": "Free",
+   "description": "Free guidance on securing generative AI apps",
+   "website": "https://genai.owasp.org",
+   "verified": "2026-12-21"
   },
   {
    "id": "nist-ai-rmf-playbook",
@@ -5448,19 +7541,37 @@
    "id": "the-alignment-problem-brian-christian",
    "name": "The Alignment Problem (Brian Christian)",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "book",
+   "directory": "Learning",
+   "pricing": "Paid",
+   "description": "How machine learning learns values",
+   "website": "https://brianchristian.org/the-alignment-problem/",
+   "verified": "2026-12-21"
   },
   {
    "id": "iapp-ai-governance-professional-aigp",
    "name": "IAPP AI Governance Professional (AIGP)",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "certification",
+   "directory": "Learning",
+   "pricing": "Paid",
+   "description": "AI governance certification",
+   "website": "https://iapp.org/certify/aigp/",
+   "verified": "2026-12-21"
   },
   {
    "id": "isaca-advanced-in-ai-audit-aaia",
    "name": "ISACA Advanced in AI Audit (AAIA)",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "certification",
+   "directory": "Learning",
+   "pricing": "Paid",
+   "description": "AI audit certification for IT auditors",
+   "website": "https://www.isaca.org/credentialing/aaia",
+   "verified": "2026-12-21"
   },
   {
    "id": "iso-iec-42001-lead-implementer",
@@ -5484,7 +7595,13 @@
    "id": "prediction-machines-agrawal-gans-and-goldfarb",
    "name": "Prediction Machines (Agrawal, Gans and Goldfarb)",
    "stages": [],
-   "categories": []
+   "categories": [],
+   "kind": "book",
+   "directory": "Learning",
+   "pricing": "Paid",
+   "description": "The economics of AI",
+   "website": "https://www.predictionmachines.ai",
+   "verified": "2026-12-21"
   },
   {
    "id": "co-intelligence",
@@ -5498,5 +7615,6 @@
    "stages": [],
    "categories": []
   }
- ]
+ ],
+ "checked": "2026-12-21"
 }

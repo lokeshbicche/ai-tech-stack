@@ -167,7 +167,7 @@ function start(d) {
     const cats = t.categories.map(c => catById.get(c)).filter(Boolean);
     const where = seen.get(t.id) || [];
     const row = (k, v) => v ? `<dt>${esc(k)}</dt><dd>${v}</dd>` : "";
-    $("dlgb").innerHTML = `<h3 id="dlgt">${esc(t.name)}</h3><p class="sum">${t.aliases ? `Also called ${esc(t.aliases.join(", "))}. ` : ""}${t.license ? `Classified ${esc(fmtDate(t.verified))}.` : "Not yet classified in the comparison."}</p>
+    $("dlgb").innerHTML = `<h3 id="dlgt">${esc(t.name)}</h3>${t.directory ? `<p><a class="btn" href="tools.html#tool-${esc(t.id)}">Open in the tools directory</a></p>` : ""}<p class="sum">${t.aliases ? `Also called ${esc(t.aliases.join(", "))}. ` : ""}${t.license ? `Classified ${esc(fmtDate(t.verified))}.` : "Not yet classified in the comparison."}</p>
       <dl>${row("Learning stage", esc(t.stages.map(s => `${s}. ${stageName(s)}`).join("; ")))}${row("Categories", esc(cats.map(c => c.name).join("; ")))}${row("Comparison group", esc(t.group))}${row("Licence", esc(t.license))}${row("Hosting", esc(t.hosting))}${row("Cost", esc(t.cost))}${row("Enterprise ready", esc(t.readiness))}</dl>
       ${cats.length ? `<p class="from">What its category is for</p><ul>${cats.map(c => `<li><b>${esc(c.name)}:</b> ${esc(c.purpose)}. Start with ${esc(c.startWith)}.</li>`).join("")}</ul>` : ""}
       ${where.length ? `<p class="from">Also appears in</p><ul>${where.map(w => `<li><a href="#${esc(w.anchor)}" data-close>${esc(w.section)}</a>: ${esc(w.title)}</li>`).join("")}</ul>` : ""}`;

@@ -21,6 +21,7 @@ d.industries.forEach(p => need.push(...p.tools));
 d.learning.forEach(l => need.push(...l.courses, ...l.books, ...l.certifications));
 const missing = [...new Set(need.filter(n => !names.has(n.toLowerCase())))];
 if (missing.length) { console.error(`✗ not in technologies.json: ${missing.join(", ")}`); bad++; }
+for (const t of d.technologies.items.filter(t => t.directory)) for (const k of ["description", "pricing", "kind", "website"]) if (!t[k]) { console.error(`✗ directory entry ${t.name} has no ${k}`); bad++; }
 for (const r of d.references) if (!r.url) { console.error(`✗ reference without a link: ${r.name}`); bad++; }
 for (const m of d.pricing.models) if (!d.pricing.sources[m.source]) { console.error(`✗ price without a source: ${m.model}`); bad++; }
 for (const c of d.categories) if (!d.stages.some(s => s.id === c.stage)) { console.error(`✗ bad stage on ${c.name}`); bad++; }
