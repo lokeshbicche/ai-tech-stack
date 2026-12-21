@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Tech Stack</title>
-<meta name="description" content="An interactive map of the AI engineering tech stack, from foundations to enterprise production: 9 learning stages, 56 categories, a six-step AI-SDLC tool map, AI tools for 18 IT roles, 25 new and future AI roles with their stacks, a 12-layer global AI stack and architecture references.">
+<meta name="description" content="An interactive map of the AI engineering tech stack, from foundations to enterprise production: 9 learning stages, 56 categories, a six-step AI-SDLC tool map, AI tools for 18 IT roles, 25 new and future AI roles with their stacks, career paths, projects to build, architecture patterns, industry use cases, a tool comparison, courses and certifications, AI governance, model and GPU prices with a cost estimator, a glossary, a 12-layer global AI stack and architecture references.">
 <meta property="og:title" content="AI Tech Stack">
 <meta property="og:description" content="AI tech stack, from first line of code to enterprise production. Nine stages in learning order, searchable.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -58,15 +58,29 @@ input:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-of
 .refs{margin-top:44px}.refs ol{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:10px}.refs li{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}.refs .p{font-weight:600;color:var(--accInk);min-width:1.6em}.refs a{color:var(--ink);font-weight:600}.refs small{display:block;color:var(--mute);font-size:14px}
 .layers{display:flex;flex-direction:column;gap:4px;margin-top:18px}.layer{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:12px;align-items:center;padding:12px 16px;border-radius:10px;background:var(--card);border:1px solid var(--line)}.layer b{font-weight:600}.layer span{color:var(--mute);font-size:14px}.layer.os{background:var(--ink);color:var(--bg)}.layer.os span{color:var(--bg);opacity:.8}@media(max-width:600px){.layer{grid-template-columns:1fr;gap:2px}}
 .note{color:var(--mute);font-size:13px;margin-top:28px}
-.phases{display:grid;grid-template-columns:2fr 3fr 1.4fr;gap:4px;margin-top:18px}.phase{padding:10px 14px;border-radius:10px;background:var(--ink);color:var(--bg)}.phase b{font-weight:600}.phase span{display:block;font-size:13px;opacity:.75}#sdlc{margin-top:14px}.risk{margin-top:14px;padding:12px 16px;border-radius:12px;border:1px solid var(--acc);font-size:15px}.risk b{color:var(--accInk)}.roles{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}#rolecard{margin-top:14px}.uses{display:grid;gap:10px}.use{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px;align-items:start;padding-top:10px;border-top:1px solid var(--line)}.use b{font-weight:600;font-size:15px}.from{font-size:14px;color:var(--mute)}.from b{color:var(--ink);font-weight:600}#nrg{margin-top:14px}@media(max-width:600px){.use{grid-template-columns:1fr;gap:6px}}@media(max-width:600px){.phases{grid-template-columns:1fr}}
+.phases{display:grid;grid-template-columns:2fr 3fr 1.4fr;gap:4px;margin-top:18px}.phase{padding:10px 14px;border-radius:10px;background:var(--ink);color:var(--bg)}.phase b{font-weight:600}.phase span{display:block;font-size:13px;opacity:.75}#sdlc{margin-top:14px}.risk{margin-top:14px;padding:12px 16px;border-radius:12px;border:1px solid var(--acc);font-size:15px}.risk b{color:var(--accInk)}.roles{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}#rolecard{margin-top:14px}.uses{display:grid;gap:10px}.use{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px;align-items:start;padding-top:10px;border-top:1px solid var(--line)}.use b{font-weight:600;font-size:15px}.from{font-size:14px;color:var(--mute)}.from b{color:var(--ink);font-weight:600}#nrg{margin-top:14px}
+html{scroll-padding-top:72px}.jump{display:flex;gap:6px;overflow-x:auto;padding:10px 0;margin-top:18px;background:var(--bg)}.jump a{flex:none;font-size:14px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);color:var(--ink);text-decoration:none}.jump a:hover{border-color:var(--acc)}@media(min-width:900px){.jump{position:sticky;top:0;z-index:5}}
+.steps{margin:0;padding-left:1.3em;display:grid;gap:4px;font-size:15px}.steps li::marker{color:var(--accInk);font-weight:600}
+.sub{font-size:17px;font-weight:600;margin:26px 0 10px}.sub .sum{font-weight:400;margin-left:8px}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px;background:var(--card);border-radius:12px}th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line)}th{font-weight:600;color:var(--mute)}
+select.btn{padding:0 12px}
+.check{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:8px}.check label{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border-radius:10px;background:var(--card);border:1px solid var(--line);cursor:pointer;font-size:15px}.check input{width:20px;height:20px;accent-color:var(--acc);flex:none;margin-top:2px}
+.bars{display:grid;gap:6px}.brow{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) minmax(0,11em);gap:12px;align-items:center;font-size:14px}.brow small{color:var(--mute)}.track{height:10px;border-radius:5px;background:var(--line)}.track i{display:block;height:10px;border-radius:5px;background:var(--acc)}@media(max-width:700px){.brow{grid-template-columns:1fr;gap:4px;padding-bottom:6px}}
+.calc{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px}.calc label{display:grid;gap:4px;font-size:14px;color:var(--mute)}.calc input{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.tips{margin:0;padding-left:1.2em;display:grid;gap:4px;max-width:80ch}
+.terms{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:8px;margin:0}.term{padding:12px 14px;border-radius:10px;background:var(--card);border:1px solid var(--line)}.term dt{font-weight:600}.term dd{margin:2px 0 0;color:var(--mute);font-size:15px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:9em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8.5em;margin-inline-start:-9em;color:var(--mute)}}
+@media(max-width:600px){.use{grid-template-columns:1fr;gap:6px}}@media(max-width:600px){.phases{grid-template-columns:1fr}}
 @media(max-width:860px){.scale{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:22px}.stage{min-height:120px}}
 @media(prefers-reduced-motion:no-preference){.stage,.cat{transition:background .15s,color .15s}}
 </style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <main>
 <h1>AI tech stack, from first line of code to enterprise production</h1>
 <p class="lead">Nine stages in learning order. Pick a stage on the scale, or search any tool to see where it fits, what it is for and what to learn first.</p>
+<nav class="jump" aria-label="Sections"><a href="#scale">Stages</a><a href="#sh">AI-SDLC</a><a href="#ro">By role</a><a href="#nr">New AI roles</a><a href="#cp">Career paths</a><a href="#pj">Projects</a><a href="#pt">Patterns</a><a href="#in">Industries</a><a href="#ct">Compare tools</a><a href="#le">Learn</a><a href="#gv">Governance</a><a href="#co">Cost</a><a href="#gl">Glossary</a><a href="#gh">Global stack</a><a href="#rh">References</a></nav>
 <div class="read" id="read"></div>
 <nav class="scale" id="scale" aria-label="Learning stages"></nav>
 <div class="tools">
@@ -79,6 +93,15 @@ input:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-of
 <section class="refs" aria-labelledby="sh"><h2 id="sh">AI-SDLC: which tool helps at each step</h2><p class="lead">The software lifecycle with AI agents at every step, not just autocomplete. People set the intent and review the output; agents do most of the drafting and building. AWS calls its version AI-DLC, worked in short cycles of hours or days called bolts instead of two-week sprints.</p><div class="phases" id="phases"></div><div class="grid" id="sdlc"></div><p class="risk"><b>Main risks:</b> code that is almost right, security holes and too little review. That is why specs, tests and human sign-off matter more than they did before.</p></section>
 <section class="refs" aria-labelledby="ro"><h2 id="ro">AI tools by role</h2><p class="lead">The main roles in software and IT, and which AI tools each one uses for what. Pick a role.</p><div class="roles" id="roles" role="group" aria-label="Roles"></div><article class="cat" id="rolecard" aria-live="polite"></article></section>
 <section class="refs" aria-labelledby="nr"><h2 id="nr">New AI roles, today and next</h2><p class="lead">Jobs that AI has created or is creating, each with its own tech stack and the role people usually move in from. "Here now" roles are hiring today; "Emerging" ones are appearing in early teams; "Next wave" is our forecast for the next few years.</p><div class="roles" id="nrf" role="group" aria-label="When"></div><div class="grid" id="nrg"></div></section>
+<section class="refs" aria-labelledby="cp"><h2 id="cp">AI career paths</h2><p class="lead">How to move from a role you have today into an AI role, in five steps. Times assume part-time study alongside a job.</p><div class="grid" id="cpg"></div></section>
+<section class="refs" aria-labelledby="pj"><h2 id="pj">AI projects to build</h2><p class="lead">Hands-on projects from beginner to enterprise, one or more for each learning stage. Each one builds on the last.</p><div class="grid" id="pjg"></div></section>
+<section class="refs" aria-labelledby="pt"><h2 id="pt">AI architecture patterns</h2><p class="lead">The common shapes of AI systems and when each one fits. Start with the simplest pattern that works and add agents only when you need them.</p><div class="grid" id="ptg"></div></section>
+<section class="refs" aria-labelledby="in"><h2 id="in">AI use cases by industry</h2><p class="lead">Where AI is used in each industry, which patterns and tools fit, and what to watch out for.</p><div class="grid" id="ing"></div></section>
+<section class="refs" aria-labelledby="ct"><h2 id="ct">Tool comparison</h2><p class="lead">Open source or not, self-host or SaaS, how you pay, and how ready each tool is for enterprise use. Readiness is our judgement of maturity, support and security features.</p><div class="tools"><label for="tcf" class="sum">Category</label><select id="tcf" class="btn"></select></div><div class="scroll"><table class="stack"><thead><tr><th>Category</th><th>Tool</th><th>Open source</th><th>Hosting</th><th>Cost</th><th>Enterprise ready</th></tr></thead><tbody id="tcb"></tbody></table></div></section>
+<section class="refs" aria-labelledby="le"><h2 id="le">Learning resources and certifications</h2><p class="lead">Courses, books and certifications mapped to roles. Certification names change often, so check the provider's page before you book an exam.</p><div class="grid" id="leg"></div></section>
+<section class="refs" aria-labelledby="gv"><h2 id="gv">AI governance and responsible AI</h2><p class="lead">The rules that matter most for teams in India and those selling to Europe and the US, plus a checklist to run before launch. This is a summary, not legal advice.</p><div class="grid" id="gvg"></div><h3 class="sub">Risk and ethics checklist <span class="sum" id="ckn"></span></h3><ol class="check" id="ckl"></ol></section>
+<section class="refs" aria-labelledby="co"><h2 id="co">Cost and pricing</h2><p class="lead">Model prices per million tokens, GPU rental per hour, a quick monthly estimate and ways to spend less. Prices from public price trackers, checked December 2026; confirm on each provider's page before you budget.</p><h3 class="sub">Model API prices, US$ per million tokens (bar shows output price)</h3><div class="bars" id="mpb"></div><h3 class="sub">Cloud GPU rental, median on-demand US$ per GPU hour</h3><div class="bars" id="gpb"></div><h3 class="sub">Monthly cost estimate</h3><form class="calc" id="calc"><label>Model<select id="cm" class="btn"></select></label><label>Requests per day<input id="cr" type="number" min="0" value="1000"></label><label>Input tokens per request<input id="ci" type="number" min="0" value="2000"></label><label>Output tokens per request<input id="cn" type="number" min="0" value="500"></label></form><p class="risk" id="cout" aria-live="polite"></p><h3 class="sub">Ways to spend less</h3><ul class="tips"><li>Route easy requests to small models such as Haiku, Luna or Flash-Lite and keep big models for hard ones.</li><li>Use prompt caching for long, repeated instructions and documents.</li><li>Use batch APIs for work that can wait; they are typically half price.</li><li>Trim context: retrieve fewer, better chunks and summarise old history.</li><li>Cap output length and ask for structured output.</li><li>Set budgets and alerts per team in LiteLLM or your cloud.</li><li>Self-host open models only when volume is high and steady enough to keep GPUs busy.</li></ul></section>
+<section class="refs" aria-labelledby="gl"><h2 id="gl">Glossary</h2><p class="lead">Plain definitions of the terms used on this page.</p><div class="tools"><input type="search" id="glq" placeholder="Search a term, e.g. RAG, MCP, LoRA" aria-label="Search glossary"></div><dl class="terms" id="gll"></dl></section>
 <section class="refs" aria-labelledby="gh"><h2 id="gh">The global AI stack, top to bottom</h2><p class="lead">Twelve layers from the apps people use down to power and cooling. UniversalAIOS lives in the top layers and rents everything below.</p><div id="layers" class="layers"></div></section>
 <section class="refs" aria-labelledby="rh"><h2 id="rh">Enterprise architecture references</h2><p class="lead">Use AWS Well-Architected for standards, Google Cloud for reference designs and a technology landscape for tool selection. The stack above is a catalogue to choose from, not a list to build in full.</p><ol id="refs"></ol></section>
 <p class="note">Compiled from the UniversalAIOS master stack table, December 2026. "Start with" is the first pick for a personal, single-machine setup.</p>
@@ -268,6 +291,183 @@ $("nrg").innerHTML=NR.filter(r=>nrw==="All"||r[1]===nrw).map(([n,w,d,f,st,t])=>`
 }
 $("nrf").addEventListener("click",e=>{const b=e.target.closest("[data-w]");if(!b)return;nrw=b.dataset.w;drawNew()});
 drawNew();
+const ch=t=>`<div class="chips">${t.split("|").map(x=>`<span class="chip">${esc(x)}</span>`).join("")}</div>`;
+const CP=[
+["Software developer","AI engineer","4 to 6 months",["Call model APIs and get typed JSON back with Pydantic","Build a RAG app over your own documents with citations","Build an agent that uses tools through MCP","Add evals and tracing with promptfoo and Langfuse","Ship one public project and write up what you learned"]],
+["Fresh graduate","AI engineer","6 to 9 months",["Python, Git, Linux and SQL basics","Math and ML foundations: linear algebra, gradient descent, transformers","Projects 1 to 5 below, one per stage","Earn one foundational cloud AI certification","Contribute to an open-source AI project and build a portfolio"]],
+["QA and test engineer","AI evaluation engineer","3 to 4 months",["Learn how LLMs fail: hallucination, drift, prompt injection","Write test sets and run them with promptfoo or DeepEval","Score RAG answers with RAGAS and LLM-as-judge","Add red-team checks with garak","Put evals in CI so every change is scored"]],
+["DevOps and SRE","MLOps, LLMOps or AgentOps engineer","3 to 5 months",["Serve an open model with Ollama, then vLLM","Put LiteLLM in front of every model with budgets and fallbacks","Trace every call with OpenTelemetry and Langfuse","Autoscale GPU workloads with Kubernetes and KEDA","Write runbooks for agent incidents and rollbacks"]],
+["Data engineer","Knowledge and context architect","3 to 5 months",["Ingest PDFs and scans with Docling and OCR","Chunk with access-control metadata","Index in pgvector with hybrid search and a reranker","Add a knowledge graph for relationships with Neo4j","Measure retrieval quality and fix the weakest sources"]],
+["Data scientist","ML or LLM engineer","4 to 6 months",["Transformers from scratch and Hugging Face","Fine-tune with LoRA or QLoRA using Unsloth","Track runs with MLflow or Weights & Biases","Serve and quantise with vLLM","Compare your tuned model with an API model on cost and quality"]],
+["Security engineer","AI red teamer and AI security engineer","3 to 4 months",["Study the OWASP LLM and Agentic Top 10","Practise prompt injection and data-leak attacks in a lab","Automate attacks with garak and PyRIT","Add guardrails and PII masking with NeMo Guardrails and Presidio","Learn AI governance: NIST AI RMF and ISO 42001"]],
+["Product manager or business analyst","AI product manager","2 to 4 months",["Learn what models do well, badly and at what cost","Write PRDs with acceptance criteria and eval sets","Prototype with Lovable or Bolt","Model token cost per user and per task","Run one pilot and report quality, cost and adoption"]],
+["UX designer","Agent experience or conversational AI designer","3 months",["Design chat and voice flows with human handoff","Design approval, correction and undo for agent actions","Prototype with Figma AI and Streamlit","Test with real users and read traces in Langfuse","Build a pattern library for AI states: thinking, unsure, failed"]],
+["IT support or admin","AI automation specialist","2 to 3 months",["Automate tickets and reports with n8n or Copilot Studio","Build a RAG bot on your knowledge base","Connect Slack or Teams bots to Jira","Add approval steps for anything that changes systems","Measure time saved and tickets deflected"]],
+["Engineering manager","Head of AI or chief AI officer","6 to 12 months",["Write an AI usage policy and pick approved tools","Roll out one coding agent and measure delivery speed","Run a portfolio of pilots with clear ROI targets","Set up cost tracking and an AI risk register","Align with ISO 42001, the EU AI Act and India's DPDP Act"]]];
+$("cpg").innerHTML=CP.map(([f,t,d,s])=>`<article class="cat"><header><h3>${esc(f)} → ${esc(t)}</h3></header><p class="from">Typical time: <b>${esc(d)}</b></p><ol class="steps">${s.map(x=>`<li>${esc(x)}</li>`).join("")}</ol></article>`).join("");
+const PJ=[
+[1,"Beginner","Chat API with your own front end","A FastAPI service that calls Claude and streams answers to a simple web page.","Python|FastAPI|Claude API|Pydantic"],
+[2,"Beginner","Invoice and resume extractor","Turn PDFs into typed JSON with validation and retries.","Claude|JSON schema output|Pydantic|Parse-and-retry"],
+[3,"Beginner","Ship a site with a coding agent","Write a spec, let a coding agent build it, deploy with CI.","GitHub Spec Kit|Claude Code|CLAUDE.md|GitHub Actions|GitHub Pages"],
+[4,"Intermediate","Personal research agent","An agent that searches the web, takes notes and remembers your preferences.","LangGraph|MCP|Tavily|Mem0|SQLite"],
+[5,"Intermediate","Chat with your documents","RAG over your PDFs with citations, hybrid search and a reranker.","Docling|pgvector|BM25|Cross-encoder rerankers|LlamaIndex"],
+[6,"Intermediate","Eval and guardrail harness","Score project 5, block injection, mask PII and run it in CI.","RAGAS|promptfoo|Presidio|NeMo Guardrails|garak"],
+[7,"Advanced","Production deploy with cost control","Ship project 5 with a gateway, tracing, budgets and backups.","Docker Compose|LiteLLM|Langfuse|OpenTelemetry|PostgreSQL backups"],
+[8,"Advanced","Own model, tuned and served","Fine-tune a small open model for one task and serve it next to an API model.","Qwen|Unsloth|QLoRA|vLLM|MLflow"],
+[9,"Advanced","Voice receptionist","Answers calls, books appointments and sends WhatsApp follow-ups.","Pipecat|Whisper|Sarvam AI|Twilio|WhatsApp Business API"],
+[9,"Enterprise","UniversalAIOS capstone","A multi-agent OS with MCP tools, human approvals, RBAC, audit trail and a dashboard.","LangGraph|MCP gateway|Keycloak|OPA|Langfuse|Tauri|Kubernetes"]];
+$("pjg").innerHTML=PJ.map(([s,l,n,d,t])=>`<article class="cat"><header><h3>${esc(n)}</h3><span class="st">Stage ${s} · ${esc(l)}</span></header><p class="for">${esc(d)}</p>${ch(t)}</article>`).join("");
+const PT=[
+["Prompt plus structured output","One model call returns typed JSON.","Extraction, classification, short tasks.","The answer needs fresh or private data.","Claude|Pydantic|JSON schema output"],
+["RAG","Retrieve the most relevant chunks, then answer with citations.","Questions over documents that change.","The task needs several actions, not just an answer.","Docling|pgvector|Rerankers|LlamaIndex"],
+["Agentic RAG","An agent decides where to search, rewrites queries and checks its answer.","Hard questions across many sources.","A simple FAQ: it is slower and costs more.","LangGraph|Hybrid search|Tavily"],
+["GraphRAG","Combine a knowledge graph with vector search.","Relationships matter: owners, dependencies, people.","Flat document sets with no links.","Neo4j|GraphRAG|Graphiti"],
+["Tool-using agent","The model loops: think, call a tool, read the result.","Tasks that need APIs, code or browsing.","The steps are fixed and known: use a workflow.","Claude Agent SDK|MCP|Function calling"],
+["Workflow or prompt chain","Fixed steps in code with a model call at each step.","Repeatable business processes.","Open-ended problems.","LangGraph|n8n|Temporal"],
+["Router","Classify each request and send it to the cheapest model or specialist that can handle it.","Mixed traffic where cost matters.","One narrow task.","LiteLLM|RouteLLM|Portkey"],
+["Multi-agent supervisor","A supervisor splits work across specialist agents.","Broad tasks that split cleanly into parts.","Small tasks: every agent adds cost and failure points.","LangGraph supervisor|CrewAI|A2A protocol"],
+["Human-in-the-loop","The agent pauses for a person to approve risky steps.","Payments, emails, production changes, regulated work.","Low-risk bulk tasks.","LangGraph interrupts|Approval queues|Audit trails"],
+["Evaluator and optimiser","One model drafts, another critiques until it passes.","Quality-critical writing or code.","Latency-sensitive chat.","LLM-as-judge|promptfoo"],
+["Fine-tuned small model","Train a small model on your own examples.","High-volume narrow tasks where cost or speed matters.","Knowledge that changes often: use RAG.","Unsloth|QLoRA|vLLM"],
+["Long-term memory","Store facts and preferences across sessions.","Personal assistants and copilots.","Stateless APIs.","Mem0|Letta|Redis"]];
+$("ptg").innerHTML=PT.map(([n,w,u,a,t])=>`<article class="cat"><header><h3>${esc(n)}</h3></header><p class="for">${esc(w)}</p><p class="from">Use when: <b>${esc(u)}</b></p><p class="from">Avoid when: <b>${esc(a)}</b></p>${ch(t)}</article>`).join("");
+const IN=[
+["Banking and fintech","Fraud alerts, KYC document checks, customer service agents, credit memo drafting, regulatory reporting.","RAG over policies, human-in-the-loop for decisions, document extraction.","Docling|pgvector|LangGraph|Presidio|AWS Bedrock|Audit trails","RBI FREE-AI framework, DPDP Act, explainability of credit decisions."],
+["Insurance","Claims intake from photos and forms, underwriting summaries, policy Q&A.","Document extraction, vision models, workflow agents.","Vision-language models|Docling|n8n|LangGraph","Fair pricing, human review of claim denials."],
+["Healthcare","Clinical note drafting, discharge summaries, coding, patient triage chat.","Voice to text, RAG over guidelines, human sign-off.","Whisper|RAG|Llama Guard|Presidio|Azure AI Foundry","Patient privacy, HIPAA or DPDP, never unsupervised diagnosis."],
+["Retail and e-commerce","Product search, recommendations, catalogue writing, support chat, demand forecasts.","Hybrid search, routing to small models, agents for orders.","Qdrant|Hybrid search|LiteLLM|WhatsApp Business API","Hallucinated prices or stock, consumer protection rules."],
+["Manufacturing","Maintenance copilots over manuals, visual inspection, supply chain planning.","RAG over manuals, vision models, edge inference.","ColPali|Edge AI devices|Kafka|Knowledge graphs","Safety-critical decisions need human control; Annex I rules in the EU."],
+["Telecom","Network fault triage, customer care voice bots, plan recommendations.","Voice agents, log analysis agents, routing.","Pipecat|Sarvam AI|OpenTelemetry|Kafka","TRAI rules on calls and messages, call recording consent."],
+["Education","Tutors, grading help, lesson planning, regional-language content.","RAG over syllabus, guardrails, multilingual models.","Sarvam AI|NeMo Guardrails|Streamlit|Gemini","Children's data, cheating, EU AI Act high-risk for scoring."],
+["Government and public sector","Citizen service bots in local languages, document processing, scheme discovery.","RAG with citations, multilingual voice, strict access control.","Sarvam AI|Docling|Keycloak|Self-hosted vLLM","Data residency, public-authority rules, transparency to citizens."],
+["Legal","Contract review, clause search, case research, drafting.","RAG with citations, GraphRAG, evaluator loops.","Docling|GraphRAG|Claude|LLM-as-judge","Confidentiality, invented citations, lawyer sign-off."],
+["IT services and BPO","Coding agents on client projects, ticket automation, voice support at scale.","Coding agents, workflow agents, voice agents.","Claude Code|n8n|Jira|Pipecat|Langfuse","Client data rules, billing models shifting from hours to outcomes."]];
+$("ing").innerHTML=IN.map(([n,u,p,t,w])=>`<article class="cat"><header><h3>${esc(n)}</h3></header><p class="for">${esc(u)}</p><p class="from">Patterns: <b>${esc(p)}</b></p>${ch(t)}<p class="from">Watch out: <b>${esc(w)}</b></p></article>`).join("");
+const TC=[
+["Agent frameworks","LangGraph","Yes","Self-host or managed","Free, paid platform","High"],
+["Agent frameworks","Claude Agent SDK","SDK only","Self-host","Free SDK, pay per token","High"],
+["Agent frameworks","OpenAI Agents SDK","Yes","Self-host","Free SDK, pay per token","High"],
+["Agent frameworks","CrewAI","Yes","Self-host or cloud","Free, paid cloud","Medium"],
+["Agent frameworks","LlamaIndex","Yes","Self-host or cloud","Free, paid cloud","High"],
+["Agent frameworks","n8n","Source available","Self-host or cloud","Free self-host, paid cloud","Medium"],
+["Coding agents","Claude Code","No","Local CLI and cloud","Subscription or API","High"],
+["Coding agents","Cursor","No","Desktop app","Subscription","High"],
+["Coding agents","GitHub Copilot","No","SaaS","Subscription","High"],
+["Coding agents","Aider","Yes","Local","Free, pay for model","Medium"],
+["Coding agents","Cline","Yes","VS Code extension","Free, pay for model","Medium"],
+["Vector databases","pgvector","Yes","Self-host or managed Postgres","Free","High"],
+["Vector databases","Qdrant","Yes","Self-host or cloud","Free, paid cloud","High"],
+["Vector databases","Milvus","Yes","Self-host or cloud","Free, paid cloud","High"],
+["Vector databases","Weaviate","Yes","Self-host or cloud","Free, paid cloud","High"],
+["Vector databases","Chroma","Yes","Self-host or cloud","Free, paid cloud","Medium"],
+["Vector databases","Pinecone","No","SaaS","Usage-based","High"],
+["Observability","Langfuse","Yes","Self-host or cloud","Free self-host, paid cloud","High"],
+["Observability","LangSmith","No","SaaS or enterprise self-host","Free tier, paid","High"],
+["Observability","Arize Phoenix","Yes","Self-host or cloud","Free, paid cloud","Medium"],
+["LLM gateways","LiteLLM","Yes","Self-host","Free, paid enterprise","High"],
+["LLM gateways","Portkey","Gateway only","Self-host or cloud","Free tier, paid","Medium"],
+["Inference engines","vLLM","Yes","Self-host","Free, pay for GPUs","High"],
+["Inference engines","SGLang","Yes","Self-host","Free, pay for GPUs","Medium"],
+["Inference engines","Ollama","Yes","Local","Free","Medium"],
+["Evals and safety","promptfoo","Yes","Local or CI","Free, paid enterprise","Medium"],
+["Evals and safety","RAGAS","Yes","Library","Free","Medium"],
+["Evals and safety","DeepEval","Yes","Library plus cloud","Free, paid cloud","Medium"],
+["Evals and safety","NeMo Guardrails","Yes","Self-host","Free","Medium"],
+["Evals and safety","Presidio","Yes","Self-host","Free","High"],
+["Workflows and memory","Temporal","Yes","Self-host or cloud","Free, paid cloud","High"],
+["Workflows and memory","Mem0","Yes","Self-host or cloud","Free, paid cloud","Medium"],
+["Ingestion","Docling","Yes","Self-host","Free","Medium"],
+["Identity","Keycloak","Yes","Self-host","Free","High"],
+["Cloud AI platforms","AWS Bedrock","No","Managed cloud","Pay per token","High"],
+["Cloud AI platforms","Google Vertex AI","No","Managed cloud","Pay per token","High"],
+["Cloud AI platforms","Azure AI Foundry","No","Managed cloud","Pay per token","High"]];
+const tcats=["All",...new Set(TC.map(r=>r[0]))];
+$("tcf").innerHTML=tcats.map(c=>`<option>${esc(c)}</option>`).join("");
+function drawTC(){const c=$("tcf").value;$("tcb").innerHTML=TC.filter(r=>c==="All"||r[0]===c).map(r=>`<tr>${r.map(x=>`<td>${esc(x)}</td>`).join("")}</tr>`).join("")}
+$("tcf").addEventListener("change",drawTC);drawTC();
+const LE=[
+["Everyone starting out","Google AI Essentials (Coursera)|Generative AI for Everyone (DeepLearning.AI)|Anthropic Academy courses","Co-Intelligence (Ethan Mollick)","AWS Certified AI Practitioner (AIF-C01)|Microsoft Azure AI Fundamentals|Google Cloud Generative AI Leader"],
+["Developers and AI engineers","DeepLearning.AI short courses|Hugging Face LLM and Agents courses|Full Stack Deep Learning|roadmap.sh AI Engineer","AI Engineering (Chip Huyen)|Build a Large Language Model from Scratch (Sebastian Raschka)|Hands-On Large Language Models (Alammar and Grootendorst)","AWS Certified Generative AI Developer – Professional|Azure AI apps and agents developer (successor to AI-102)|Claude Certified Architect – Foundations|NVIDIA Generative AI LLMs Associate"],
+["ML engineers and data scientists","Machine Learning Specialization (Andrew Ng)|Deep Learning Specialization|fast.ai|Stanford CS336 Language Modeling from Scratch","Designing Machine Learning Systems (Chip Huyen)|Hands-On Machine Learning (Aurélien Géron)","Google Cloud Professional Machine Learning Engineer|AWS Certified Machine Learning Engineer – Associate"],
+["Ops, platform and cloud","vLLM and Kubernetes docs|Hugging Face inference guides|CNCF landscape","Designing Data-Intensive Applications (Martin Kleppmann)","Certified Kubernetes Administrator (CKA)|HashiCorp Terraform Associate|NVIDIA Agentic AI Professional"],
+["Security, risk and governance","OWASP GenAI Security Project|NIST AI RMF playbook","The Alignment Problem (Brian Christian)","IAPP AI Governance Professional (AIGP)|ISACA Advanced in AI Audit (AAIA)|ISO/IEC 42001 Lead Implementer"],
+["Product managers and leaders","Generative AI for Everyone|AWS and Google AI leader learning paths","Prediction Machines (Agrawal, Gans and Goldfarb)|Co-Intelligence","Google Cloud Generative AI Leader|AWS Certified AI Practitioner"]];
+$("leg").innerHTML=LE.map(([n,c,b,x])=>`<article class="cat"><header><h3>${esc(n)}</h3></header><p class="from">Courses</p>${ch(c)}<p class="from">Books</p>${ch(b)}<p class="from">Certifications</p>${ch(x)}</article>`).join("");
+const GV=[
+["EU AI Act","European Union","Risk-based law. Bans some uses, sets duties for general-purpose models and strict rules for high-risk systems.","Bans since Feb 2025; general-purpose model rules since Aug 2025; transparency labels from Aug 2026; high-risk (Annex III) from 2 Dec 2027 and AI in products (Annex I) from 2 Aug 2028, after the 2026 Digital Omnibus delay."],
+["DPDP Act 2023 and DPDP Rules 2025","India","Consent, notice, purpose limits, breach reporting and children's data for any personal data, including data in prompts and training sets.","Rules notified Nov 2025 and phased in; most duties apply from May 2027."],
+["India AI Governance Guidelines","India","Voluntary, principle-based guidance from MeitY. No AI-specific law yet; existing IT, data and sector rules apply.","Published Nov 2025."],
+["RBI FREE-AI framework","India, finance","Expectations for banks and NBFCs on AI governance, model risk, fairness and audit.","Published Aug 2025."],
+["GDPR","European Union","Personal data in prompts and outputs, data protection impact assessments, rights around automated decisions.","In force since 2018."],
+["NIST AI RMF","United States","Voluntary framework: govern, map, measure, manage. Widely used as a checklist worldwide.","Version 1.0 since 2023, with a generative AI profile."],
+["ISO/IEC 42001","Global","Certifiable AI management system standard, like ISO 27001 for AI.","Published 2023."],
+["HIPAA","United States, health","Rules for patient data in any AI that touches health records.","In force."]];
+$("gvg").innerHTML=GV.map(([n,r,w,d])=>`<article class="cat"><header><h3>${esc(n)}</h3><span class="st">${esc(r)}</span></header><p class="for">${esc(w)}</p><p class="from">Key dates: <b>${esc(d)}</b></p></article>`).join("");
+const CK=["We know what data goes into every prompt and where it is processed","Personal data is masked or has consent and a lawful purpose","Vendors contractually do not train on our data","Each use case is classified by risk tier (EU AI Act, internal policy)","Red-team testing is done before launch","Guardrails block injection, jailbreaks and off-topic use","A person approves risky actions: payments, emails, production changes","Outputs are tested for bias across user groups","Users are told when they talk to AI, and AI content is labelled","Every AI system has a named owner","Prompts, tool calls and decisions are kept in an audit trail","Evals run in CI and quality is monitored after launch","There is an incident process for AI failures","Cost budgets and alerts are set per team"];
+let ck={};try{ck=JSON.parse(localStorage.getItem("aitsCk")||"{}")}catch(e){}
+function drawCK(){const n=CK.filter((_,i)=>ck[i]).length;$("ckn").textContent=`${n} of ${CK.length} done`;$("ckl").innerHTML=CK.map((x,i)=>`<li><label><input type="checkbox" id="ck${i}" data-k="${i}"${ck[i]?" checked":""}> ${esc(x)}</label></li>`).join("")}
+$("ckl").addEventListener("change",e=>{const k=e.target.dataset.k;if(k==null)return;ck[k]=e.target.checked;try{localStorage.setItem("aitsCk",JSON.stringify(ck))}catch(e){}const n=CK.filter((_,i)=>ck[i]).length;$("ckn").textContent=`${n} of ${CK.length} done`});
+drawCK();
+const MP=[
+["Anthropic","Claude Fable 5.2",8,40],["Anthropic","Claude Opus 5.5",4,20],["Anthropic","Claude Sonnet 5.5",2,10],["Anthropic","Claude Haiku 5.5",.1,.5],
+["OpenAI","GPT-6.3 Astra",8,40],["OpenAI","GPT-6.2 Sol",2,10],["OpenAI","GPT-6 Luna",.1,.5],
+["Google","Gemini 4 Carbon",4,20],["Google","Gemini 4 Hydrogen",1.5,7.5],["Google","Gemini 3.1 Flash-Lite",.25,1.5],
+["DeepSeek","DeepSeek V4 Pro",1.32,3.96],["Alibaba","Qwen3.8 Max",2,6]];
+const mx=Math.max(...MP.map(m=>m[3]));
+const usd=v=>"$"+v.toLocaleString("en-US",{minimumFractionDigits:v%1?2:0,maximumFractionDigits:2});
+$("mpb").innerHTML=MP.map(([p,n,i,o])=>`<div class="brow"><span><b>${esc(n)}</b> <small>${esc(p)}</small></span><span class="track"><i style="width:${Math.max(o/mx*100,1)}%"></i></span><span>${usd(i)} in · ${usd(o)} out</span></div>`).join("");
+const GP=[["NVIDIA L4",.77],["NVIDIA L40S",1.69],["NVIDIA A100",1.99],["NVIDIA H100",3.67],["NVIDIA H200",4.77],["NVIDIA B200",8.5]];
+$("gpb").innerHTML=GP.map(([n,v])=>`<div class="brow"><span><b>${esc(n)}</b></span><span class="track"><i style="width:${v/8.5*100}%"></i></span><span>${usd(v)} per hour</span></div>`).join("");
+$("cm").innerHTML=MP.map(([p,n],i)=>`<option value="${i}"${n==="Claude Sonnet 5.5"?" selected":""}>${esc(n)}</option>`).join("");
+function calc(){const m=MP[+$("cm").value],r=+$("cr").value||0,a=+$("ci").value||0,b=+$("cn").value||0;const mo=r*30*(a*m[2]+b*m[3])/1e6;$("cout").textContent=`About ${usd(mo)} a month (${usd(mo/30)} a day) on ${m[1]}, before caching or batch discounts.`}
+for(const id of["cm","cr","ci","cn"])$(id).addEventListener("input",calc);
+$("calc").addEventListener("submit",e=>e.preventDefault());calc();
+const GLS=[
+["Agent","An AI system that decides its own next steps and uses tools in a loop to reach a goal."],
+["Agentic AI","Software where AI agents plan and act, not just answer."],
+["A2A","Agent-to-agent protocol: a standard way for agents from different vendors to talk to each other."],
+["Agent Skills","Folders of instructions and scripts an agent loads only when a task needs them."],
+["Chunking","Splitting documents into pieces small enough to embed and retrieve."],
+["Context window","How many tokens a model can read at once, including the prompt and its answer."],
+["Context engineering","Choosing exactly what the model sees at each step: instructions, data, tools and history."],
+["Distillation","Training a small model to copy a big model's answers."],
+["DPO","Direct preference optimisation: tuning a model on pairs of better and worse answers."],
+["Embedding","A list of numbers that captures meaning, so similar texts have similar numbers."],
+["Eval","A repeatable test that scores model or agent output."],
+["Few-shot","Putting a few worked examples in the prompt."],
+["Fine-tuning","Further training a model on your own examples."],
+["Guardrails","Checks that block unsafe, off-topic or leaking input and output."],
+["Hallucination","A confident answer that is false or made up."],
+["Human-in-the-loop","A person reviews or approves before the AI acts."],
+["Hybrid search","Combining keyword search (BM25) with vector search."],
+["Inference","Running a trained model to get an answer."],
+["KV cache","Memory of already-processed tokens that makes generation faster."],
+["LLM","Large language model: a model trained on huge text to predict the next token."],
+["LLM-as-judge","Using a model to grade another model's output."],
+["LoRA","Low-rank adaptation: fine-tuning a small add-on instead of the whole model."],
+["QLoRA","LoRA on a quantised model, so tuning fits on one GPU."],
+["MCP","Model Context Protocol: a standard plug for connecting AI apps to tools and data."],
+["Mixture of experts","A model that routes each token to a few specialist sub-networks, saving compute."],
+["Multimodal","Models that handle text plus images, audio or video."],
+["Open weights","Models whose trained weights you can download and run yourself."],
+["Prompt caching","Reusing an already-processed prompt prefix to cut cost and latency."],
+["Prompt injection","Hidden instructions in data that try to hijack a model."],
+["Quantisation","Storing model weights with fewer bits to save memory and speed up inference."],
+["RAG","Retrieval-augmented generation: fetch relevant data, then let the model answer from it."],
+["Agentic RAG","RAG where an agent decides what, where and how often to search."],
+["Reranker","A model that re-orders search results by true relevance."],
+["RLHF","Reinforcement learning from human feedback: tuning a model on human ratings."],
+["Small language model","A compact model that runs cheaply, often on a laptop or phone."],
+["Speculative decoding","A small model drafts tokens and a big model checks them, for faster answers."],
+["Structured output","Forcing the model to answer in a fixed format such as JSON."],
+["System prompt","Standing instructions that set a model's role and rules."],
+["Temperature","A setting for randomness: low is focused, high is creative."],
+["Token","A chunk of text, roughly three quarters of a word, that models read and are billed by."],
+["Tool calling","The model asks your code to run a function and reads the result."],
+["Vector database","A database that finds items by meaning using embeddings."],
+["Knowledge graph","Data stored as things and their relationships."]];
+function drawGL(){const q=$("glq").value.trim().toLowerCase();const r=GLS.filter(([t,d])=>!q||(t+" "+d).toLowerCase().includes(q));$("gll").innerHTML=r.length?r.map(([t,d])=>`<div class="term"><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join(""):`<div class="empty">No term matches.</div>`}
+$("glq").addEventListener("input",drawGL);drawGL();
 draw();
 }
 </script>
