@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Tech Stack</title>
+<meta name="description" content="An interactive map of the AI engineering tech stack, from foundations to enterprise production: 9 learning stages, 56 categories, a 12-layer global AI stack and architecture references.">
+<meta property="og:title" content="AI Tech Stack">
+<meta property="og:description" content="AI tech stack, from first line of code to enterprise production. Nine stages in learning order, searchable.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--ink:light-dark(#111,#ececee);--mute:light-dark(#55585f,#9da0a8);--card:light-dark(#f6f6f7,#1d1f22);--line:light-dark(#cfd1d5,#2c2f34);--acc:#ff4f00;--accInk:light-dark(#c23c00,#ff7a3d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.05;font-weight:600;margin:0;letter-spacing:-.02em}
+h2{font-size:22px;margin:0;font-weight:600}
+p{margin:0}
+.lead{color:var(--mute);max-width:66ch;margin-top:10px;font-size:17px}
+.read{display:flex;flex-wrap:wrap;gap:28px;margin:28px 0 14px}
+.read b{display:block;font-size:40px;font-weight:600;line-height:1}
+.read span{color:var(--mute);font-size:14px}
+.scale{position:relative;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:4px;padding-top:12px}
+.scale::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--ink)}
+.stage{all:unset;cursor:pointer;position:relative;padding:14px 8px 12px;border-radius:10px;min-height:150px;display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line)}
+.stage::before{content:"";position:absolute;top:-17px;left:12px;width:2px;height:14px;background:var(--ink)}
+.stage:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.stage .n{font-size:13px;color:var(--mute)}
+.stage .t{font-weight:600;font-size:15px;line-height:1.2}
+.stage .c{margin-top:auto;font-size:13px;color:var(--mute)}
+.stage .bar{height:6px;border-radius:3px;background:var(--line)}
+.stage .bar i{display:block;height:6px;border-radius:3px;background:var(--ink)}
+.stage[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.stage[aria-pressed=true] .n,.stage[aria-pressed=true] .c{color:var(--bg);opacity:.75}
+.stage[aria-pressed=true] .bar{background:color-mix(in srgb,var(--bg) 30%,transparent)}
+.stage[aria-pressed=true] .bar i{background:var(--acc)}
+.stage[aria-pressed=true]::before{background:var(--acc);height:20px;top:-23px;width:4px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:34px 0 18px}
+input[type=search]{flex:1 1 280px;font:inherit;font-size:16px;padding:0 16px;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+input:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.btn{font:inherit;font-size:14px;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.btn[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.sum{color:var(--mute);font-size:14px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px}
+.cat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.cat header{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.cat .st{font-size:13px;color:var(--mute);white-space:nowrap}
+.cat h3{margin:0;font-size:18px;font-weight:600;line-height:1.25}
+.cat .for{color:var(--mute);font-size:15px}
+.start{display:flex;gap:8px;align-items:center;font-size:14px;padding:8px 10px;border-radius:10px;border:1px solid var(--acc)}
+.start b{color:var(--accInk);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:13px;padding:3px 10px;border-radius:999px;border:1px solid var(--line)}
+.chip.hit{background:var(--acc);border-color:var(--acc);color:#fff}
+.empty{padding:40px;text-align:center;color:var(--mute)}
+.refs{margin-top:44px}.refs ol{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:10px}.refs li{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}.refs .p{font-weight:600;color:var(--accInk);min-width:1.6em}.refs a{color:var(--ink);font-weight:600}.refs small{display:block;color:var(--mute);font-size:14px}
+.layers{display:flex;flex-direction:column;gap:4px;margin-top:18px}.layer{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:12px;align-items:center;padding:12px 16px;border-radius:10px;background:var(--card);border:1px solid var(--line)}.layer b{font-weight:600}.layer span{color:var(--mute);font-size:14px}.layer.os{background:var(--ink);color:var(--bg)}.layer.os span{color:var(--bg);opacity:.8}@media(max-width:600px){.layer{grid-template-columns:1fr;gap:2px}}
+.note{color:var(--mute);font-size:13px;margin-top:28px}
+@media(max-width:860px){.scale{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:22px}.stage{min-height:120px}}
+@media(prefers-reduced-motion:no-preference){.stage,.cat{transition:background .15s,color .15s}}
+</style>
+</head>
+<body>
+<main>
+<h1>AI tech stack, from first line of code to enterprise production</h1>
+<p class="lead">Nine stages in learning order. Pick a stage on the scale, or search any tool to see where it fits, what it is for and what to learn first.</p>
+<div class="read" id="read"></div>
+<nav class="scale" id="scale" aria-label="Learning stages"></nav>
+<div class="tools">
+<input type="search" id="q" placeholder="Search a tool or topic, e.g. LangGraph, RAG, vLLM" aria-label="Search tools">
+<button class="btn" id="startOnly" aria-pressed="false">Only show where to start</button>
+<button class="btn" id="all">All stages</button>
+</div>
+<p class="sum" id="sum" aria-live="polite"></p>
+<section class="grid" id="grid"></section>
+<section class="refs" aria-labelledby="gh"><h2 id="gh">The global AI stack, top to bottom</h2><p class="lead">Twelve layers from the apps people use down to power and cooling. UniversalAIOS lives in the top layers and rents everything below.</p><div id="layers" class="layers"></div></section>
+<section class="refs" aria-labelledby="rh"><h2 id="rh">Enterprise architecture references</h2><p class="lead">Use AWS Well-Architected for standards, Google Cloud for reference designs and a technology landscape for tool selection. The stack above is a catalogue to choose from, not a list to build in full.</p><ol id="refs"></ol></section>
+<p class="note">Compiled from the UniversalAIOS master stack table, December 2026. "Start with" is the first pick for a personal, single-machine setup.</p>
+</main>
+<script>
+{
+const S=[
+["Foundations","Code, Linux, APIs, cloud basics"],
+["Models, prompting and context engineering","Talk to models reliably, with the right context"],
+["Build with AI tools","Specs, coding agents, CI"],
+["Agents","Orchestrate, remember, act"],
+["Knowledge and RAG","Feed agents the right data"],
+["Evaluate and secure","Prove quality, block harm"],
+["Ship and operate","Deploy, route, observe"],
+["Serve and tune models","Own the model layer"],
+["Products and delivery","Voice, mobile, SaaS, clients"]];
+const C=[
+[1,"Languages and runtimes","Backend services, UI, enterprise services, concurrency","Python and TypeScript","Python (asyncio, OOP, ThreadPoolExecutor)|TypeScript (Next.js, React)|Java (Spring Boot, Quarkus)|Go|Rust|Julia|SQL"],
+[1,"Math and ML foundations","Understanding what models do under the hood","Linear algebra and gradient descent by hand","Linear algebra|Gradient descent|Tokenizers|Transformers from scratch|Machine learning|NLP|Computer vision|Reinforcement learning"],
+[1,"Linux and shell","Running and debugging servers and agents","Bash on your own machine","Bash scripting|File system|Users and permissions|Process monitoring|Environment variables"],
+[1,"API development","Exposing the OS and agents as clean APIs","FastAPI with Pydantic","FastAPI|Pydantic|Dependency injection|CORS|REST CRUD|GraphQL (Strawberry, Graphene)|N+1 fixes|API versioning"],
+[1,"Cloud fundamentals and networking","Hosting securely and keeping costs in check","One AWS account with a budget alert","AWS EC2|S3|RDS|Lambda|VPC and subnets|NAT|Security groups|IAM policies|Cross-account roles|AWS Budgets|GCP Cloud Run|Azure|VPS hosting"],
+[2,"Hosted model APIs","Frontier and regional-language LLMs","Claude plus one other","Claude|OpenAI|Gemini|Mistral|Groq|Sarvam AI"],
+[2,"Open and small models","Private, cheap or offline use","Qwen or Llama on Ollama","Llama|Qwen|DeepSeek|Gemma|Phi|Mistral open weights"],
+[2,"Prompting and structured output","Reliable, typed answers from models","Pydantic with JSON schema output","Few-shot|Chain of thought|Token counting|JSON schema output|Nested Pydantic models|Discriminated unions|Parse-and-retry|Prompt management and versioning"],
+[2,"Context engineering","Giving the model exactly the right context at each step, within its window","Prompt caching plus compaction","RAG, embeddings, reranking|Context window budgeting|Sliding windows|Context compression|Compaction and summarisation|Prompt caching|Just-in-time retrieval|Tool result trimming|Sub-agent context isolation|CLAUDE.md and AGENTS.md|Agent Skills progressive loading"],
+[2,"Tool calling","Letting models act safely","Native tool calling in the Claude SDK","Function schemas|Argument validation|Parallel tool calls|Tool results in history|Catching hallucinated calls"],
+[3,"AI-native SDLC and specs","Turning intent into specs agents can build from","GitHub Spec Kit","AWS AI-DLC|GitHub Spec Kit|Kiro specs|OpenSpec|BMAD|PRDs with acceptance criteria"],
+[3,"Agent instructions and skills","Giving coding agents project rules and reusable know-how","CLAUDE.md and AGENTS.md","CLAUDE.md|AGENTS.md|Rules files|Agent Skills (SKILL.md)|Plugins|Hooks"],
+[3,"AI coding agents","Writing, refactoring and reviewing code","Claude Code","Claude Code|Cursor (Bugbot)|OpenAI Codex (CLI and cloud)|GitHub Copilot agent|Windsurf|JetBrains AI|Google Antigravity IDE|Kiro|Devin|OpenClaw|NemoClaw|Hermes Agent"],
+[3,"Open-source coding agents","Model-agnostic, self-hosted coding help","Aider","Cline|OpenCode|Aider"],
+[3,"App builders, low-code and quick UIs","Fast prototypes, low-code agent workflows and approval screens","Streamlit","Lovable|Bolt|Replit|n8n|LangFlow|Streamlit|Gradio"],
+[3,"Code quality and CI/CD","Fast feedback and automatic deploys","GitHub Actions","Linters|Type checkers|Secret scanners|GitHub Actions|AI review bots|Git worktrees"],
+[4,"Agent frameworks and patterns","Planning, multi-agent orchestration, state","LangGraph or Claude Agent SDK","LangGraph|Claude Agent SDK|OpenAI Agents SDK|Google ADK|AWS Strands|LangChain (LCEL)|LlamaIndex workflows|Haystack|CrewAI|Microsoft Agent Framework|Pydantic AI|Spring AI|LangChain4j|ReAct|Plan-and-execute|Supervisor, router, swarm"],
+[4,"Agent reliability","Agents that pause, resume and fail safely","LangGraph checkpoints and interrupts","Checkpoints|Interrupts and human approval|Loop detection|Self-correction|Idempotency keys|Exponential backoff"],
+[4,"Tools and agent interop","Connecting agents to tools, data and each other","MCP","MCP (host, client, server)|MCP SDKs|MCP gateway|Custom MCP servers|A2A protocol"],
+[4,"Agent memory","Long-term memory and preferences","Mem0 on SQLite","Mem0|Letta|LlamaIndex Memory|LangGraph checkpointing|Graphiti|Redis"],
+[4,"Workflows, queues and triggers","Long-running, always-on and background work","LangGraph checkpointer plus Redis","Temporal|Inngest|Kafka|Redis|NATS|BullMQ|Celery|Schedules"],
+[4,"Sandboxes and computer use","Running agent code and browsers safely","Docker plus Playwright","Docker|E2B|Firecracker|gVisor|Daytona|Modal|Playwright|Browser Use"],
+[5,"Document and media ingestion","Turning PDFs, images, audio and video into searchable data","Docling","Docling|OCR pipelines|Layout and table extraction|Bounding-box alignment|Whisper transcripts|Chunking with ACL metadata"],
+[5,"Vision and multimodal","Searching and reasoning over visual content","ColPali with a vision model","Vision-language models|CLIP|ColPali|ColQwen|Image similarity search|Chart reasoning"],
+[5,"Vector search and retrieval","Finding the right context for each answer","pgvector with hybrid search","pgvector|sqlite-vec|FAISS|Qdrant|Milvus|Weaviate|Pinecone|Chroma|LanceDB|BM25|Hybrid search with RRF|Metadata filters|Cross-encoder rerankers|Agentic and adaptive RAG|Tavily"],
+[5,"Knowledge graphs","Relationship-aware retrieval","Neo4j AuraDB free tier","Neo4j|AuraDB|Cypher|Amazon Neptune|Graphiti|GraphRAG|Ontologies"],
+[5,"Enterprise integrations","Connecting agents to legacy and business systems","Slack bot plus Jira MCP server","Slack bots|Teams bots|Jira|SOAP with Zeep|XML to JSON|SQLAlchemy|pyodbc|oracledb|MS SQL"],
+[5,"Business data, storage and text-to-SQL","Agents answering questions from company data","Postgres with a read-only role","PostgreSQL|S3-compatible object storage (MinIO)|Text-to-SQL|Parameterized queries|Read-only roles|Apollo API|Google Sheets|CRM sync"],
+[5,"Data engineering and lakehouse","Moving and storing data at scale for AI","Postgres, then Kafka","Kafka|Apache Spark|Apache Iceberg|PostgreSQL|Data catalogs and governance|Data quality monitoring"],
+[5,"Data sources and web APIs","Giving agents fresh outside data","Tavily or SerpApi","SerpApi|Tavily|Web search and crawl APIs|Company and people enrichment|Data marketplaces"],
+[6,"Testing, evals and load","Proving quality, retrieval accuracy and capacity","pytest plus RAGAS","pytest|Playwright|promptfoo|DeepEval|LangSmith|Braintrust|RAGAS|Synthetic test sets|Agent trajectory evals|LLM-as-judge|k6|GuideLLM"],
+[6,"Red teaming and guardrails","Blocking injection, jailbreaks and off-topic use","NeMo Guardrails plus garak","garak|PyRIT|NeMo Guardrails (Colang)|Llama Guard|Guardrails AI|AWS Bedrock Guardrails|OpenAI moderation API|OWASP LLM and Agentic Top 10"],
+[6,"PII protection","Keeping personal data out of prompts and logs","Presidio","Microsoft Presidio|Custom regex recognizers|Reversible masking"],
+[6,"Identity and access","Who and which agent may see and do what","OAuth with JWT and RBAC","OAuth 2.0|OIDC|JWT|SAML|Entra ID (Azure AD)|Keycloak|Auth0|Zitadel|RBAC|Scoped agent credentials"],
+[6,"Secrets and policy","Protecting keys and enforcing rules as code","Keychain, then OPA","Vault|OpenBao|Infisical|OPA|Cedar"],
+[6,"Compliance and AI governance","Legal, audit and policy readiness","DPDP Act basics plus an audit trail","Audit trails|Policy enforcement|SOC 2|ISO 27001|ISO 42001|GDPR|India DPDP Act|EU AI Act|NIST AI RMF|HIPAA|TRAI rules"],
+[7,"Containers and deployment","Packaging, shipping and scaling","Docker Compose","Docker Compose|Nginx|BentoML|AWS ECS and Fargate|Load balancers|Terraform|Kubernetes|Helm|Argo CD|KEDA|Karpenter|Gemini Cloud Assist"],
+[7,"Observability","Traces, cost per task, latency, alerts","Langfuse","OpenTelemetry|Langfuse|LangSmith|AgentOps|Opik|Logfire|Arize Phoenix|Prometheus|Grafana|Sentry"],
+[7,"LLM gateway and routing","One endpoint for every provider, with budgets and fallbacks","LiteLLM","LiteLLM|Portkey|RouteLLM|Rate limits|Fallback routing|Semantic cache"],
+[7,"API gateway","One secured front door for every API and agent","NGINX, then Kong","Kong|NGINX|Auth at the edge|Rate limits|Request routing"],
+[7,"Disaster recovery","Staying up and losing no data when something breaks","Automated Postgres backups with a tested restore","Backups|Replication|Failover|Multi-region|RTO and RPO targets|Restore drills|Runbooks"],
+[7,"Cloud AI platforms","Managed models inside a company cloud","Later, for enterprise","AWS Bedrock|Google Vertex AI|Azure AI Foundry|Azure OpenAI"],
+[8,"Inference engines","Serving open models","Ollama, then vLLM","vLLM|SGLang|TensorRT-LLM|NVIDIA Triton|llama.cpp|Ollama|llm-d|NVIDIA Dynamo"],
+[8,"Inference techniques","Making serving fast and affordable","GGUF quantised models","Continuous batching|PagedAttention|KV and prefix caching|Speculative decoding|FP8|INT8|AWQ|GPTQ|GGUF|Multi-LoRA|Tensor parallelism"],
+[8,"Compute and semiconductors","Hardware for serving and training","Your laptop, then one cloud GPU","NVIDIA L4|A10G|L40S|H100|AMD Instinct|Google TPU|TSMC (chip manufacturing)"],
+[8,"Physical infrastructure and energy","Where AI actually runs and what limits it","Know the basics; rent from a cloud","Data centres|High-speed networking (InfiniBand, Ethernet)|Power|Liquid and air cooling"],
+[8,"Fine-tuning and alignment","Adapting models to company data","Unsloth with QLoRA","PyTorch|JAX|Hugging Face Transformers|PEFT|Unsloth|TRL|LoRA|QLoRA|DPO|Synthetic data and labelling|MLflow|Weights & Biases"],
+[9,"AI applications","Finished AI products people use, and what UniversalAIOS sits beside","Use Claude and ChatGPT daily","ChatGPT|Claude|Microsoft Copilot|Gemini app|Vertical AI (legal, health, finance)"],
+[9,"Voice AI","Voice agents, receptionists, dictation","Whisper plus Pipecat","Vapi|Retell|LiveKit|Pipecat|Whisper|whisper.cpp|Moonshine|Sarvam AI"],
+[9,"Telephony and messaging","Phone calls and message follow-ups","Later","Twilio|Exotel|Plivo|WhatsApp Business API|SMS"],
+[9,"Mobile and on-device AI","Running models on phones with cloud fallback","Expo plus llama.rn","React Native (Expo)|ExecuTorch|llama.rn|LiteRT|Apple Foundation Models|Edge AI devices|EAS Build|TestFlight"],
+[9,"Desktop apps","A native shell for the OS","Tauri","Tauri|Electron|Code signing|Notarization|Auto-updates"],
+[9,"SaaS billing","Charging users in India and abroad","Later","Razorpay|Paddle|Dodo Payments|RevenueCat|Webhooks with idempotency"],
+[9,"Certifications","Proving skills to employers and clients","One cloud AI certification","AWS AI certifications|Google Cloud ML certifications|Claude certification|MCPA"],
+[9,"Forward-deployed delivery skills","Taking an AI system from client brief to sign-off","A one-page SOW template","Discovery workshops|Data classification|Architecture SOWs|ROI decks|SLAs|UAT runbooks|Handoff and training"]
+].map(([s,n,f,st,t])=>({s,n,f,st,t:t.split("|")}));
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const $=id=>document.getElementById(id);
+const max=Math.max(...S.map((_,i)=>C.filter(c=>c.s===i+1).length));
+let stage=0,q="",startOnly=false;
+try{const v=JSON.parse(localStorage.getItem("aits")||"{}");stage=v.stage||0;startOnly=!!v.startOnly}catch(e){}
+const total=C.reduce((a,c)=>a+c.t.length,0);
+$("read").innerHTML=[[S.length,"learning stages"],[C.length,"categories"],[total,"tools and techniques"]].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join("");
+function drawScale(){
+$("scale").innerHTML=S.map(([t,d],i)=>{const n=C.filter(c=>c.s===i+1).length;return `<button class="stage" data-i="${i+1}" aria-pressed="${stage===i+1}" title="${esc(d)}"><span class="n">Stage ${i+1}</span><span class="t">${esc(t)}</span><span class="c">${n} categories</span><span class="bar"><i style="width:${n/max*100}%"></i></span></button>`}).join("");
+}
+function draw(){
+try{localStorage.setItem("aits",JSON.stringify({stage,startOnly}))}catch(e){}
+drawScale();
+$("startOnly").setAttribute("aria-pressed",startOnly);
+const ql=q.trim().toLowerCase();
+const rows=C.filter(c=>(!stage||c.s===stage)&&(!ql||[c.n,c.f,c.st,...c.t].some(x=>x.toLowerCase().includes(ql))));
+const where=stage?`Stage ${stage}, ${S[stage-1][0]}`:"All stages";
+$("sum").textContent=`${where}: ${rows.length} ${rows.length===1?"category":"categories"}${ql?` matching "${q.trim()}"`:""}`;
+$("grid").innerHTML=rows.length?rows.map(c=>{
+const chips=startOnly?"":`<div class="chips">${c.t.map(t=>`<span class="chip${ql&&t.toLowerCase().includes(ql)?" hit":""}">${esc(t)}</span>`).join("")}</div>`;
+return `<article class="cat"><header><h3>${esc(c.n)}</h3><span class="st">Stage ${c.s}</span></header><p class="for">${esc(c.f)}</p><div class="start"><span>Start with</span><b>${esc(c.st)}</b></div>${chips}</article>`}).join(""):`<div class="empty">Nothing matches. Try a shorter word, or pick All stages.</div>`;
+}
+$("scale").addEventListener("click",e=>{const b=e.target.closest(".stage");if(!b)return;const i=+b.dataset.i;stage=stage===i?0:i;draw()});
+$("q").addEventListener("input",e=>{q=e.target.value;draw()});
+$("startOnly").addEventListener("click",()=>{startOnly=!startOnly;draw()});
+$("all").addEventListener("click",()=>{stage=0;draw()});
+const GL=[["AI applications and Universal AI OS","ChatGPT, Claude, Copilot, vertical AI",1],["AI agents and workflow automation","LangGraph, CrewAI, Agents SDK, n8n",1],["Tool integration and protocols","MCP, A2A, REST APIs",1],["Context, memory and RAG","pgvector, Redis, Pinecone, LlamaIndex",1],["Evaluation, security and observability","LangSmith, RAGAS, Guardrails",1],["AI models and multimodal AI","GPT, Claude, Gemini, Llama, DeepSeek",0],["Training and fine-tuning","PyTorch, JAX, PEFT, LoRA",0],["Inference and model serving","vLLM, Ollama, TensorRT",0],["Data engineering and storage","Kafka, Spark, Iceberg, PostgreSQL",0],["Cloud and infrastructure","AWS, Azure, GCP, Docker, Kubernetes",0],["Compute and semiconductors","NVIDIA, AMD, Google TPU, TSMC",0],["Physical infrastructure and energy","Data centres, networking, power, cooling",0]];
+$("layers").innerHTML=GL.map(([n,t,o],i)=>`<div class="layer${o?" os":""}"><b>${i+1}. ${esc(n)}</b><span>${esc(t)}</span></div>`).join("");
+const RF=[
+["AWS Well-Architected Agentic AI Lens","https://docs.aws.amazon.com/wellarchitected/latest/agentic-ai-lens/agentic-ai-lens.html","Production-grade agents: reliability, security, scalability"],
+["AWS Prescriptive Guidance for agentic AI","https://aws.amazon.com/prescriptive-guidance/agentic-ai","End-to-end enterprise reference architectures"],
+["Google Cloud Architecture Center: AI and ML","https://cloud.google.com/architecture/ai-ml","RAG, single-agent and multi-agent designs"],
+["Azure Architecture Center: AI and ML","https://learn.microsoft.com/azure/architecture/ai-ml/","Enterprise AI design and deployment"],
+["AI Engineering Landscape","","Technology discovery and selection (link to confirm)"],
+["CNCF Landscape","https://landscape.cncf.io","Production infrastructure and platform engineering"],
+["AWS Well-Architected Generative AI Lens","https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/generative-ai-lens.html","Operational excellence for generative AI"],
+["MLflow for GenAI","https://mlflow.org/docs/latest/genai/","Evaluation, tracing, monitoring, AI gateways"],
+["OWASP GenAI Security Project","https://genai.owasp.org","Threat modelling, Top 10 lists, guardrails"],
+["Full Stack Deep Learning","https://fullstackdeeplearning.com","End-to-end AI engineering"],
+["AI Engineering from Scratch","https://aiengineeringfromscratch.com/","Hands-on curriculum from math to agents"],
+["FirstMark MAD Landscape","https://mad.firstmark.com/","Market map of ML, AI and data companies"],
+["roadmap.sh AI Engineer","https://roadmap.sh/ai-engineer","Step-by-step AI engineer learning roadmap"]];
+$("refs").innerHTML=RF.map(([n,u,d],i)=>`<li><span class="p">${i+1}</span><div>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`:`<b>${esc(n)}</b>`}<small>${esc(d)}</small></div></li>`).join("");
+draw();
+}
+</script>
+</body>
+</html>
