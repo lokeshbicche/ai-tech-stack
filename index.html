@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Tech Stack</title>
-<meta name="description" content="An interactive map of the AI engineering tech stack, from foundations to enterprise production: 9 learning stages, 56 categories, a 12-layer global AI stack and architecture references.">
+<meta name="description" content="An interactive map of the AI engineering tech stack, from foundations to enterprise production: 9 learning stages, 56 categories, a six-step AI-SDLC tool map, a 12-layer global AI stack and architecture references.">
 <meta property="og:title" content="AI Tech Stack">
 <meta property="og:description" content="AI tech stack, from first line of code to enterprise production. Nine stages in learning order, searchable.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -58,6 +58,7 @@ input:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-of
 .refs{margin-top:44px}.refs ol{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:10px}.refs li{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}.refs .p{font-weight:600;color:var(--accInk);min-width:1.6em}.refs a{color:var(--ink);font-weight:600}.refs small{display:block;color:var(--mute);font-size:14px}
 .layers{display:flex;flex-direction:column;gap:4px;margin-top:18px}.layer{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:12px;align-items:center;padding:12px 16px;border-radius:10px;background:var(--card);border:1px solid var(--line)}.layer b{font-weight:600}.layer span{color:var(--mute);font-size:14px}.layer.os{background:var(--ink);color:var(--bg)}.layer.os span{color:var(--bg);opacity:.8}@media(max-width:600px){.layer{grid-template-columns:1fr;gap:2px}}
 .note{color:var(--mute);font-size:13px;margin-top:28px}
+.phases{display:grid;grid-template-columns:2fr 3fr 1.4fr;gap:4px;margin-top:18px}.phase{padding:10px 14px;border-radius:10px;background:var(--ink);color:var(--bg)}.phase b{font-weight:600}.phase span{display:block;font-size:13px;opacity:.75}#sdlc{margin-top:14px}.risk{margin-top:14px;padding:12px 16px;border-radius:12px;border:1px solid var(--acc);font-size:15px}.risk b{color:var(--accInk)}@media(max-width:600px){.phases{grid-template-columns:1fr}}
 @media(max-width:860px){.scale{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:22px}.stage{min-height:120px}}
 @media(prefers-reduced-motion:no-preference){.stage,.cat{transition:background .15s,color .15s}}
 </style>
@@ -75,6 +76,7 @@ input:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-of
 </div>
 <p class="sum" id="sum" aria-live="polite"></p>
 <section class="grid" id="grid"></section>
+<section class="refs" aria-labelledby="sh"><h2 id="sh">AI-SDLC: which tool helps at each step</h2><p class="lead">The software lifecycle with AI agents at every step, not just autocomplete. People set the intent and review the output; agents do most of the drafting and building. AWS calls its version AI-DLC, worked in short cycles of hours or days called bolts instead of two-week sprints.</p><div class="phases" id="phases"></div><div class="grid" id="sdlc"></div><p class="risk"><b>Main risks:</b> code that is almost right, security holes and too little review. That is why specs, tests and human sign-off matter more than they did before.</p></section>
 <section class="refs" aria-labelledby="gh"><h2 id="gh">The global AI stack, top to bottom</h2><p class="lead">Twelve layers from the apps people use down to power and cooling. UniversalAIOS lives in the top layers and rents everything below.</p><div id="layers" class="layers"></div></section>
 <section class="refs" aria-labelledby="rh"><h2 id="rh">Enterprise architecture references</h2><p class="lead">Use AWS Well-Architected for standards, Google Cloud for reference designs and a technology landscape for tool selection. The stack above is a catalogue to choose from, not a list to build in full.</p><ol id="refs"></ol></section>
 <p class="note">Compiled from the UniversalAIOS master stack table, December 2026. "Start with" is the first pick for a personal, single-machine setup.</p>
@@ -191,6 +193,16 @@ const RF=[
 ["FirstMark MAD Landscape","https://mad.firstmark.com/","Market map of ML, AI and data companies"],
 ["roadmap.sh AI Engineer","https://roadmap.sh/ai-engineer","Step-by-step AI engineer learning roadmap"]];
 $("refs").innerHTML=RF.map(([n,u,d],i)=>`<li><span class="p">${i+1}</span><div>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`:`<b>${esc(n)}</b>`}<small>${esc(d)}</small></div></li>`).join("");
+const PH=[["Inception","Plan and design"],["Construction","Build, test and review"],["Operations","Deploy and operate"]];
+$("phases").innerHTML=PH.map(([n,d])=>`<div class="phase"><b>AI-DLC ${esc(n)}</b><span>${esc(d)}</span></div>`).join("");
+const SD=[
+["Plan","Inception","You write the intent as a spec or PRD with user stories and acceptance criteria. Agents draft it with you and execute from it.","GitHub Spec Kit","GitHub Spec Kit|Kiro specs|OpenSpec|BMAD|AWS AI-DLC|PRDs with acceptance criteria|Claude|ChatGPT|Jira"],
+["Design","Inception","Agents propose the architecture and task breakdown. You approve it before any code is written.","Claude Code plan mode","Claude Code plan mode|Kiro design and tasks|BMAD architect agent|AWS Well-Architected lenses|Google Cloud Architecture Center|Azure Architecture Center|Mermaid diagrams"],
+["Build","Construction","Coding agents write the code, guided by rules files, skills and MCP tools. Several can run in parallel in git worktrees.","Claude Code with CLAUDE.md","Claude Code|Cursor|OpenAI Codex|GitHub Copilot agent|Windsurf|Kiro|Google Antigravity IDE|Aider|Cline|OpenCode|CLAUDE.md and AGENTS.md|Agent Skills|MCP servers|Git worktrees|Lovable|Bolt"],
+["Test","Construction","Agents write unit and end-to-end tests from the spec. Linters, type checks and security scans give automatic feedback.","pytest plus Playwright","pytest|Playwright|promptfoo|DeepEval|RAGAS|LLM-as-judge|k6|Linters|Type checkers|Secret scanners|garak"],
+["Review","Construction","AI bots review every pull request. A person still approves the merge.","An AI review bot plus your own approval","Cursor Bugbot|GitHub Copilot code review|Claude Code review|CodeRabbit|AI review bots|Branch protection|Required human approval"],
+["Deploy and operate","Operations","CI/CD ships with AI help. Agents watch logs, costs and incidents and propose fixes.","GitHub Actions plus Langfuse","GitHub Actions|Docker Compose|Terraform|Kubernetes|Argo CD|Gemini Cloud Assist|OpenTelemetry|Langfuse|Sentry|Grafana|Prometheus|Runbooks"]];
+$("sdlc").innerHTML=SD.map(([n,p,f,st,t],i)=>`<article class="cat"><header><h3>${i+1}. ${esc(n)}</h3><span class="st">AI-DLC ${esc(p)}</span></header><p class="for">${esc(f)}</p><div class="start"><span>Start with</span><b>${esc(st)}</b></div><div class="chips">${t.split("|").map(x=>`<span class="chip">${esc(x)}</span>`).join("")}</div></article>`).join("");
 draw();
 }
 </script>
