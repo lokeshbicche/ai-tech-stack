@@ -1,0 +1,47 @@
+[
+ {
+  "id": 1,
+  "name": "Foundations",
+  "desc": "Code, Linux, APIs, cloud basics"
+ },
+ {
+  "id": 2,
+  "name": "Models, prompting and context engineering",
+  "desc": "Talk to models reliably, with the right context"
+ },
+ {
+  "id": 3,
+  "name": "Build with AI tools",
+  "desc": "Specs, coding agents, CI"
+ },
+ {
+  "id": 4,
+  "name": "Agents",
+  "desc": "Orchestrate, remember, act"
+ },
+ {
+  "id": 5,
+  "name": "Knowledge and RAG",
+  "desc": "Feed agents the right data"
+ },
+ {
+  "id": 6,
+  "name": "Evaluate and secure",
+  "desc": "Prove quality, block harm"
+ },
+ {
+  "id": 7,
+  "name": "Ship and operate",
+  "desc": "Deploy, route, observe"
+ },
+ {
+  "id": 8,
+  "name": "Serve and tune models",
+  "desc": "Own the model layer"
+ },
+ {
+  "id": 9,
+  "name": "Products and delivery",
+  "desc": "Voice, mobile, SaaS, clients"
+ }
+]

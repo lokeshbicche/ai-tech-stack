@@ -1,0 +1,5502 @@
+{
+ "schema": {
+  "name": "Display name",
+  "stages": "Learning stages it appears in",
+  "categories": "Category ids from categories.json",
+  "group": "Comparison group",
+  "license": "Licence as published (checked on GitHub where open)",
+  "hosting": "Where it runs",
+  "cost": "How you pay",
+  "readiness": "High, Medium or Early: see methodology on the page",
+  "verified": "Date classification was last checked",
+  "aliases": "Other names used for it on the page"
+ },
+ "items": [
+  {
+   "id": "python-asyncio-oop-threadpoolexecutor",
+   "name": "Python (asyncio, OOP, ThreadPoolExecutor)",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "languages-and-runtimes"
+   ]
+  },
+  {
+   "id": "typescript-next-js-react",
+   "name": "TypeScript (Next.js, React)",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "languages-and-runtimes"
+   ]
+  },
+  {
+   "id": "java-spring-boot-quarkus",
+   "name": "Java (Spring Boot, Quarkus)",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "languages-and-runtimes"
+   ]
+  },
+  {
+   "id": "go",
+   "name": "Go",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "languages-and-runtimes"
+   ]
+  },
+  {
+   "id": "rust",
+   "name": "Rust",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "languages-and-runtimes"
+   ]
+  },
+  {
+   "id": "julia",
+   "name": "Julia",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "languages-and-runtimes"
+   ]
+  },
+  {
+   "id": "sql",
+   "name": "SQL",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "languages-and-runtimes"
+   ]
+  },
+  {
+   "id": "linear-algebra",
+   "name": "Linear algebra",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "math-and-ml-foundations"
+   ]
+  },
+  {
+   "id": "gradient-descent",
+   "name": "Gradient descent",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "math-and-ml-foundations"
+   ]
+  },
+  {
+   "id": "tokenizers",
+   "name": "Tokenizers",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "math-and-ml-foundations"
+   ]
+  },
+  {
+   "id": "transformers-from-scratch",
+   "name": "Transformers from scratch",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "math-and-ml-foundations"
+   ]
+  },
+  {
+   "id": "machine-learning",
+   "name": "Machine learning",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "math-and-ml-foundations"
+   ]
+  },
+  {
+   "id": "nlp",
+   "name": "NLP",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "math-and-ml-foundations"
+   ]
+  },
+  {
+   "id": "computer-vision",
+   "name": "Computer vision",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "math-and-ml-foundations"
+   ]
+  },
+  {
+   "id": "reinforcement-learning",
+   "name": "Reinforcement learning",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "math-and-ml-foundations"
+   ]
+  },
+  {
+   "id": "bash-scripting",
+   "name": "Bash scripting",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "linux-and-shell"
+   ]
+  },
+  {
+   "id": "file-system",
+   "name": "File system",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "linux-and-shell"
+   ]
+  },
+  {
+   "id": "users-and-permissions",
+   "name": "Users and permissions",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "linux-and-shell"
+   ]
+  },
+  {
+   "id": "process-monitoring",
+   "name": "Process monitoring",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "linux-and-shell"
+   ]
+  },
+  {
+   "id": "environment-variables",
+   "name": "Environment variables",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "linux-and-shell"
+   ]
+  },
+  {
+   "id": "fastapi",
+   "name": "FastAPI",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "api-development"
+   ]
+  },
+  {
+   "id": "pydantic",
+   "name": "Pydantic",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "api-development"
+   ]
+  },
+  {
+   "id": "dependency-injection",
+   "name": "Dependency injection",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "api-development"
+   ]
+  },
+  {
+   "id": "cors",
+   "name": "CORS",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "api-development"
+   ]
+  },
+  {
+   "id": "rest-crud",
+   "name": "REST CRUD",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "api-development"
+   ]
+  },
+  {
+   "id": "graphql-strawberry-graphene",
+   "name": "GraphQL (Strawberry, Graphene)",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "api-development"
+   ]
+  },
+  {
+   "id": "n-1-fixes",
+   "name": "N+1 fixes",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "api-development"
+   ]
+  },
+  {
+   "id": "api-versioning",
+   "name": "API versioning",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "api-development"
+   ]
+  },
+  {
+   "id": "aws-ec2",
+   "name": "AWS EC2",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "cloud-fundamentals-and-networking"
+   ]
+  },
+  {
+   "id": "s3",
+   "name": "S3",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "cloud-fundamentals-and-networking"
+   ]
+  },
+  {
+   "id": "rds",
+   "name": "RDS",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "cloud-fundamentals-and-networking"
+   ]
+  },
+  {
+   "id": "lambda",
+   "name": "Lambda",
+   "stages": [
+    1,
+    7
+   ],
+   "categories": [
+    "cloud-fundamentals-and-networking",
+    "neoclouds-ai-first-gpu-clouds"
+   ],
+   "group": "Neoclouds",
+   "license": "Proprietary",
+   "hosting": "GPU cloud",
+   "cost": "Per GPU hour or reserved",
+   "readiness": "Medium",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "vpc-and-subnets",
+   "name": "VPC and subnets",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "cloud-fundamentals-and-networking"
+   ]
+  },
+  {
+   "id": "nat",
+   "name": "NAT",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "cloud-fundamentals-and-networking"
+   ]
+  },
+  {
+   "id": "security-groups",
+   "name": "Security groups",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "cloud-fundamentals-and-networking"
+   ]
+  },
+  {
+   "id": "iam-policies",
+   "name": "IAM policies",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "cloud-fundamentals-and-networking"
+   ]
+  },
+  {
+   "id": "cross-account-roles",
+   "name": "Cross-account roles",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "cloud-fundamentals-and-networking"
+   ]
+  },
+  {
+   "id": "aws-budgets",
+   "name": "AWS Budgets",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "cloud-fundamentals-and-networking"
+   ]
+  },
+  {
+   "id": "gcp-cloud-run",
+   "name": "GCP Cloud Run",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "cloud-fundamentals-and-networking"
+   ]
+  },
+  {
+   "id": "azure",
+   "name": "Azure",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "cloud-fundamentals-and-networking"
+   ]
+  },
+  {
+   "id": "neoclouds-coreweave-lambda-nebius",
+   "name": "Neoclouds (CoreWeave, Lambda, Nebius)",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "cloud-fundamentals-and-networking"
+   ]
+  },
+  {
+   "id": "vps-hosting",
+   "name": "VPS hosting",
+   "stages": [
+    1
+   ],
+   "categories": [
+    "cloud-fundamentals-and-networking"
+   ]
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "stages": [
+    2,
+    9
+   ],
+   "categories": [
+    "hosted-model-apis",
+    "ai-applications"
+   ]
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "hosted-model-apis"
+   ]
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "hosted-model-apis"
+   ]
+  },
+  {
+   "id": "mistral",
+   "name": "Mistral",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "hosted-model-apis"
+   ]
+  },
+  {
+   "id": "groq",
+   "name": "Groq",
+   "stages": [
+    2,
+    7
+   ],
+   "categories": [
+    "hosted-model-apis",
+    "neoclouds-ai-first-gpu-clouds"
+   ]
+  },
+  {
+   "id": "sarvam-ai",
+   "name": "Sarvam AI",
+   "stages": [
+    2,
+    9
+   ],
+   "categories": [
+    "hosted-model-apis",
+    "voice-ai"
+   ]
+  },
+  {
+   "id": "llama",
+   "name": "Llama",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "open-and-small-models"
+   ]
+  },
+  {
+   "id": "qwen",
+   "name": "Qwen",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "open-and-small-models"
+   ]
+  },
+  {
+   "id": "deepseek",
+   "name": "DeepSeek",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "open-and-small-models"
+   ]
+  },
+  {
+   "id": "gemma",
+   "name": "Gemma",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "open-and-small-models"
+   ]
+  },
+  {
+   "id": "phi",
+   "name": "Phi",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "open-and-small-models"
+   ]
+  },
+  {
+   "id": "mistral-open-weights",
+   "name": "Mistral open weights",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "open-and-small-models"
+   ]
+  },
+  {
+   "id": "few-shot",
+   "name": "Few-shot",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "prompting-and-structured-output"
+   ]
+  },
+  {
+   "id": "chain-of-thought",
+   "name": "Chain of thought",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "prompting-and-structured-output"
+   ]
+  },
+  {
+   "id": "token-counting",
+   "name": "Token counting",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "prompting-and-structured-output"
+   ]
+  },
+  {
+   "id": "json-schema-output",
+   "name": "JSON schema output",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "prompting-and-structured-output"
+   ]
+  },
+  {
+   "id": "nested-pydantic-models",
+   "name": "Nested Pydantic models",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "prompting-and-structured-output"
+   ]
+  },
+  {
+   "id": "discriminated-unions",
+   "name": "Discriminated unions",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "prompting-and-structured-output"
+   ]
+  },
+  {
+   "id": "parse-and-retry",
+   "name": "Parse-and-retry",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "prompting-and-structured-output"
+   ]
+  },
+  {
+   "id": "prompt-management-and-versioning",
+   "name": "Prompt management and versioning",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "prompting-and-structured-output"
+   ]
+  },
+  {
+   "id": "rag-embeddings-reranking",
+   "name": "RAG, embeddings, reranking",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "context-engineering"
+   ]
+  },
+  {
+   "id": "context-window-budgeting",
+   "name": "Context window budgeting",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "context-engineering"
+   ]
+  },
+  {
+   "id": "sliding-windows",
+   "name": "Sliding windows",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "context-engineering"
+   ]
+  },
+  {
+   "id": "context-compression",
+   "name": "Context compression",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "context-engineering"
+   ]
+  },
+  {
+   "id": "compaction-and-summarisation",
+   "name": "Compaction and summarisation",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "context-engineering"
+   ]
+  },
+  {
+   "id": "prompt-caching",
+   "name": "Prompt caching",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "context-engineering"
+   ]
+  },
+  {
+   "id": "just-in-time-retrieval",
+   "name": "Just-in-time retrieval",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "context-engineering"
+   ]
+  },
+  {
+   "id": "tool-result-trimming",
+   "name": "Tool result trimming",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "context-engineering"
+   ]
+  },
+  {
+   "id": "sub-agent-context-isolation",
+   "name": "Sub-agent context isolation",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "context-engineering"
+   ]
+  },
+  {
+   "id": "claude-md-and-agents-md",
+   "name": "CLAUDE.md and AGENTS.md",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "context-engineering"
+   ]
+  },
+  {
+   "id": "agent-skills-progressive-loading",
+   "name": "Agent Skills progressive loading",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "context-engineering"
+   ]
+  },
+  {
+   "id": "function-schemas",
+   "name": "Function schemas",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "tool-calling"
+   ]
+  },
+  {
+   "id": "argument-validation",
+   "name": "Argument validation",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "tool-calling"
+   ]
+  },
+  {
+   "id": "parallel-tool-calls",
+   "name": "Parallel tool calls",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "tool-calling"
+   ]
+  },
+  {
+   "id": "tool-results-in-history",
+   "name": "Tool results in history",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "tool-calling"
+   ]
+  },
+  {
+   "id": "catching-hallucinated-calls",
+   "name": "Catching hallucinated calls",
+   "stages": [
+    2
+   ],
+   "categories": [
+    "tool-calling"
+   ]
+  },
+  {
+   "id": "aws-ai-dlc",
+   "name": "AWS AI-DLC",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "ai-native-sdlc-and-specs"
+   ]
+  },
+  {
+   "id": "github-spec-kit",
+   "name": "GitHub Spec Kit",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "ai-native-sdlc-and-specs"
+   ]
+  },
+  {
+   "id": "kiro-specs",
+   "name": "Kiro specs",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "ai-native-sdlc-and-specs"
+   ]
+  },
+  {
+   "id": "openspec",
+   "name": "OpenSpec",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "ai-native-sdlc-and-specs"
+   ]
+  },
+  {
+   "id": "bmad",
+   "name": "BMAD",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "ai-native-sdlc-and-specs"
+   ]
+  },
+  {
+   "id": "prds-with-acceptance-criteria",
+   "name": "PRDs with acceptance criteria",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "ai-native-sdlc-and-specs"
+   ]
+  },
+  {
+   "id": "claude-md",
+   "name": "CLAUDE.md",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "agent-instructions-and-skills"
+   ]
+  },
+  {
+   "id": "agents-md",
+   "name": "AGENTS.md",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "agent-instructions-and-skills"
+   ]
+  },
+  {
+   "id": "rules-files",
+   "name": "Rules files",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "agent-instructions-and-skills"
+   ]
+  },
+  {
+   "id": "agent-skills-skill-md",
+   "name": "Agent Skills (SKILL.md)",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "agent-instructions-and-skills"
+   ]
+  },
+  {
+   "id": "plugins",
+   "name": "Plugins",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "agent-instructions-and-skills"
+   ]
+  },
+  {
+   "id": "hooks",
+   "name": "Hooks",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "agent-instructions-and-skills"
+   ]
+  },
+  {
+   "id": "claude-code",
+   "name": "Claude Code",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "ai-coding-agents"
+   ],
+   "group": "Coding agents",
+   "license": "Proprietary",
+   "hosting": "Local CLI and cloud",
+   "cost": "Subscription or API",
+   "readiness": "High",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "cursor-bugbot",
+   "name": "Cursor (Bugbot)",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "ai-coding-agents"
+   ],
+   "aliases": [
+    "Cursor"
+   ],
+   "group": "Coding agents",
+   "license": "Proprietary",
+   "hosting": "Desktop app",
+   "cost": "Subscription",
+   "readiness": "High",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "openai-codex-cli-and-cloud",
+   "name": "OpenAI Codex (CLI and cloud)",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "ai-coding-agents"
+   ]
+  },
+  {
+   "id": "github-copilot-agent",
+   "name": "GitHub Copilot agent",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "ai-coding-agents"
+   ],
+   "aliases": [
+    "GitHub Copilot"
+   ],
+   "group": "Coding agents",
+   "license": "Proprietary",
+   "hosting": "SaaS",
+   "cost": "Subscription",
+   "readiness": "High",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "windsurf",
+   "name": "Windsurf",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "ai-coding-agents"
+   ]
+  },
+  {
+   "id": "jetbrains-ai",
+   "name": "JetBrains AI",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "ai-coding-agents"
+   ]
+  },
+  {
+   "id": "google-antigravity-ide",
+   "name": "Google Antigravity IDE",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "ai-coding-agents"
+   ]
+  },
+  {
+   "id": "kiro",
+   "name": "Kiro",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "ai-coding-agents"
+   ]
+  },
+  {
+   "id": "devin",
+   "name": "Devin",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "ai-coding-agents"
+   ]
+  },
+  {
+   "id": "openclaw",
+   "name": "OpenClaw",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "ai-coding-agents"
+   ]
+  },
+  {
+   "id": "nemoclaw",
+   "name": "NemoClaw",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "ai-coding-agents"
+   ]
+  },
+  {
+   "id": "hermes-agent",
+   "name": "Hermes Agent",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "ai-coding-agents"
+   ]
+  },
+  {
+   "id": "cline",
+   "name": "Cline",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "open-source-coding-agents"
+   ],
+   "group": "Coding agents",
+   "license": "Apache-2.0",
+   "hosting": "VS Code extension",
+   "cost": "Free, pay for model",
+   "readiness": "Medium",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "opencode",
+   "name": "OpenCode",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "open-source-coding-agents"
+   ]
+  },
+  {
+   "id": "aider",
+   "name": "Aider",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "open-source-coding-agents"
+   ],
+   "group": "Coding agents",
+   "license": "Apache-2.0",
+   "hosting": "Local",
+   "cost": "Free, pay for model",
+   "readiness": "Medium",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "lovable",
+   "name": "Lovable",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "app-builders-low-code-and-quick-uis"
+   ]
+  },
+  {
+   "id": "bolt",
+   "name": "Bolt",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "app-builders-low-code-and-quick-uis"
+   ]
+  },
+  {
+   "id": "replit",
+   "name": "Replit",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "app-builders-low-code-and-quick-uis"
+   ]
+  },
+  {
+   "id": "n8n",
+   "name": "n8n",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "app-builders-low-code-and-quick-uis"
+   ],
+   "group": "Agent frameworks",
+   "license": "Sustainable Use License (source-available)",
+   "hosting": "Self-host or cloud",
+   "cost": "Free self-host, paid cloud",
+   "readiness": "Medium",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "langflow",
+   "name": "LangFlow",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "app-builders-low-code-and-quick-uis"
+   ]
+  },
+  {
+   "id": "streamlit",
+   "name": "Streamlit",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "app-builders-low-code-and-quick-uis"
+   ]
+  },
+  {
+   "id": "gradio",
+   "name": "Gradio",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "app-builders-low-code-and-quick-uis"
+   ]
+  },
+  {
+   "id": "linters",
+   "name": "Linters",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "code-quality-and-ci-cd"
+   ]
+  },
+  {
+   "id": "type-checkers",
+   "name": "Type checkers",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "code-quality-and-ci-cd"
+   ]
+  },
+  {
+   "id": "secret-scanners",
+   "name": "Secret scanners",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "code-quality-and-ci-cd"
+   ]
+  },
+  {
+   "id": "github-actions",
+   "name": "GitHub Actions",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "code-quality-and-ci-cd"
+   ]
+  },
+  {
+   "id": "ai-review-bots",
+   "name": "AI review bots",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "code-quality-and-ci-cd"
+   ]
+  },
+  {
+   "id": "git-worktrees",
+   "name": "Git worktrees",
+   "stages": [
+    3
+   ],
+   "categories": [
+    "code-quality-and-ci-cd"
+   ]
+  },
+  {
+   "id": "langgraph",
+   "name": "LangGraph",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-frameworks-and-patterns"
+   ],
+   "group": "Agent frameworks",
+   "license": "MIT",
+   "hosting": "Self-host or managed",
+   "cost": "Free, paid platform",
+   "readiness": "High",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "claude-agent-sdk",
+   "name": "Claude Agent SDK",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-frameworks-and-patterns"
+   ],
+   "group": "Agent frameworks",
+   "license": "MIT (SDK); models proprietary",
+   "hosting": "Self-host",
+   "cost": "Free SDK, pay per token",
+   "readiness": "High",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "openai-agents-sdk",
+   "name": "OpenAI Agents SDK",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-frameworks-and-patterns"
+   ],
+   "group": "Agent frameworks",
+   "license": "MIT (SDK); models proprietary",
+   "hosting": "Self-host",
+   "cost": "Free SDK, pay per token",
+   "readiness": "High",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "google-adk",
+   "name": "Google ADK",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-frameworks-and-patterns"
+   ]
+  },
+  {
+   "id": "aws-strands",
+   "name": "AWS Strands",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-frameworks-and-patterns"
+   ]
+  },
+  {
+   "id": "langchain-lcel",
+   "name": "LangChain (LCEL)",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-frameworks-and-patterns"
+   ]
+  },
+  {
+   "id": "llamaindex-workflows",
+   "name": "LlamaIndex workflows",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-frameworks-and-patterns"
+   ]
+  },
+  {
+   "id": "haystack",
+   "name": "Haystack",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-frameworks-and-patterns"
+   ]
+  },
+  {
+   "id": "crewai",
+   "name": "CrewAI",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-frameworks-and-patterns"
+   ],
+   "group": "Agent frameworks",
+   "license": "MIT",
+   "hosting": "Self-host or cloud",
+   "cost": "Free, paid cloud",
+   "readiness": "Medium",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "microsoft-agent-framework",
+   "name": "Microsoft Agent Framework",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-frameworks-and-patterns"
+   ]
+  },
+  {
+   "id": "pydantic-ai",
+   "name": "Pydantic AI",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-frameworks-and-patterns"
+   ]
+  },
+  {
+   "id": "spring-ai",
+   "name": "Spring AI",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-frameworks-and-patterns"
+   ]
+  },
+  {
+   "id": "langchain4j",
+   "name": "LangChain4j",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-frameworks-and-patterns"
+   ]
+  },
+  {
+   "id": "react",
+   "name": "ReAct",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-frameworks-and-patterns"
+   ]
+  },
+  {
+   "id": "plan-and-execute",
+   "name": "Plan-and-execute",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-frameworks-and-patterns"
+   ]
+  },
+  {
+   "id": "supervisor-router-swarm",
+   "name": "Supervisor, router, swarm",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-frameworks-and-patterns"
+   ]
+  },
+  {
+   "id": "checkpoints",
+   "name": "Checkpoints",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-reliability"
+   ]
+  },
+  {
+   "id": "interrupts-and-human-approval",
+   "name": "Interrupts and human approval",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-reliability"
+   ]
+  },
+  {
+   "id": "loop-detection",
+   "name": "Loop detection",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-reliability"
+   ]
+  },
+  {
+   "id": "self-correction",
+   "name": "Self-correction",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-reliability"
+   ]
+  },
+  {
+   "id": "idempotency-keys",
+   "name": "Idempotency keys",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-reliability"
+   ]
+  },
+  {
+   "id": "exponential-backoff",
+   "name": "Exponential backoff",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-reliability"
+   ]
+  },
+  {
+   "id": "mcp-host-client-server",
+   "name": "MCP (host, client, server)",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "tools-and-agent-interop"
+   ]
+  },
+  {
+   "id": "mcp-sdks",
+   "name": "MCP SDKs",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "tools-and-agent-interop"
+   ]
+  },
+  {
+   "id": "mcp-gateway",
+   "name": "MCP gateway",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "tools-and-agent-interop"
+   ]
+  },
+  {
+   "id": "custom-mcp-servers",
+   "name": "Custom MCP servers",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "tools-and-agent-interop"
+   ]
+  },
+  {
+   "id": "a2a-protocol",
+   "name": "A2A protocol",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "tools-and-agent-interop"
+   ]
+  },
+  {
+   "id": "mem0",
+   "name": "Mem0",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-memory"
+   ],
+   "group": "Workflows and memory",
+   "license": "Apache-2.0",
+   "hosting": "Self-host or cloud",
+   "cost": "Free, paid cloud",
+   "readiness": "Medium",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "letta",
+   "name": "Letta",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-memory"
+   ]
+  },
+  {
+   "id": "llamaindex-memory",
+   "name": "LlamaIndex Memory",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-memory"
+   ]
+  },
+  {
+   "id": "langgraph-checkpointing",
+   "name": "LangGraph checkpointing",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-memory"
+   ]
+  },
+  {
+   "id": "graphiti",
+   "name": "Graphiti",
+   "stages": [
+    4,
+    5
+   ],
+   "categories": [
+    "agent-memory",
+    "knowledge-graphs"
+   ]
+  },
+  {
+   "id": "redis",
+   "name": "Redis",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "agent-memory",
+    "workflows-queues-and-triggers"
+   ]
+  },
+  {
+   "id": "temporal",
+   "name": "Temporal",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "workflows-queues-and-triggers"
+   ],
+   "group": "Workflows and memory",
+   "license": "MIT",
+   "hosting": "Self-host or cloud",
+   "cost": "Free, paid cloud",
+   "readiness": "High",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "inngest",
+   "name": "Inngest",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "workflows-queues-and-triggers"
+   ]
+  },
+  {
+   "id": "kafka",
+   "name": "Kafka",
+   "stages": [
+    4,
+    5
+   ],
+   "categories": [
+    "workflows-queues-and-triggers",
+    "data-engineering-and-lakehouse"
+   ]
+  },
+  {
+   "id": "nats",
+   "name": "NATS",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "workflows-queues-and-triggers"
+   ]
+  },
+  {
+   "id": "bullmq",
+   "name": "BullMQ",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "workflows-queues-and-triggers"
+   ]
+  },
+  {
+   "id": "celery",
+   "name": "Celery",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "workflows-queues-and-triggers"
+   ]
+  },
+  {
+   "id": "schedules",
+   "name": "Schedules",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "workflows-queues-and-triggers"
+   ]
+  },
+  {
+   "id": "docker",
+   "name": "Docker",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "sandboxes-and-computer-use"
+   ]
+  },
+  {
+   "id": "e2b",
+   "name": "E2B",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "sandboxes-and-computer-use"
+   ]
+  },
+  {
+   "id": "firecracker",
+   "name": "Firecracker",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "sandboxes-and-computer-use"
+   ]
+  },
+  {
+   "id": "gvisor",
+   "name": "gVisor",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "sandboxes-and-computer-use"
+   ]
+  },
+  {
+   "id": "daytona",
+   "name": "Daytona",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "sandboxes-and-computer-use"
+   ]
+  },
+  {
+   "id": "modal",
+   "name": "Modal",
+   "stages": [
+    4,
+    7
+   ],
+   "categories": [
+    "sandboxes-and-computer-use",
+    "neoclouds-ai-first-gpu-clouds"
+   ]
+  },
+  {
+   "id": "playwright",
+   "name": "Playwright",
+   "stages": [
+    4,
+    6
+   ],
+   "categories": [
+    "sandboxes-and-computer-use",
+    "testing-evals-and-load"
+   ]
+  },
+  {
+   "id": "browser-use",
+   "name": "Browser Use",
+   "stages": [
+    4
+   ],
+   "categories": [
+    "sandboxes-and-computer-use"
+   ]
+  },
+  {
+   "id": "docling",
+   "name": "Docling",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "document-and-media-ingestion"
+   ],
+   "group": "Ingestion",
+   "license": "MIT",
+   "hosting": "Self-host",
+   "cost": "Free",
+   "readiness": "Medium",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "ocr-pipelines",
+   "name": "OCR pipelines",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "document-and-media-ingestion"
+   ]
+  },
+  {
+   "id": "layout-and-table-extraction",
+   "name": "Layout and table extraction",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "document-and-media-ingestion"
+   ]
+  },
+  {
+   "id": "bounding-box-alignment",
+   "name": "Bounding-box alignment",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "document-and-media-ingestion"
+   ]
+  },
+  {
+   "id": "whisper-transcripts",
+   "name": "Whisper transcripts",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "document-and-media-ingestion"
+   ]
+  },
+  {
+   "id": "chunking-with-acl-metadata",
+   "name": "Chunking with ACL metadata",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "document-and-media-ingestion"
+   ]
+  },
+  {
+   "id": "vision-language-models",
+   "name": "Vision-language models",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "vision-and-multimodal"
+   ]
+  },
+  {
+   "id": "clip",
+   "name": "CLIP",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "vision-and-multimodal"
+   ]
+  },
+  {
+   "id": "colpali",
+   "name": "ColPali",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "vision-and-multimodal"
+   ]
+  },
+  {
+   "id": "colqwen",
+   "name": "ColQwen",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "vision-and-multimodal"
+   ]
+  },
+  {
+   "id": "image-similarity-search",
+   "name": "Image similarity search",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "vision-and-multimodal"
+   ]
+  },
+  {
+   "id": "chart-reasoning",
+   "name": "Chart reasoning",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "vision-and-multimodal"
+   ]
+  },
+  {
+   "id": "pgvector",
+   "name": "pgvector",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "vector-search-and-retrieval"
+   ],
+   "group": "Vector databases",
+   "license": "PostgreSQL License",
+   "hosting": "Self-host or managed Postgres",
+   "cost": "Free",
+   "readiness": "High",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "sqlite-vec",
+   "name": "sqlite-vec",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "vector-search-and-retrieval"
+   ]
+  },
+  {
+   "id": "faiss",
+   "name": "FAISS",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "vector-search-and-retrieval"
+   ]
+  },
+  {
+   "id": "qdrant",
+   "name": "Qdrant",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "vector-search-and-retrieval"
+   ],
+   "group": "Vector databases",
+   "license": "Apache-2.0",
+   "hosting": "Self-host or cloud",
+   "cost": "Free, paid cloud",
+   "readiness": "High",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "milvus",
+   "name": "Milvus",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "vector-search-and-retrieval"
+   ],
+   "group": "Vector databases",
+   "license": "Apache-2.0",
+   "hosting": "Self-host or cloud",
+   "cost": "Free, paid cloud",
+   "readiness": "High",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "weaviate",
+   "name": "Weaviate",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "vector-search-and-retrieval"
+   ],
+   "group": "Vector databases",
+   "license": "BSD-3-Clause",
+   "hosting": "Self-host or cloud",
+   "cost": "Free, paid cloud",
+   "readiness": "High",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "pinecone",
+   "name": "Pinecone",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "vector-search-and-retrieval"
+   ],
+   "group": "Vector databases",
+   "license": "Proprietary",
+   "hosting": "SaaS",
+   "cost": "Usage-based",
+   "readiness": "High",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "chroma",
+   "name": "Chroma",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "vector-search-and-retrieval"
+   ],
+   "group": "Vector databases",
+   "license": "Apache-2.0",
+   "hosting": "Self-host or cloud",
+   "cost": "Free, paid cloud",
+   "readiness": "Medium",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "lancedb",
+   "name": "LanceDB",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "vector-search-and-retrieval"
+   ]
+  },
+  {
+   "id": "bm25",
+   "name": "BM25",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "vector-search-and-retrieval"
+   ]
+  },
+  {
+   "id": "hybrid-search-with-rrf",
+   "name": "Hybrid search with RRF",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "vector-search-and-retrieval"
+   ]
+  },
+  {
+   "id": "metadata-filters",
+   "name": "Metadata filters",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "vector-search-and-retrieval"
+   ]
+  },
+  {
+   "id": "cross-encoder-rerankers",
+   "name": "Cross-encoder rerankers",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "vector-search-and-retrieval"
+   ]
+  },
+  {
+   "id": "agentic-and-adaptive-rag",
+   "name": "Agentic and adaptive RAG",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "vector-search-and-retrieval"
+   ]
+  },
+  {
+   "id": "tavily",
+   "name": "Tavily",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "vector-search-and-retrieval",
+    "data-sources-and-web-apis"
+   ]
+  },
+  {
+   "id": "neo4j",
+   "name": "Neo4j",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "knowledge-graphs"
+   ]
+  },
+  {
+   "id": "auradb",
+   "name": "AuraDB",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "knowledge-graphs"
+   ]
+  },
+  {
+   "id": "cypher",
+   "name": "Cypher",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "knowledge-graphs"
+   ]
+  },
+  {
+   "id": "amazon-neptune",
+   "name": "Amazon Neptune",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "knowledge-graphs"
+   ]
+  },
+  {
+   "id": "graphrag",
+   "name": "GraphRAG",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "knowledge-graphs"
+   ]
+  },
+  {
+   "id": "ontologies",
+   "name": "Ontologies",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "knowledge-graphs"
+   ]
+  },
+  {
+   "id": "slack-bots",
+   "name": "Slack bots",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "enterprise-integrations"
+   ]
+  },
+  {
+   "id": "teams-bots",
+   "name": "Teams bots",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "enterprise-integrations"
+   ]
+  },
+  {
+   "id": "jira",
+   "name": "Jira",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "enterprise-integrations"
+   ]
+  },
+  {
+   "id": "soap-with-zeep",
+   "name": "SOAP with Zeep",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "enterprise-integrations"
+   ]
+  },
+  {
+   "id": "xml-to-json",
+   "name": "XML to JSON",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "enterprise-integrations"
+   ]
+  },
+  {
+   "id": "sqlalchemy",
+   "name": "SQLAlchemy",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "enterprise-integrations"
+   ]
+  },
+  {
+   "id": "pyodbc",
+   "name": "pyodbc",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "enterprise-integrations"
+   ]
+  },
+  {
+   "id": "oracledb",
+   "name": "oracledb",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "enterprise-integrations"
+   ]
+  },
+  {
+   "id": "ms-sql",
+   "name": "MS SQL",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "enterprise-integrations"
+   ]
+  },
+  {
+   "id": "postgresql",
+   "name": "PostgreSQL",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "business-data-storage-and-text-to-sql",
+    "data-engineering-and-lakehouse"
+   ]
+  },
+  {
+   "id": "s3-compatible-object-storage-minio",
+   "name": "S3-compatible object storage (MinIO)",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "business-data-storage-and-text-to-sql"
+   ]
+  },
+  {
+   "id": "text-to-sql",
+   "name": "Text-to-SQL",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "business-data-storage-and-text-to-sql"
+   ]
+  },
+  {
+   "id": "parameterized-queries",
+   "name": "Parameterized queries",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "business-data-storage-and-text-to-sql"
+   ]
+  },
+  {
+   "id": "read-only-roles",
+   "name": "Read-only roles",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "business-data-storage-and-text-to-sql"
+   ]
+  },
+  {
+   "id": "apollo-api",
+   "name": "Apollo API",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "business-data-storage-and-text-to-sql"
+   ]
+  },
+  {
+   "id": "google-sheets",
+   "name": "Google Sheets",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "business-data-storage-and-text-to-sql"
+   ]
+  },
+  {
+   "id": "crm-sync",
+   "name": "CRM sync",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "business-data-storage-and-text-to-sql"
+   ]
+  },
+  {
+   "id": "apache-spark",
+   "name": "Apache Spark",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "data-engineering-and-lakehouse"
+   ]
+  },
+  {
+   "id": "apache-iceberg",
+   "name": "Apache Iceberg",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "data-engineering-and-lakehouse"
+   ]
+  },
+  {
+   "id": "data-catalogs-and-governance",
+   "name": "Data catalogs and governance",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "data-engineering-and-lakehouse"
+   ]
+  },
+  {
+   "id": "data-quality-monitoring",
+   "name": "Data quality monitoring",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "data-engineering-and-lakehouse"
+   ]
+  },
+  {
+   "id": "serpapi",
+   "name": "SerpApi",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "data-sources-and-web-apis"
+   ]
+  },
+  {
+   "id": "web-search-and-crawl-apis",
+   "name": "Web search and crawl APIs",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "data-sources-and-web-apis"
+   ]
+  },
+  {
+   "id": "company-and-people-enrichment",
+   "name": "Company and people enrichment",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "data-sources-and-web-apis"
+   ]
+  },
+  {
+   "id": "data-marketplaces",
+   "name": "Data marketplaces",
+   "stages": [
+    5
+   ],
+   "categories": [
+    "data-sources-and-web-apis"
+   ]
+  },
+  {
+   "id": "pytest",
+   "name": "pytest",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "testing-evals-and-load"
+   ]
+  },
+  {
+   "id": "promptfoo",
+   "name": "promptfoo",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "testing-evals-and-load"
+   ],
+   "group": "Evals and safety",
+   "license": "MIT",
+   "hosting": "Local or CI",
+   "cost": "Free, paid enterprise",
+   "readiness": "Medium",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "deepeval",
+   "name": "DeepEval",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "testing-evals-and-load"
+   ],
+   "group": "Evals and safety",
+   "license": "Apache-2.0",
+   "hosting": "Library plus cloud",
+   "cost": "Free, paid cloud",
+   "readiness": "Medium",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "langsmith",
+   "name": "LangSmith",
+   "stages": [
+    6,
+    7
+   ],
+   "categories": [
+    "testing-evals-and-load",
+    "observability"
+   ],
+   "group": "Observability",
+   "license": "Proprietary",
+   "hosting": "SaaS or enterprise self-host",
+   "cost": "Free tier, paid",
+   "readiness": "High",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "braintrust",
+   "name": "Braintrust",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "testing-evals-and-load"
+   ]
+  },
+  {
+   "id": "ragas",
+   "name": "RAGAS",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "testing-evals-and-load"
+   ],
+   "group": "Evals and safety",
+   "license": "Apache-2.0",
+   "hosting": "Library",
+   "cost": "Free",
+   "readiness": "Medium",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "synthetic-test-sets",
+   "name": "Synthetic test sets",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "testing-evals-and-load"
+   ]
+  },
+  {
+   "id": "agent-trajectory-evals",
+   "name": "Agent trajectory evals",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "testing-evals-and-load"
+   ]
+  },
+  {
+   "id": "llm-as-judge",
+   "name": "LLM-as-judge",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "testing-evals-and-load"
+   ]
+  },
+  {
+   "id": "k6",
+   "name": "k6",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "testing-evals-and-load"
+   ]
+  },
+  {
+   "id": "guidellm",
+   "name": "GuideLLM",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "testing-evals-and-load"
+   ]
+  },
+  {
+   "id": "garak",
+   "name": "garak",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "red-teaming-and-guardrails"
+   ]
+  },
+  {
+   "id": "pyrit",
+   "name": "PyRIT",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "red-teaming-and-guardrails"
+   ]
+  },
+  {
+   "id": "nemo-guardrails-colang",
+   "name": "NeMo Guardrails (Colang)",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "red-teaming-and-guardrails"
+   ],
+   "aliases": [
+    "NeMo Guardrails"
+   ],
+   "group": "Evals and safety",
+   "license": "Apache-2.0",
+   "hosting": "Self-host",
+   "cost": "Free",
+   "readiness": "Medium",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "llama-guard",
+   "name": "Llama Guard",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "red-teaming-and-guardrails"
+   ]
+  },
+  {
+   "id": "guardrails-ai",
+   "name": "Guardrails AI",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "red-teaming-and-guardrails"
+   ]
+  },
+  {
+   "id": "aws-bedrock-guardrails",
+   "name": "AWS Bedrock Guardrails",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "red-teaming-and-guardrails"
+   ]
+  },
+  {
+   "id": "openai-moderation-api",
+   "name": "OpenAI moderation API",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "red-teaming-and-guardrails"
+   ]
+  },
+  {
+   "id": "owasp-llm-and-agentic-top-10",
+   "name": "OWASP LLM and Agentic Top 10",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "red-teaming-and-guardrails"
+   ]
+  },
+  {
+   "id": "microsoft-presidio",
+   "name": "Microsoft Presidio",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "pii-protection"
+   ],
+   "aliases": [
+    "Presidio"
+   ],
+   "group": "Evals and safety",
+   "license": "MIT",
+   "hosting": "Self-host",
+   "cost": "Free",
+   "readiness": "High",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "custom-regex-recognizers",
+   "name": "Custom regex recognizers",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "pii-protection"
+   ]
+  },
+  {
+   "id": "reversible-masking",
+   "name": "Reversible masking",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "pii-protection"
+   ]
+  },
+  {
+   "id": "oauth-2-0",
+   "name": "OAuth 2.0",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "identity-and-access"
+   ]
+  },
+  {
+   "id": "oidc",
+   "name": "OIDC",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "identity-and-access"
+   ]
+  },
+  {
+   "id": "jwt",
+   "name": "JWT",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "identity-and-access"
+   ]
+  },
+  {
+   "id": "saml",
+   "name": "SAML",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "identity-and-access"
+   ]
+  },
+  {
+   "id": "entra-id-azure-ad",
+   "name": "Entra ID (Azure AD)",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "identity-and-access"
+   ]
+  },
+  {
+   "id": "keycloak",
+   "name": "Keycloak",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "identity-and-access"
+   ],
+   "group": "Identity",
+   "license": "Apache-2.0",
+   "hosting": "Self-host",
+   "cost": "Free",
+   "readiness": "High",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "auth0",
+   "name": "Auth0",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "identity-and-access"
+   ]
+  },
+  {
+   "id": "zitadel",
+   "name": "Zitadel",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "identity-and-access"
+   ]
+  },
+  {
+   "id": "rbac",
+   "name": "RBAC",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "identity-and-access"
+   ]
+  },
+  {
+   "id": "scoped-agent-credentials",
+   "name": "Scoped agent credentials",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "identity-and-access"
+   ]
+  },
+  {
+   "id": "vault",
+   "name": "Vault",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "secrets-and-policy"
+   ]
+  },
+  {
+   "id": "openbao",
+   "name": "OpenBao",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "secrets-and-policy"
+   ]
+  },
+  {
+   "id": "infisical",
+   "name": "Infisical",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "secrets-and-policy"
+   ]
+  },
+  {
+   "id": "opa",
+   "name": "OPA",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "secrets-and-policy"
+   ]
+  },
+  {
+   "id": "cedar",
+   "name": "Cedar",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "secrets-and-policy"
+   ]
+  },
+  {
+   "id": "audit-trails",
+   "name": "Audit trails",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "compliance-and-ai-governance"
+   ]
+  },
+  {
+   "id": "policy-enforcement",
+   "name": "Policy enforcement",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "compliance-and-ai-governance"
+   ]
+  },
+  {
+   "id": "soc-2",
+   "name": "SOC 2",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "compliance-and-ai-governance"
+   ]
+  },
+  {
+   "id": "iso-27001",
+   "name": "ISO 27001",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "compliance-and-ai-governance"
+   ]
+  },
+  {
+   "id": "iso-42001",
+   "name": "ISO 42001",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "compliance-and-ai-governance"
+   ]
+  },
+  {
+   "id": "gdpr",
+   "name": "GDPR",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "compliance-and-ai-governance"
+   ]
+  },
+  {
+   "id": "india-dpdp-act",
+   "name": "India DPDP Act",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "compliance-and-ai-governance"
+   ]
+  },
+  {
+   "id": "eu-ai-act",
+   "name": "EU AI Act",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "compliance-and-ai-governance"
+   ]
+  },
+  {
+   "id": "nist-ai-rmf",
+   "name": "NIST AI RMF",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "compliance-and-ai-governance"
+   ]
+  },
+  {
+   "id": "hipaa",
+   "name": "HIPAA",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "compliance-and-ai-governance"
+   ]
+  },
+  {
+   "id": "trai-rules",
+   "name": "TRAI rules",
+   "stages": [
+    6
+   ],
+   "categories": [
+    "compliance-and-ai-governance"
+   ]
+  },
+  {
+   "id": "docker-compose",
+   "name": "Docker Compose",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "containers-and-deployment"
+   ]
+  },
+  {
+   "id": "nginx",
+   "name": "Nginx",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "containers-and-deployment"
+   ]
+  },
+  {
+   "id": "bentoml",
+   "name": "BentoML",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "containers-and-deployment"
+   ]
+  },
+  {
+   "id": "aws-ecs-and-fargate",
+   "name": "AWS ECS and Fargate",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "containers-and-deployment"
+   ]
+  },
+  {
+   "id": "load-balancers",
+   "name": "Load balancers",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "containers-and-deployment"
+   ]
+  },
+  {
+   "id": "terraform",
+   "name": "Terraform",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "containers-and-deployment"
+   ]
+  },
+  {
+   "id": "kubernetes",
+   "name": "Kubernetes",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "containers-and-deployment"
+   ]
+  },
+  {
+   "id": "helm",
+   "name": "Helm",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "containers-and-deployment"
+   ]
+  },
+  {
+   "id": "argo-cd",
+   "name": "Argo CD",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "containers-and-deployment"
+   ]
+  },
+  {
+   "id": "keda",
+   "name": "KEDA",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "containers-and-deployment"
+   ]
+  },
+  {
+   "id": "karpenter",
+   "name": "Karpenter",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "containers-and-deployment"
+   ]
+  },
+  {
+   "id": "gemini-cloud-assist",
+   "name": "Gemini Cloud Assist",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "containers-and-deployment"
+   ]
+  },
+  {
+   "id": "opentelemetry",
+   "name": "OpenTelemetry",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "observability"
+   ]
+  },
+  {
+   "id": "langfuse",
+   "name": "Langfuse",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "observability"
+   ],
+   "group": "Observability",
+   "license": "MIT core, enterprise features commercial",
+   "hosting": "Self-host or cloud",
+   "cost": "Free self-host, paid cloud",
+   "readiness": "High",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "agentops",
+   "name": "AgentOps",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "observability"
+   ]
+  },
+  {
+   "id": "opik",
+   "name": "Opik",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "observability"
+   ]
+  },
+  {
+   "id": "logfire",
+   "name": "Logfire",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "observability"
+   ]
+  },
+  {
+   "id": "arize-phoenix",
+   "name": "Arize Phoenix",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "observability"
+   ],
+   "group": "Observability",
+   "license": "Elastic License 2.0 (source-available)",
+   "hosting": "Self-host or cloud",
+   "cost": "Free, paid cloud",
+   "readiness": "Medium",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "prometheus",
+   "name": "Prometheus",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "observability"
+   ]
+  },
+  {
+   "id": "grafana",
+   "name": "Grafana",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "observability"
+   ]
+  },
+  {
+   "id": "sentry",
+   "name": "Sentry",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "observability"
+   ]
+  },
+  {
+   "id": "litellm",
+   "name": "LiteLLM",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "llm-gateway-and-routing"
+   ],
+   "group": "LLM gateways",
+   "license": "MIT core, enterprise features commercial",
+   "hosting": "Self-host",
+   "cost": "Free, paid enterprise",
+   "readiness": "High",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "portkey",
+   "name": "Portkey",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "llm-gateway-and-routing"
+   ],
+   "group": "LLM gateways",
+   "license": "MIT (gateway); platform proprietary",
+   "hosting": "Self-host or cloud",
+   "cost": "Free tier, paid",
+   "readiness": "Medium",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "routellm",
+   "name": "RouteLLM",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "llm-gateway-and-routing"
+   ]
+  },
+  {
+   "id": "rate-limits",
+   "name": "Rate limits",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "llm-gateway-and-routing",
+    "api-gateway"
+   ]
+  },
+  {
+   "id": "fallback-routing",
+   "name": "Fallback routing",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "llm-gateway-and-routing"
+   ]
+  },
+  {
+   "id": "semantic-cache",
+   "name": "Semantic cache",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "llm-gateway-and-routing"
+   ]
+  },
+  {
+   "id": "kong",
+   "name": "Kong",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "api-gateway"
+   ]
+  },
+  {
+   "id": "nginx-2",
+   "name": "NGINX",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "api-gateway"
+   ]
+  },
+  {
+   "id": "auth-at-the-edge",
+   "name": "Auth at the edge",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "api-gateway"
+   ]
+  },
+  {
+   "id": "request-routing",
+   "name": "Request routing",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "api-gateway"
+   ]
+  },
+  {
+   "id": "backups",
+   "name": "Backups",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "disaster-recovery"
+   ]
+  },
+  {
+   "id": "replication",
+   "name": "Replication",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "disaster-recovery"
+   ]
+  },
+  {
+   "id": "failover",
+   "name": "Failover",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "disaster-recovery"
+   ]
+  },
+  {
+   "id": "multi-region",
+   "name": "Multi-region",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "disaster-recovery"
+   ]
+  },
+  {
+   "id": "rto-and-rpo-targets",
+   "name": "RTO and RPO targets",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "disaster-recovery"
+   ]
+  },
+  {
+   "id": "restore-drills",
+   "name": "Restore drills",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "disaster-recovery"
+   ]
+  },
+  {
+   "id": "runbooks",
+   "name": "Runbooks",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "disaster-recovery"
+   ]
+  },
+  {
+   "id": "aws-bedrock",
+   "name": "AWS Bedrock",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "cloud-ai-platforms"
+   ],
+   "group": "Cloud AI platforms",
+   "license": "Proprietary",
+   "hosting": "Managed cloud",
+   "cost": "Pay per token",
+   "readiness": "High",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "google-vertex-ai",
+   "name": "Google Vertex AI",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "cloud-ai-platforms"
+   ],
+   "group": "Cloud AI platforms",
+   "license": "Proprietary",
+   "hosting": "Managed cloud",
+   "cost": "Pay per token",
+   "readiness": "High",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "azure-ai-foundry",
+   "name": "Azure AI Foundry",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "cloud-ai-platforms"
+   ],
+   "group": "Cloud AI platforms",
+   "license": "Proprietary",
+   "hosting": "Managed cloud",
+   "cost": "Pay per token",
+   "readiness": "High",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "azure-openai",
+   "name": "Azure OpenAI",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "cloud-ai-platforms"
+   ]
+  },
+  {
+   "id": "neocloud-inference-apis-together-ai-fireworks-ai-groq",
+   "name": "Neocloud inference APIs (Together AI, Fireworks AI, Groq)",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "cloud-ai-platforms"
+   ]
+  },
+  {
+   "id": "coreweave",
+   "name": "CoreWeave",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "neoclouds-ai-first-gpu-clouds"
+   ],
+   "group": "Neoclouds",
+   "license": "Proprietary",
+   "hosting": "GPU cloud",
+   "cost": "Per GPU hour or reserved",
+   "readiness": "High",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "nebius",
+   "name": "Nebius",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "neoclouds-ai-first-gpu-clouds"
+   ],
+   "group": "Neoclouds",
+   "license": "Proprietary",
+   "hosting": "GPU cloud",
+   "cost": "Per GPU hour or reserved",
+   "readiness": "High",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "crusoe",
+   "name": "Crusoe",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "neoclouds-ai-first-gpu-clouds"
+   ]
+  },
+  {
+   "id": "together-ai",
+   "name": "Together AI",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "neoclouds-ai-first-gpu-clouds"
+   ],
+   "group": "Neoclouds",
+   "license": "Proprietary",
+   "hosting": "Model API and GPU cloud",
+   "cost": "Pay per token or GPU hour",
+   "readiness": "Medium",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "runpod",
+   "name": "RunPod",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "neoclouds-ai-first-gpu-clouds"
+   ],
+   "group": "Neoclouds",
+   "license": "Proprietary",
+   "hosting": "GPU cloud",
+   "cost": "Per GPU second or hour",
+   "readiness": "Medium",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "vast-ai",
+   "name": "Vast.ai",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "neoclouds-ai-first-gpu-clouds"
+   ],
+   "group": "Neoclouds",
+   "license": "Proprietary",
+   "hosting": "GPU marketplace",
+   "cost": "Per GPU hour",
+   "readiness": "Early",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "fireworks-ai",
+   "name": "Fireworks AI",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "neoclouds-ai-first-gpu-clouds"
+   ]
+  },
+  {
+   "id": "yotta-shakti-cloud-india",
+   "name": "Yotta Shakti Cloud (India)",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "neoclouds-ai-first-gpu-clouds"
+   ]
+  },
+  {
+   "id": "e2e-networks-india",
+   "name": "E2E Networks (India)",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "neoclouds-ai-first-gpu-clouds"
+   ]
+  },
+  {
+   "id": "nvidia-dgx-cloud-lepton",
+   "name": "NVIDIA DGX Cloud Lepton",
+   "stages": [
+    7
+   ],
+   "categories": [
+    "neoclouds-ai-first-gpu-clouds"
+   ]
+  },
+  {
+   "id": "vllm",
+   "name": "vLLM",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "inference-engines"
+   ],
+   "group": "Inference engines",
+   "license": "Apache-2.0",
+   "hosting": "Self-host",
+   "cost": "Free, pay for GPUs",
+   "readiness": "High",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "sglang",
+   "name": "SGLang",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "inference-engines"
+   ],
+   "group": "Inference engines",
+   "license": "Apache-2.0",
+   "hosting": "Self-host",
+   "cost": "Free, pay for GPUs",
+   "readiness": "Medium",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "tensorrt-llm",
+   "name": "TensorRT-LLM",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "inference-engines"
+   ]
+  },
+  {
+   "id": "nvidia-triton",
+   "name": "NVIDIA Triton",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "inference-engines"
+   ]
+  },
+  {
+   "id": "llama-cpp",
+   "name": "llama.cpp",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "inference-engines"
+   ]
+  },
+  {
+   "id": "ollama",
+   "name": "Ollama",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "inference-engines"
+   ],
+   "group": "Inference engines",
+   "license": "MIT",
+   "hosting": "Local",
+   "cost": "Free",
+   "readiness": "Medium",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "llm-d",
+   "name": "llm-d",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "inference-engines"
+   ]
+  },
+  {
+   "id": "nvidia-dynamo",
+   "name": "NVIDIA Dynamo",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "inference-engines"
+   ]
+  },
+  {
+   "id": "continuous-batching",
+   "name": "Continuous batching",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "inference-techniques"
+   ]
+  },
+  {
+   "id": "pagedattention",
+   "name": "PagedAttention",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "inference-techniques"
+   ]
+  },
+  {
+   "id": "kv-and-prefix-caching",
+   "name": "KV and prefix caching",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "inference-techniques"
+   ]
+  },
+  {
+   "id": "speculative-decoding",
+   "name": "Speculative decoding",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "inference-techniques"
+   ]
+  },
+  {
+   "id": "fp8",
+   "name": "FP8",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "inference-techniques"
+   ]
+  },
+  {
+   "id": "int8",
+   "name": "INT8",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "inference-techniques"
+   ]
+  },
+  {
+   "id": "awq",
+   "name": "AWQ",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "inference-techniques"
+   ]
+  },
+  {
+   "id": "gptq",
+   "name": "GPTQ",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "inference-techniques"
+   ]
+  },
+  {
+   "id": "gguf",
+   "name": "GGUF",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "inference-techniques"
+   ]
+  },
+  {
+   "id": "multi-lora",
+   "name": "Multi-LoRA",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "inference-techniques"
+   ]
+  },
+  {
+   "id": "tensor-parallelism",
+   "name": "Tensor parallelism",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "inference-techniques"
+   ]
+  },
+  {
+   "id": "nvidia-l4",
+   "name": "NVIDIA L4",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "compute-and-semiconductors"
+   ]
+  },
+  {
+   "id": "a10g",
+   "name": "A10G",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "compute-and-semiconductors"
+   ]
+  },
+  {
+   "id": "l40s",
+   "name": "L40S",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "compute-and-semiconductors"
+   ]
+  },
+  {
+   "id": "h100",
+   "name": "H100",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "compute-and-semiconductors"
+   ]
+  },
+  {
+   "id": "amd-instinct",
+   "name": "AMD Instinct",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "compute-and-semiconductors"
+   ]
+  },
+  {
+   "id": "google-tpu",
+   "name": "Google TPU",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "compute-and-semiconductors"
+   ]
+  },
+  {
+   "id": "tsmc-chip-manufacturing",
+   "name": "TSMC (chip manufacturing)",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "compute-and-semiconductors"
+   ]
+  },
+  {
+   "id": "data-centres",
+   "name": "Data centres",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "physical-infrastructure-and-energy"
+   ]
+  },
+  {
+   "id": "high-speed-networking-infiniband-ethernet",
+   "name": "High-speed networking (InfiniBand, Ethernet)",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "physical-infrastructure-and-energy"
+   ]
+  },
+  {
+   "id": "power",
+   "name": "Power",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "physical-infrastructure-and-energy"
+   ]
+  },
+  {
+   "id": "liquid-and-air-cooling",
+   "name": "Liquid and air cooling",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "physical-infrastructure-and-energy"
+   ]
+  },
+  {
+   "id": "pytorch",
+   "name": "PyTorch",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "fine-tuning-and-alignment"
+   ]
+  },
+  {
+   "id": "jax",
+   "name": "JAX",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "fine-tuning-and-alignment"
+   ]
+  },
+  {
+   "id": "hugging-face-transformers",
+   "name": "Hugging Face Transformers",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "fine-tuning-and-alignment"
+   ]
+  },
+  {
+   "id": "peft",
+   "name": "PEFT",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "fine-tuning-and-alignment"
+   ]
+  },
+  {
+   "id": "unsloth",
+   "name": "Unsloth",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "fine-tuning-and-alignment"
+   ]
+  },
+  {
+   "id": "trl",
+   "name": "TRL",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "fine-tuning-and-alignment"
+   ]
+  },
+  {
+   "id": "lora",
+   "name": "LoRA",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "fine-tuning-and-alignment"
+   ]
+  },
+  {
+   "id": "qlora",
+   "name": "QLoRA",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "fine-tuning-and-alignment"
+   ]
+  },
+  {
+   "id": "dpo",
+   "name": "DPO",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "fine-tuning-and-alignment"
+   ]
+  },
+  {
+   "id": "synthetic-data-and-labelling",
+   "name": "Synthetic data and labelling",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "fine-tuning-and-alignment"
+   ]
+  },
+  {
+   "id": "mlflow",
+   "name": "MLflow",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "fine-tuning-and-alignment"
+   ]
+  },
+  {
+   "id": "weights-and-biases",
+   "name": "Weights & Biases",
+   "stages": [
+    8
+   ],
+   "categories": [
+    "fine-tuning-and-alignment"
+   ]
+  },
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "ai-applications"
+   ]
+  },
+  {
+   "id": "microsoft-copilot",
+   "name": "Microsoft Copilot",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "ai-applications"
+   ]
+  },
+  {
+   "id": "gemini-app",
+   "name": "Gemini app",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "ai-applications"
+   ]
+  },
+  {
+   "id": "vertical-ai-legal-health-finance",
+   "name": "Vertical AI (legal, health, finance)",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "ai-applications"
+   ]
+  },
+  {
+   "id": "vapi",
+   "name": "Vapi",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "voice-ai"
+   ]
+  },
+  {
+   "id": "retell",
+   "name": "Retell",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "voice-ai"
+   ]
+  },
+  {
+   "id": "livekit",
+   "name": "LiveKit",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "voice-ai"
+   ]
+  },
+  {
+   "id": "pipecat",
+   "name": "Pipecat",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "voice-ai"
+   ]
+  },
+  {
+   "id": "whisper",
+   "name": "Whisper",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "voice-ai"
+   ]
+  },
+  {
+   "id": "whisper-cpp",
+   "name": "whisper.cpp",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "voice-ai"
+   ]
+  },
+  {
+   "id": "moonshine",
+   "name": "Moonshine",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "voice-ai"
+   ]
+  },
+  {
+   "id": "twilio",
+   "name": "Twilio",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "telephony-and-messaging"
+   ]
+  },
+  {
+   "id": "exotel",
+   "name": "Exotel",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "telephony-and-messaging"
+   ]
+  },
+  {
+   "id": "plivo",
+   "name": "Plivo",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "telephony-and-messaging"
+   ]
+  },
+  {
+   "id": "whatsapp-business-api",
+   "name": "WhatsApp Business API",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "telephony-and-messaging"
+   ]
+  },
+  {
+   "id": "sms",
+   "name": "SMS",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "telephony-and-messaging"
+   ]
+  },
+  {
+   "id": "react-native-expo",
+   "name": "React Native (Expo)",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "mobile-and-on-device-ai"
+   ]
+  },
+  {
+   "id": "executorch",
+   "name": "ExecuTorch",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "mobile-and-on-device-ai"
+   ]
+  },
+  {
+   "id": "llama-rn",
+   "name": "llama.rn",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "mobile-and-on-device-ai"
+   ]
+  },
+  {
+   "id": "litert",
+   "name": "LiteRT",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "mobile-and-on-device-ai"
+   ]
+  },
+  {
+   "id": "apple-foundation-models",
+   "name": "Apple Foundation Models",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "mobile-and-on-device-ai"
+   ]
+  },
+  {
+   "id": "edge-ai-devices",
+   "name": "Edge AI devices",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "mobile-and-on-device-ai"
+   ]
+  },
+  {
+   "id": "eas-build",
+   "name": "EAS Build",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "mobile-and-on-device-ai"
+   ]
+  },
+  {
+   "id": "testflight",
+   "name": "TestFlight",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "mobile-and-on-device-ai"
+   ]
+  },
+  {
+   "id": "tauri",
+   "name": "Tauri",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "desktop-apps"
+   ]
+  },
+  {
+   "id": "electron",
+   "name": "Electron",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "desktop-apps"
+   ]
+  },
+  {
+   "id": "code-signing",
+   "name": "Code signing",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "desktop-apps"
+   ]
+  },
+  {
+   "id": "notarization",
+   "name": "Notarization",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "desktop-apps"
+   ]
+  },
+  {
+   "id": "auto-updates",
+   "name": "Auto-updates",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "desktop-apps"
+   ]
+  },
+  {
+   "id": "razorpay",
+   "name": "Razorpay",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "saas-billing"
+   ]
+  },
+  {
+   "id": "paddle",
+   "name": "Paddle",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "saas-billing"
+   ]
+  },
+  {
+   "id": "dodo-payments",
+   "name": "Dodo Payments",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "saas-billing"
+   ]
+  },
+  {
+   "id": "revenuecat",
+   "name": "RevenueCat",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "saas-billing"
+   ]
+  },
+  {
+   "id": "webhooks-with-idempotency",
+   "name": "Webhooks with idempotency",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "saas-billing"
+   ]
+  },
+  {
+   "id": "aws-ai-certifications",
+   "name": "AWS AI certifications",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "certifications"
+   ]
+  },
+  {
+   "id": "google-cloud-ml-certifications",
+   "name": "Google Cloud ML certifications",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "certifications"
+   ]
+  },
+  {
+   "id": "claude-certification",
+   "name": "Claude certification",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "certifications"
+   ]
+  },
+  {
+   "id": "mcpa",
+   "name": "MCPA",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "certifications"
+   ]
+  },
+  {
+   "id": "discovery-workshops",
+   "name": "Discovery workshops",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "forward-deployed-delivery-skills"
+   ]
+  },
+  {
+   "id": "data-classification",
+   "name": "Data classification",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "forward-deployed-delivery-skills"
+   ]
+  },
+  {
+   "id": "architecture-sows",
+   "name": "Architecture SOWs",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "forward-deployed-delivery-skills"
+   ]
+  },
+  {
+   "id": "roi-decks",
+   "name": "ROI decks",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "forward-deployed-delivery-skills"
+   ]
+  },
+  {
+   "id": "slas",
+   "name": "SLAs",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "forward-deployed-delivery-skills"
+   ]
+  },
+  {
+   "id": "uat-runbooks",
+   "name": "UAT runbooks",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "forward-deployed-delivery-skills"
+   ]
+  },
+  {
+   "id": "handoff-and-training",
+   "name": "Handoff and training",
+   "stages": [
+    9
+   ],
+   "categories": [
+    "forward-deployed-delivery-skills"
+   ]
+  },
+  {
+   "id": "llamaindex",
+   "name": "LlamaIndex",
+   "stages": [],
+   "categories": [],
+   "group": "Agent frameworks",
+   "license": "MIT",
+   "hosting": "Self-host or cloud",
+   "cost": "Free, paid cloud",
+   "readiness": "High",
+   "verified": "2026-12-21"
+  },
+  {
+   "id": "claude-code-plan-mode",
+   "name": "Claude Code plan mode",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "kiro-design-and-tasks",
+   "name": "Kiro design and tasks",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "bmad-architect-agent",
+   "name": "BMAD architect agent",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "aws-well-architected-lenses",
+   "name": "AWS Well-Architected lenses",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "google-cloud-architecture-center",
+   "name": "Google Cloud Architecture Center",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "azure-architecture-center",
+   "name": "Azure Architecture Center",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "mermaid-diagrams",
+   "name": "Mermaid diagrams",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "openai-codex",
+   "name": "OpenAI Codex",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "agent-skills",
+   "name": "Agent Skills",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "mcp-servers",
+   "name": "MCP servers",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "cursor-bugbot-2",
+   "name": "Cursor Bugbot",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "github-copilot-code-review",
+   "name": "GitHub Copilot code review",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "claude-code-review",
+   "name": "Claude Code review",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "coderabbit",
+   "name": "CodeRabbit",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "branch-protection",
+   "name": "Branch protection",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "required-human-approval",
+   "name": "Required human approval",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "playwright-mcp",
+   "name": "Playwright MCP",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "amazon-q-developer",
+   "name": "Amazon Q Developer",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "microsoft-copilot-in-azure",
+   "name": "Microsoft Copilot in Azure",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "litellm-budgets",
+   "name": "LiteLLM budgets",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "databricks-assistant",
+   "name": "Databricks Assistant",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "snowflake-cortex",
+   "name": "Snowflake Cortex",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "copilot-in-power-bi",
+   "name": "Copilot in Power BI",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "gemini-in-looker",
+   "name": "Gemini in Looker",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "tableau-ai",
+   "name": "Tableau AI",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "copilot-in-excel",
+   "name": "Copilot in Excel",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "gemini-in-google-sheets",
+   "name": "Gemini in Google Sheets",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "jupyter-ai",
+   "name": "Jupyter AI",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "mcp",
+   "name": "MCP",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "microsoft-security-copilot",
+   "name": "Microsoft Security Copilot",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "google-security-operations-gemini",
+   "name": "Google Security Operations Gemini",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "v0",
+   "name": "v0",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "figma-make",
+   "name": "Figma Make",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "notebooklm",
+   "name": "NotebookLM",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "jira-with-atlassian-rovo",
+   "name": "Jira with Atlassian Rovo",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "linear",
+   "name": "Linear",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "lucid-ai",
+   "name": "Lucid AI",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "zoom-ai-companion",
+   "name": "Zoom AI Companion",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "copilot-in-teams",
+   "name": "Copilot in Teams",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "figma-ai",
+   "name": "Figma AI",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "notion-ai",
+   "name": "Notion AI",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "gemini-in-meet",
+   "name": "Gemini in Meet",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "mintlify",
+   "name": "Mintlify",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "fastapi-openapi-docs",
+   "name": "FastAPI OpenAPI docs",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "servicenow-now-assist",
+   "name": "ServiceNow Now Assist",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "zendesk-ai",
+   "name": "Zendesk AI",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "jira-service-management-with-rovo",
+   "name": "Jira Service Management with Rovo",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "rag-over-your-knowledge-base",
+   "name": "RAG over your knowledge base",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "python",
+   "name": "Python",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "typescript",
+   "name": "TypeScript",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "langfuse-dashboards",
+   "name": "Langfuse dashboards",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "well-architected-lenses",
+   "name": "Well-Architected lenses",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "model-cards",
+   "name": "Model cards",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "opa-policy-as-code",
+   "name": "OPA policy as code",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "label-studio",
+   "name": "Label Studio",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "argilla",
+   "name": "Argilla",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "synthetic-data",
+   "name": "Synthetic data",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "dpo-preference-data",
+   "name": "DPO preference data",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "rlhf-feedback",
+   "name": "RLHF feedback",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "ai-usage-policy",
+   "name": "AI usage policy",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "langfuse-cost-tracking",
+   "name": "Langfuse cost tracking",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "rerankers",
+   "name": "Rerankers",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "quantisation",
+   "name": "Quantisation",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "trace-views-in-langfuse",
+   "name": "Trace views in Langfuse",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "agent-dashboards",
+   "name": "Agent dashboards",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "approval-queues",
+   "name": "Approval queues",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "microsoft-copilot-studio",
+   "name": "Microsoft Copilot Studio",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "kpis-per-agent",
+   "name": "KPIs per agent",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "hugging-face-datasets",
+   "name": "Hugging Face Datasets",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "distilabel",
+   "name": "Distilabel",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "ros-2",
+   "name": "ROS 2",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "nvidia-isaac",
+   "name": "NVIDIA Isaac",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "vision-language-action-models",
+   "name": "Vision-language-action models",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "simulation",
+   "name": "Simulation",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "edge-gpus",
+   "name": "Edge GPUs",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "pandas",
+   "name": "pandas",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "feature-stores",
+   "name": "Feature stores",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "scikit-learn",
+   "name": "scikit-learn",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "xgboost",
+   "name": "XGBoost",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "tensorflow",
+   "name": "TensorFlow",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "aws-sagemaker",
+   "name": "AWS SageMaker",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "vertex-ai",
+   "name": "Vertex AI",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "image-and-video-models",
+   "name": "Image and video models",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "prompting",
+   "name": "Prompting",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "structured-output",
+   "name": "Structured output",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "context-engineering",
+   "name": "Context engineering",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "rag",
+   "name": "RAG",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "guardrails",
+   "name": "Guardrails",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "function-calling",
+   "name": "Function calling",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "human-approval",
+   "name": "Human approval",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "sandboxes-e2b-docker",
+   "name": "Sandboxes (E2B, Docker)",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "scoped-credentials",
+   "name": "Scoped credentials",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "gpt",
+   "name": "GPT",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "specialist-ml-models",
+   "name": "Specialist ML models",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "agents",
+   "name": "Agents",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "fine-tuning",
+   "name": "Fine-tuning",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "cloud-gpus",
+   "name": "Cloud GPUs",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "neoclouds",
+   "name": "Neoclouds",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "scaling-laws",
+   "name": "Scaling laws",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "reinforcement-learning-on-reasoning",
+   "name": "Reinforcement learning on reasoning",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "long-horizon-agents",
+   "name": "Long-horizon agents",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "world-models",
+   "name": "World models",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "continual-learning",
+   "name": "Continual learning",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "multimodal-models",
+   "name": "Multimodal models",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "frontier-gpu-and-tpu-clusters",
+   "name": "Frontier GPU and TPU clusters",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "nvidia-b200-and-successors",
+   "name": "NVIDIA B200 and successors",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "hyperscalers-and-neoclouds",
+   "name": "Hyperscalers and neoclouds",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "power-and-cooling",
+   "name": "Power and cooling",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "arc-agi",
+   "name": "ARC-AGI",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "humanity-s-last-exam",
+   "name": "Humanity's Last Exam",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "swe-bench",
+   "name": "SWE-bench",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "metr-task-length-evals",
+   "name": "METR task-length evals",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "gpqa",
+   "name": "GPQA",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "alignment-research",
+   "name": "Alignment research",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "interpretability",
+   "name": "Interpretability",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "frontier-safety-frameworks",
+   "name": "Frontier safety frameworks",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "red-teaming",
+   "name": "Red teaming",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "model-evaluations-by-ai-safety-institutes",
+   "name": "Model evaluations by AI safety institutes",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "scalable-oversight",
+   "name": "Scalable oversight",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "alignment",
+   "name": "Alignment",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "control-and-containment",
+   "name": "Control and containment",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "international-ai-safety-reports",
+   "name": "International AI safety reports",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "compute-governance",
+   "name": "Compute governance",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "frontier-ai-safety-commitments",
+   "name": "Frontier AI safety commitments",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "eu-ai-act-gpai-systemic-risk-rules",
+   "name": "EU AI Act GPAI systemic-risk rules",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "claude-api",
+   "name": "Claude API",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "github-pages",
+   "name": "GitHub Pages",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "sqlite",
+   "name": "SQLite",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "postgresql-backups",
+   "name": "PostgreSQL backups",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "hybrid-search",
+   "name": "Hybrid search",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "langgraph-supervisor",
+   "name": "LangGraph supervisor",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "langgraph-interrupts",
+   "name": "LangGraph interrupts",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "knowledge-graphs",
+   "name": "Knowledge graphs",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "self-hosted-vllm",
+   "name": "Self-hosted vLLM",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "google-ai-essentials-coursera",
+   "name": "Google AI Essentials (Coursera)",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "generative-ai-for-everyone-deeplearning-ai",
+   "name": "Generative AI for Everyone (DeepLearning.AI)",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "anthropic-academy-courses",
+   "name": "Anthropic Academy courses",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "co-intelligence-ethan-mollick",
+   "name": "Co-Intelligence (Ethan Mollick)",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "aws-certified-ai-practitioner-aif-c01",
+   "name": "AWS Certified AI Practitioner (AIF-C01)",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "microsoft-azure-ai-fundamentals",
+   "name": "Microsoft Azure AI Fundamentals",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "google-cloud-generative-ai-leader",
+   "name": "Google Cloud Generative AI Leader",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "deeplearning-ai-short-courses",
+   "name": "DeepLearning.AI short courses",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "hugging-face-llm-and-agents-courses",
+   "name": "Hugging Face LLM and Agents courses",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "full-stack-deep-learning",
+   "name": "Full Stack Deep Learning",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "roadmap-sh-ai-engineer",
+   "name": "roadmap.sh AI Engineer",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "ai-engineering-chip-huyen",
+   "name": "AI Engineering (Chip Huyen)",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "build-a-large-language-model-from-scratch-sebastian-raschka",
+   "name": "Build a Large Language Model from Scratch (Sebastian Raschka)",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "hands-on-large-language-models-alammar-and-grootendorst",
+   "name": "Hands-On Large Language Models (Alammar and Grootendorst)",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "aws-certified-generative-ai-developer-professional",
+   "name": "AWS Certified Generative AI Developer – Professional",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "azure-ai-apps-and-agents-developer-successor-to-ai-102",
+   "name": "Azure AI apps and agents developer (successor to AI-102)",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "claude-certified-architect-foundations",
+   "name": "Claude Certified Architect – Foundations",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "nvidia-generative-ai-llms-associate",
+   "name": "NVIDIA Generative AI LLMs Associate",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "machine-learning-specialization-andrew-ng",
+   "name": "Machine Learning Specialization (Andrew Ng)",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "deep-learning-specialization",
+   "name": "Deep Learning Specialization",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "fast-ai",
+   "name": "fast.ai",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "stanford-cs336-language-modeling-from-scratch",
+   "name": "Stanford CS336 Language Modeling from Scratch",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "designing-machine-learning-systems-chip-huyen",
+   "name": "Designing Machine Learning Systems (Chip Huyen)",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "hands-on-machine-learning-aur-lien-g-ron",
+   "name": "Hands-On Machine Learning (Aurélien Géron)",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "google-cloud-professional-machine-learning-engineer",
+   "name": "Google Cloud Professional Machine Learning Engineer",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "aws-certified-machine-learning-engineer-associate",
+   "name": "AWS Certified Machine Learning Engineer – Associate",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "vllm-and-kubernetes-docs",
+   "name": "vLLM and Kubernetes docs",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "hugging-face-inference-guides",
+   "name": "Hugging Face inference guides",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "cncf-landscape",
+   "name": "CNCF landscape",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "designing-data-intensive-applications-martin-kleppmann",
+   "name": "Designing Data-Intensive Applications (Martin Kleppmann)",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "certified-kubernetes-administrator-cka",
+   "name": "Certified Kubernetes Administrator (CKA)",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "hashicorp-terraform-associate",
+   "name": "HashiCorp Terraform Associate",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "nvidia-agentic-ai-professional",
+   "name": "NVIDIA Agentic AI Professional",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "owasp-genai-security-project",
+   "name": "OWASP GenAI Security Project",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "nist-ai-rmf-playbook",
+   "name": "NIST AI RMF playbook",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "the-alignment-problem-brian-christian",
+   "name": "The Alignment Problem (Brian Christian)",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "iapp-ai-governance-professional-aigp",
+   "name": "IAPP AI Governance Professional (AIGP)",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "isaca-advanced-in-ai-audit-aaia",
+   "name": "ISACA Advanced in AI Audit (AAIA)",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "iso-iec-42001-lead-implementer",
+   "name": "ISO/IEC 42001 Lead Implementer",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "generative-ai-for-everyone",
+   "name": "Generative AI for Everyone",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "aws-and-google-ai-leader-learning-paths",
+   "name": "AWS and Google AI leader learning paths",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "prediction-machines-agrawal-gans-and-goldfarb",
+   "name": "Prediction Machines (Agrawal, Gans and Goldfarb)",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "co-intelligence",
+   "name": "Co-Intelligence",
+   "stages": [],
+   "categories": []
+  },
+  {
+   "id": "aws-certified-ai-practitioner",
+   "name": "AWS Certified AI Practitioner",
+   "stages": [],
+   "categories": []
+  }
+ ]
+}

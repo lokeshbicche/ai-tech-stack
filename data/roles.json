@@ -1,0 +1,1229 @@
+{
+ "itRoles": [
+  {
+   "name": "Software developer",
+   "group": "Engineering",
+   "does": "Frontend, backend, full-stack and mobile developers who build and maintain the product.",
+   "startWith": "Claude Code or Cursor",
+   "uses": [
+    {
+     "task": "Write and refactor code",
+     "tools": [
+      "Claude Code",
+      "Cursor",
+      "GitHub Copilot",
+      "OpenAI Codex",
+      "Windsurf"
+     ]
+    },
+    {
+     "task": "Understand a new codebase",
+     "tools": [
+      "Claude Code",
+      "Cursor",
+      "Google Antigravity IDE"
+     ]
+    },
+    {
+     "task": "Write tests",
+     "tools": [
+      "Claude Code",
+      "Playwright",
+      "pytest"
+     ]
+    },
+    {
+     "task": "Project rules for agents",
+     "tools": [
+      "CLAUDE.md and AGENTS.md",
+      "Agent Skills",
+      "MCP servers"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Architect and tech lead",
+   "group": "Engineering",
+   "does": "Design systems, pick the stack, set standards and review big changes.",
+   "startWith": "Claude plus the AWS Well-Architected lenses",
+   "uses": [
+    {
+     "task": "Design docs and diagrams",
+     "tools": [
+      "Claude",
+      "ChatGPT",
+      "Mermaid diagrams"
+     ]
+    },
+    {
+     "task": "Reference designs",
+     "tools": [
+      "AWS Well-Architected lenses",
+      "Google Cloud Architecture Center",
+      "Azure Architecture Center"
+     ]
+    },
+    {
+     "task": "Specs agents can build from",
+     "tools": [
+      "GitHub Spec Kit",
+      "Kiro specs",
+      "OpenSpec"
+     ]
+    },
+    {
+     "task": "Review pull requests",
+     "tools": [
+      "AI review bots",
+      "Cursor Bugbot",
+      "CodeRabbit"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "QA and test engineer",
+   "group": "Engineering",
+   "does": "Plan tests, automate them and prove each release works.",
+   "startWith": "Playwright with an AI coding agent",
+   "uses": [
+    {
+     "task": "Test cases from specs",
+     "tools": [
+      "Claude",
+      "ChatGPT"
+     ]
+    },
+    {
+     "task": "UI and end-to-end automation",
+     "tools": [
+      "Playwright",
+      "Playwright MCP",
+      "Claude Code"
+     ]
+    },
+    {
+     "task": "Testing AI features",
+     "tools": [
+      "promptfoo",
+      "DeepEval",
+      "RAGAS",
+      "LLM-as-judge"
+     ]
+    },
+    {
+     "task": "Load and performance",
+     "tools": [
+      "k6",
+      "GuideLLM"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DevOps, platform and SRE",
+   "group": "Operations",
+   "does": "Build pipelines and infrastructure, keep systems up and respond to incidents.",
+   "startWith": "Claude Code for Terraform and pipelines",
+   "uses": [
+    {
+     "task": "Infrastructure as code",
+     "tools": [
+      "Terraform",
+      "Helm",
+      "Claude Code"
+     ]
+    },
+    {
+     "task": "CI/CD",
+     "tools": [
+      "GitHub Actions",
+      "Argo CD"
+     ]
+    },
+    {
+     "task": "Observability",
+     "tools": [
+      "OpenTelemetry",
+      "Grafana",
+      "Prometheus",
+      "Sentry",
+      "Langfuse"
+     ]
+    },
+    {
+     "task": "Incident help",
+     "tools": [
+      "Gemini Cloud Assist",
+      "Amazon Q Developer",
+      "Runbooks"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cloud engineer",
+   "group": "Operations",
+   "does": "Run accounts, networks, security and cost on AWS, Azure or Google Cloud.",
+   "startWith": "Amazon Q Developer or Gemini Cloud Assist",
+   "uses": [
+    {
+     "task": "Cloud assistants",
+     "tools": [
+      "Amazon Q Developer",
+      "Gemini Cloud Assist",
+      "Microsoft Copilot in Azure"
+     ]
+    },
+    {
+     "task": "Managed AI models",
+     "tools": [
+      "AWS Bedrock",
+      "Google Vertex AI",
+      "Azure AI Foundry"
+     ]
+    },
+    {
+     "task": "Cost and budgets",
+     "tools": [
+      "AWS Budgets",
+      "LiteLLM budgets"
+     ]
+    },
+    {
+     "task": "Infrastructure as code",
+     "tools": [
+      "Terraform",
+      "Claude Code"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Data engineer",
+   "group": "Data",
+   "does": "Build pipelines that move, clean and store data for reports and AI.",
+   "startWith": "An AI coding agent on your SQL and pipelines",
+   "uses": [
+    {
+     "task": "Pipeline and SQL code",
+     "tools": [
+      "Claude Code",
+      "Cursor",
+      "GitHub Copilot"
+     ]
+    },
+    {
+     "task": "Streaming and big data",
+     "tools": [
+      "Kafka",
+      "Apache Spark",
+      "Apache Iceberg"
+     ]
+    },
+    {
+     "task": "Documents into data",
+     "tools": [
+      "Docling",
+      "OCR pipelines",
+      "Whisper transcripts"
+     ]
+    },
+    {
+     "task": "Platform assistants",
+     "tools": [
+      "Databricks Assistant",
+      "Snowflake Cortex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Data analyst and BI",
+   "group": "Data",
+   "does": "Answer business questions with data, dashboards and reports.",
+   "startWith": "Claude or ChatGPT with your spreadsheets",
+   "uses": [
+    {
+     "task": "Ask questions of data",
+     "tools": [
+      "Claude",
+      "ChatGPT",
+      "Text-to-SQL"
+     ]
+    },
+    {
+     "task": "Dashboards",
+     "tools": [
+      "Copilot in Power BI",
+      "Gemini in Looker",
+      "Tableau AI"
+     ]
+    },
+    {
+     "task": "Spreadsheets",
+     "tools": [
+      "Copilot in Excel",
+      "Gemini in Google Sheets"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Data scientist and ML engineer",
+   "group": "Data",
+   "does": "Train, tune and ship machine learning models.",
+   "startWith": "Hugging Face plus MLflow",
+   "uses": [
+    {
+     "task": "Notebooks and code",
+     "tools": [
+      "Jupyter AI",
+      "Claude Code",
+      "Cursor"
+     ]
+    },
+    {
+     "task": "Training and fine-tuning",
+     "tools": [
+      "PyTorch",
+      "Hugging Face Transformers",
+      "Unsloth",
+      "LoRA",
+      "QLoRA"
+     ]
+    },
+    {
+     "task": "Tracking experiments",
+     "tools": [
+      "MLflow",
+      "Weights & Biases"
+     ]
+    },
+    {
+     "task": "Serving models",
+     "tools": [
+      "vLLM",
+      "Ollama",
+      "BentoML"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AI engineer",
+   "group": "Data",
+   "does": "Build LLM apps, RAG systems and agents on top of models.",
+   "startWith": "LangGraph or Claude Agent SDK",
+   "uses": [
+    {
+     "task": "Agents",
+     "tools": [
+      "LangGraph",
+      "Claude Agent SDK",
+      "OpenAI Agents SDK",
+      "CrewAI"
+     ]
+    },
+    {
+     "task": "Tools and data",
+     "tools": [
+      "MCP",
+      "pgvector",
+      "LlamaIndex",
+      "Docling"
+     ]
+    },
+    {
+     "task": "Routing and cost",
+     "tools": [
+      "LiteLLM",
+      "Portkey"
+     ]
+    },
+    {
+     "task": "Quality and tracing",
+     "tools": [
+      "Langfuse",
+      "LangSmith",
+      "RAGAS",
+      "promptfoo"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Security engineer",
+   "group": "Security",
+   "does": "Protect apps, data and AI systems, and run security operations.",
+   "startWith": "OWASP LLM Top 10 plus garak",
+   "uses": [
+    {
+     "task": "Red teaming AI",
+     "tools": [
+      "garak",
+      "PyRIT",
+      "OWASP LLM and Agentic Top 10"
+     ]
+    },
+    {
+     "task": "Guardrails and PII",
+     "tools": [
+      "NeMo Guardrails",
+      "Llama Guard",
+      "Presidio"
+     ]
+    },
+    {
+     "task": "Code and secrets",
+     "tools": [
+      "Secret scanners",
+      "AI review bots",
+      "Vault"
+     ]
+    },
+    {
+     "task": "Security operations",
+     "tools": [
+      "Microsoft Security Copilot",
+      "Google Security Operations Gemini"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Product manager",
+   "group": "Product",
+   "does": "Decide what to build and why, and write the requirements.",
+   "startWith": "Claude for PRDs plus Lovable for quick prototypes",
+   "uses": [
+    {
+     "task": "PRDs and user stories",
+     "tools": [
+      "Claude",
+      "ChatGPT",
+      "GitHub Spec Kit"
+     ]
+    },
+    {
+     "task": "Clickable prototypes",
+     "tools": [
+      "Lovable",
+      "Bolt",
+      "v0",
+      "Figma Make"
+     ]
+    },
+    {
+     "task": "Research synthesis",
+     "tools": [
+      "Claude",
+      "NotebookLM"
+     ]
+    },
+    {
+     "task": "Roadmaps and tickets",
+     "tools": [
+      "Jira with Atlassian Rovo",
+      "Linear"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Business analyst",
+   "group": "Product",
+   "does": "Turn business needs into clear requirements and process maps.",
+   "startWith": "Claude for requirements and user stories",
+   "uses": [
+    {
+     "task": "Requirements and stories",
+     "tools": [
+      "Claude",
+      "ChatGPT",
+      "Microsoft Copilot"
+     ]
+    },
+    {
+     "task": "Process diagrams",
+     "tools": [
+      "Mermaid diagrams",
+      "Lucid AI"
+     ]
+    },
+    {
+     "task": "Data checks",
+     "tools": [
+      "Text-to-SQL",
+      "Copilot in Excel"
+     ]
+    },
+    {
+     "task": "Meeting notes",
+     "tools": [
+      "Zoom AI Companion",
+      "Copilot in Teams"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "UX and UI designer",
+   "group": "Product",
+   "does": "Research users and design screens, flows and design systems.",
+   "startWith": "Figma AI",
+   "uses": [
+    {
+     "task": "Screens and flows",
+     "tools": [
+      "Figma AI",
+      "Figma Make",
+      "v0"
+     ]
+    },
+    {
+     "task": "Prototypes that run",
+     "tools": [
+      "Lovable",
+      "Bolt",
+      "Streamlit"
+     ]
+    },
+    {
+     "task": "Research synthesis",
+     "tools": [
+      "Claude",
+      "NotebookLM"
+     ]
+    },
+    {
+     "task": "UX copy",
+     "tools": [
+      "Claude",
+      "ChatGPT"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Project manager and Scrum master",
+   "group": "Delivery",
+   "does": "Plan delivery, run ceremonies, track risks and report status.",
+   "startWith": "Rovo or Copilot for status summaries",
+   "uses": [
+    {
+     "task": "Plans and status",
+     "tools": [
+      "Jira with Atlassian Rovo",
+      "Microsoft Copilot",
+      "Notion AI"
+     ]
+    },
+    {
+     "task": "Meetings",
+     "tools": [
+      "Copilot in Teams",
+      "Zoom AI Companion",
+      "Gemini in Meet"
+     ]
+    },
+    {
+     "task": "Risks and reports",
+     "tools": [
+      "Claude",
+      "ChatGPT"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Technical writer",
+   "group": "Delivery",
+   "does": "Write user guides, API docs and release notes.",
+   "startWith": "Claude Code on your docs repo",
+   "uses": [
+    {
+     "task": "Drafting and editing",
+     "tools": [
+      "Claude",
+      "ChatGPT"
+     ]
+    },
+    {
+     "task": "Docs as code",
+     "tools": [
+      "Claude Code",
+      "Mintlify",
+      "GitHub Actions"
+     ]
+    },
+    {
+     "task": "API reference",
+     "tools": [
+      "FastAPI OpenAPI docs",
+      "Claude Code"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "IT support and service desk",
+   "group": "Operations",
+   "does": "Help users, resolve tickets and keep devices and accounts running.",
+   "startWith": "A RAG bot on your knowledge base",
+   "uses": [
+    {
+     "task": "Ticket help",
+     "tools": [
+      "ServiceNow Now Assist",
+      "Zendesk AI",
+      "Jira Service Management with Rovo"
+     ]
+    },
+    {
+     "task": "Self-service bots",
+     "tools": [
+      "RAG over your knowledge base",
+      "Slack bots",
+      "Teams bots"
+     ]
+    },
+    {
+     "task": "Scripts and fixes",
+     "tools": [
+      "Microsoft Copilot",
+      "Claude",
+      "Bash scripting"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Solutions and forward-deployed engineer",
+   "group": "Delivery",
+   "does": "Take AI systems from client brief to working demo and sign-off.",
+   "startWith": "Claude plus Streamlit demos",
+   "uses": [
+    {
+     "task": "Discovery and SOWs",
+     "tools": [
+      "Claude",
+      "ChatGPT",
+      "Architecture SOWs"
+     ]
+    },
+    {
+     "task": "Fast demos",
+     "tools": [
+      "Streamlit",
+      "Gradio",
+      "Lovable",
+      "n8n"
+     ]
+    },
+    {
+     "task": "Integrations",
+     "tools": [
+      "MCP",
+      "Slack bots",
+      "Jira"
+     ]
+    },
+    {
+     "task": "Handover",
+     "tools": [
+      "UAT runbooks",
+      "SLAs",
+      "ROI decks"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Engineering manager and CTO",
+   "group": "Leadership",
+   "does": "Lead teams, set AI policy, budget and measure impact.",
+   "startWith": "An AI usage policy plus one coding agent for the team",
+   "uses": [
+    {
+     "task": "Team AI tooling",
+     "tools": [
+      "Claude Code",
+      "Cursor",
+      "GitHub Copilot"
+     ]
+    },
+    {
+     "task": "Cost and usage",
+     "tools": [
+      "LiteLLM",
+      "Langfuse",
+      "AWS Budgets"
+     ]
+    },
+    {
+     "task": "Governance",
+     "tools": [
+      "ISO 42001",
+      "NIST AI RMF",
+      "EU AI Act",
+      "India DPDP Act"
+     ]
+    },
+    {
+     "task": "Planning and comms",
+     "tools": [
+      "Claude",
+      "Microsoft Copilot"
+     ]
+    }
+   ]
+  }
+ ],
+ "aiRoles": [
+  {
+   "name": "AI engineer",
+   "when": "Here now",
+   "does": "Builds LLM apps, RAG systems and agents on top of models.",
+   "from": "Software developer",
+   "startWith": "LangGraph or Claude Agent SDK",
+   "stack": [
+    "Python",
+    "TypeScript",
+    "Claude",
+    "OpenAI",
+    "LangGraph",
+    "Claude Agent SDK",
+    "MCP",
+    "pgvector",
+    "LiteLLM",
+    "Langfuse",
+    "RAGAS"
+   ]
+  },
+  {
+   "name": "ML engineer",
+   "when": "Here now",
+   "does": "Trains, tunes and ships machine learning models.",
+   "from": "Data scientist",
+   "startWith": "PyTorch plus Hugging Face",
+   "stack": [
+    "PyTorch",
+    "Hugging Face Transformers",
+    "PEFT",
+    "Unsloth",
+    "MLflow",
+    "Weights & Biases",
+    "vLLM",
+    "Docker"
+   ]
+  },
+  {
+   "name": "MLOps and LLMOps engineer",
+   "when": "Here now",
+   "does": "Runs models and AI apps in production: deploys, monitors, rolls back and controls cost.",
+   "from": "DevOps and SRE",
+   "startWith": "Langfuse plus LiteLLM",
+   "stack": [
+    "Docker",
+    "Kubernetes",
+    "vLLM",
+    "BentoML",
+    "LiteLLM",
+    "Langfuse",
+    "OpenTelemetry",
+    "MLflow",
+    "GitHub Actions"
+   ]
+  },
+  {
+   "name": "AI product manager",
+   "when": "Here now",
+   "does": "Decides which AI features to build and how to measure that they work.",
+   "from": "Product manager",
+   "startWith": "Claude plus promptfoo evals",
+   "stack": [
+    "Claude",
+    "ChatGPT",
+    "Lovable",
+    "GitHub Spec Kit",
+    "promptfoo",
+    "LangSmith",
+    "Langfuse dashboards"
+   ]
+  },
+  {
+   "name": "AI solutions architect",
+   "when": "Here now",
+   "does": "Designs end-to-end AI systems that fit a company's cloud, data and rules.",
+   "from": "Architect and tech lead",
+   "startWith": "AWS Well-Architected Agentic AI Lens",
+   "stack": [
+    "AWS Bedrock",
+    "Google Vertex AI",
+    "Azure AI Foundry",
+    "MCP",
+    "LangGraph",
+    "pgvector",
+    "Kong",
+    "OPA",
+    "Well-Architected lenses"
+   ]
+  },
+  {
+   "name": "Forward-deployed AI engineer",
+   "when": "Here now",
+   "does": "Sits with a client and takes an AI system from brief to production.",
+   "from": "Solutions engineer",
+   "startWith": "Claude Code plus Streamlit",
+   "stack": [
+    "Claude Code",
+    "Streamlit",
+    "Gradio",
+    "MCP",
+    "LangGraph",
+    "Docling",
+    "Slack bots",
+    "Architecture SOWs",
+    "UAT runbooks"
+   ]
+  },
+  {
+   "name": "Context and prompt engineer",
+   "when": "Here now",
+   "does": "Designs prompts, context and retrieval so models answer reliably.",
+   "from": "Developer or technical writer",
+   "startWith": "Prompt caching plus structured output",
+   "stack": [
+    "Claude",
+    "JSON schema output",
+    "Pydantic",
+    "Prompt caching",
+    "Context compression",
+    "CLAUDE.md",
+    "Agent Skills",
+    "promptfoo"
+   ]
+  },
+  {
+   "name": "AI evaluation engineer",
+   "when": "Here now",
+   "does": "Builds test sets and evals that prove AI quality before and after release.",
+   "from": "QA and test engineer",
+   "startWith": "promptfoo plus RAGAS",
+   "stack": [
+    "promptfoo",
+    "DeepEval",
+    "RAGAS",
+    "LLM-as-judge",
+    "Braintrust",
+    "LangSmith",
+    "Synthetic test sets",
+    "Agent trajectory evals"
+   ]
+  },
+  {
+   "name": "AI red teamer and AI security engineer",
+   "when": "Here now",
+   "does": "Attacks AI systems to find jailbreaks, injection and data leaks, then adds guardrails.",
+   "from": "Security engineer",
+   "startWith": "garak plus OWASP LLM Top 10",
+   "stack": [
+    "garak",
+    "PyRIT",
+    "NeMo Guardrails",
+    "Llama Guard",
+    "Presidio",
+    "OWASP LLM and Agentic Top 10",
+    "Scoped agent credentials"
+   ]
+  },
+  {
+   "name": "AI governance and responsible AI lead",
+   "when": "Here now",
+   "does": "Sets AI policy, risk reviews and audit trails, and keeps the company compliant.",
+   "from": "Compliance, risk or legal",
+   "startWith": "NIST AI RMF plus an audit trail",
+   "stack": [
+    "ISO 42001",
+    "NIST AI RMF",
+    "EU AI Act",
+    "India DPDP Act",
+    "Audit trails",
+    "Model cards",
+    "OPA policy as code"
+   ]
+  },
+  {
+   "name": "Conversational and voice AI designer",
+   "when": "Here now",
+   "does": "Designs chat and voice agents: flows, tone, handoff to humans.",
+   "from": "UX designer",
+   "startWith": "Pipecat plus Whisper",
+   "stack": [
+    "Vapi",
+    "Retell",
+    "LiveKit",
+    "Pipecat",
+    "Whisper",
+    "Sarvam AI",
+    "Twilio",
+    "WhatsApp Business API"
+   ]
+  },
+  {
+   "name": "AI trainer and data labeller",
+   "when": "Here now",
+   "does": "Writes and checks examples and feedback that train and tune models.",
+   "from": "Domain expert",
+   "startWith": "Label Studio plus Claude",
+   "stack": [
+    "Label Studio",
+    "Argilla",
+    "Synthetic data",
+    "DPO preference data",
+    "RLHF feedback"
+   ]
+  },
+  {
+   "name": "Chief AI officer",
+   "when": "Here now",
+   "does": "Owns the company's AI strategy, budget, risk and return.",
+   "from": "CTO or engineering manager",
+   "startWith": "An AI usage policy plus a portfolio of pilots",
+   "stack": [
+    "AI usage policy",
+    "ISO 42001",
+    "ROI decks",
+    "LiteLLM budgets",
+    "Langfuse cost tracking"
+   ]
+  },
+  {
+   "name": "Agent engineer and agent orchestrator",
+   "when": "Emerging",
+   "does": "Designs teams of agents that plan, use tools, hand off and recover from failure.",
+   "from": "AI engineer",
+   "startWith": "LangGraph with checkpoints and interrupts",
+   "stack": [
+    "LangGraph",
+    "Claude Agent SDK",
+    "Google ADK",
+    "A2A protocol",
+    "MCP",
+    "Temporal",
+    "E2B",
+    "Langfuse"
+   ]
+  },
+  {
+   "name": "AgentOps engineer",
+   "when": "Emerging",
+   "does": "Runs fleets of agents in production: permissions, cost, loops, incidents and rollbacks.",
+   "from": "MLOps or SRE",
+   "startWith": "AgentOps plus Langfuse",
+   "stack": [
+    "AgentOps",
+    "Langfuse",
+    "OpenTelemetry",
+    "LiteLLM",
+    "MCP gateway",
+    "Loop detection",
+    "Idempotency keys",
+    "Runbooks"
+   ]
+  },
+  {
+   "name": "MCP and AI integration engineer",
+   "when": "Emerging",
+   "does": "Connects agents safely to company systems through MCP servers and APIs.",
+   "from": "Backend or integration developer",
+   "startWith": "Custom MCP servers in Python or TypeScript",
+   "stack": [
+    "MCP SDKs",
+    "Custom MCP servers",
+    "MCP gateway",
+    "OAuth 2.0",
+    "FastAPI",
+    "Kong",
+    "Jira",
+    "Slack bots"
+   ]
+  },
+  {
+   "name": "Knowledge and context architect",
+   "when": "Emerging",
+   "does": "Designs the company knowledge layer that agents read: documents, graphs, memory and access rules.",
+   "from": "Data engineer or librarian",
+   "startWith": "Docling plus pgvector",
+   "stack": [
+    "Docling",
+    "pgvector",
+    "Neo4j",
+    "GraphRAG",
+    "Graphiti",
+    "Mem0",
+    "Chunking with ACL metadata",
+    "Rerankers"
+   ]
+  },
+  {
+   "name": "AI FinOps engineer",
+   "when": "Emerging",
+   "does": "Tracks and cuts spend on tokens, GPUs and AI tools across teams.",
+   "from": "Cloud FinOps or SRE",
+   "startWith": "LiteLLM budgets plus Langfuse cost tracking",
+   "stack": [
+    "LiteLLM",
+    "Portkey",
+    "RouteLLM",
+    "Semantic cache",
+    "Prompt caching",
+    "Langfuse",
+    "AWS Budgets"
+   ]
+  },
+  {
+   "name": "Inference and GPU infrastructure engineer",
+   "when": "Emerging",
+   "does": "Serves open models fast and cheaply on GPUs, in the cloud or on premises.",
+   "from": "Platform or HPC engineer",
+   "startWith": "vLLM on one cloud GPU",
+   "stack": [
+    "vLLM",
+    "SGLang",
+    "TensorRT-LLM",
+    "llm-d",
+    "NVIDIA Dynamo",
+    "Kubernetes",
+    "KEDA",
+    "Quantisation"
+   ]
+  },
+  {
+   "name": "Agent experience designer",
+   "when": "Emerging",
+   "does": "Designs how people supervise, approve and correct agents, not just screens.",
+   "from": "UX designer",
+   "startWith": "Human-approval steps with LangGraph interrupts",
+   "stack": [
+    "Figma AI",
+    "Interrupts and human approval",
+    "Streamlit",
+    "Gradio",
+    "Trace views in Langfuse"
+   ]
+  },
+  {
+   "name": "AI auditor",
+   "when": "Emerging",
+   "does": "Independently checks AI systems for bias, safety and legal compliance.",
+   "from": "IT auditor",
+   "startWith": "ISO 42001 plus eval reports",
+   "stack": [
+    "ISO 42001",
+    "EU AI Act",
+    "NIST AI RMF",
+    "DeepEval",
+    "RAGAS",
+    "Audit trails",
+    "Model cards"
+   ]
+  },
+  {
+   "name": "Digital workforce manager",
+   "when": "Next wave",
+   "does": "Manages a mixed team of people and AI agents: assigns work, sets goals, reviews output.",
+   "from": "Team lead or operations manager",
+   "startWith": "Agent dashboards with approval queues",
+   "stack": [
+    "Agent dashboards",
+    "Approval queues",
+    "n8n",
+    "Microsoft Copilot Studio",
+    "Langfuse",
+    "KPIs per agent"
+   ]
+  },
+  {
+   "name": "Synthetic data engineer",
+   "when": "Emerging",
+   "does": "Generates realistic training and test data where real data is scarce or private.",
+   "from": "Data scientist",
+   "startWith": "LLM-generated test sets with privacy checks",
+   "stack": [
+    "Synthetic data and labelling",
+    "Presidio",
+    "DeepEval",
+    "Hugging Face Datasets",
+    "Distilabel"
+   ]
+  },
+  {
+   "name": "On-device and edge AI engineer",
+   "when": "Here now",
+   "does": "Puts small models on phones, PCs and devices with cloud fallback.",
+   "from": "Mobile or embedded developer",
+   "startWith": "llama.rn or ExecuTorch",
+   "stack": [
+    "ExecuTorch",
+    "llama.rn",
+    "LiteRT",
+    "Apple Foundation Models",
+    "GGUF",
+    "whisper.cpp",
+    "Edge AI devices"
+   ]
+  },
+  {
+   "name": "Physical AI and robotics engineer",
+   "when": "Here now",
+   "does": "Connects foundation models to robots, sensors and machines.",
+   "from": "Robotics or mechatronics engineer",
+   "startWith": "ROS 2 plus a vision-language model",
+   "stack": [
+    "ROS 2",
+    "NVIDIA Isaac",
+    "Vision-language-action models",
+    "Simulation",
+    "PyTorch",
+    "Edge GPUs"
+   ]
+  }
+ ],
+ "careerPaths": [
+  {
+   "from": "Software developer",
+   "to": "AI engineer",
+   "time": "4 to 6 months",
+   "steps": [
+    "Call model APIs and get typed JSON back with Pydantic",
+    "Build a RAG app over your own documents with citations",
+    "Build an agent that uses tools through MCP",
+    "Add evals and tracing with promptfoo and Langfuse",
+    "Ship one public project and write up what you learned"
+   ]
+  },
+  {
+   "from": "Fresh graduate",
+   "to": "AI engineer",
+   "time": "6 to 9 months",
+   "steps": [
+    "Python, Git, Linux and SQL basics",
+    "Math and ML foundations: linear algebra, gradient descent, transformers",
+    "Projects 1 to 5 below, one per stage",
+    "Earn one foundational cloud AI certification",
+    "Contribute to an open-source AI project and build a portfolio"
+   ]
+  },
+  {
+   "from": "QA and test engineer",
+   "to": "AI evaluation engineer",
+   "time": "3 to 4 months",
+   "steps": [
+    "Learn how LLMs fail: hallucination, drift, prompt injection",
+    "Write test sets and run them with promptfoo or DeepEval",
+    "Score RAG answers with RAGAS and LLM-as-judge",
+    "Add red-team checks with garak",
+    "Put evals in CI so every change is scored"
+   ]
+  },
+  {
+   "from": "DevOps and SRE",
+   "to": "MLOps, LLMOps or AgentOps engineer",
+   "time": "3 to 5 months",
+   "steps": [
+    "Serve an open model with Ollama, then vLLM",
+    "Put LiteLLM in front of every model with budgets and fallbacks",
+    "Trace every call with OpenTelemetry and Langfuse",
+    "Autoscale GPU workloads with Kubernetes and KEDA",
+    "Write runbooks for agent incidents and rollbacks"
+   ]
+  },
+  {
+   "from": "Data engineer",
+   "to": "Knowledge and context architect",
+   "time": "3 to 5 months",
+   "steps": [
+    "Ingest PDFs and scans with Docling and OCR",
+    "Chunk with access-control metadata",
+    "Index in pgvector with hybrid search and a reranker",
+    "Add a knowledge graph for relationships with Neo4j",
+    "Measure retrieval quality and fix the weakest sources"
+   ]
+  },
+  {
+   "from": "Data scientist",
+   "to": "ML or LLM engineer",
+   "time": "4 to 6 months",
+   "steps": [
+    "Transformers from scratch and Hugging Face",
+    "Fine-tune with LoRA or QLoRA using Unsloth",
+    "Track runs with MLflow or Weights & Biases",
+    "Serve and quantise with vLLM",
+    "Compare your tuned model with an API model on cost and quality"
+   ]
+  },
+  {
+   "from": "Security engineer",
+   "to": "AI red teamer and AI security engineer",
+   "time": "3 to 4 months",
+   "steps": [
+    "Study the OWASP LLM and Agentic Top 10",
+    "Practise prompt injection and data-leak attacks in a lab",
+    "Automate attacks with garak and PyRIT",
+    "Add guardrails and PII masking with NeMo Guardrails and Presidio",
+    "Learn AI governance: NIST AI RMF and ISO 42001"
+   ]
+  },
+  {
+   "from": "Product manager or business analyst",
+   "to": "AI product manager",
+   "time": "2 to 4 months",
+   "steps": [
+    "Learn what models do well, badly and at what cost",
+    "Write PRDs with acceptance criteria and eval sets",
+    "Prototype with Lovable or Bolt",
+    "Model token cost per user and per task",
+    "Run one pilot and report quality, cost and adoption"
+   ]
+  },
+  {
+   "from": "UX designer",
+   "to": "Agent experience or conversational AI designer",
+   "time": "3 months",
+   "steps": [
+    "Design chat and voice flows with human handoff",
+    "Design approval, correction and undo for agent actions",
+    "Prototype with Figma AI and Streamlit",
+    "Test with real users and read traces in Langfuse",
+    "Build a pattern library for AI states: thinking, unsure, failed"
+   ]
+  },
+  {
+   "from": "IT support or admin",
+   "to": "AI automation specialist",
+   "time": "2 to 3 months",
+   "steps": [
+    "Automate tickets and reports with n8n or Copilot Studio",
+    "Build a RAG bot on your knowledge base",
+    "Connect Slack or Teams bots to Jira",
+    "Add approval steps for anything that changes systems",
+    "Measure time saved and tickets deflected"
+   ]
+  },
+  {
+   "from": "Engineering manager",
+   "to": "Head of AI or chief AI officer",
+   "time": "6 to 12 months",
+   "steps": [
+    "Write an AI usage policy and pick approved tools",
+    "Roll out one coding agent and measure delivery speed",
+    "Run a portfolio of pilots with clear ROI targets",
+    "Set up cost tracking and an AI risk register",
+    "Align with ISO 42001, the EU AI Act and India's DPDP Act"
+   ]
+  }
+ ]
+}

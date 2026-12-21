@@ -1,0 +1,128 @@
+{
+ "phases": [
+  {
+   "name": "Inception",
+   "desc": "Plan and design"
+  },
+  {
+   "name": "Construction",
+   "desc": "Build, test and review"
+  },
+  {
+   "name": "Operations",
+   "desc": "Deploy and operate"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Plan",
+   "phase": "Inception",
+   "does": "You write the intent as a spec or PRD with user stories and acceptance criteria. Agents draft it with you and execute from it.",
+   "startWith": "GitHub Spec Kit",
+   "tools": [
+    "GitHub Spec Kit",
+    "Kiro specs",
+    "OpenSpec",
+    "BMAD",
+    "AWS AI-DLC",
+    "PRDs with acceptance criteria",
+    "Claude",
+    "ChatGPT",
+    "Jira"
+   ]
+  },
+  {
+   "name": "Design",
+   "phase": "Inception",
+   "does": "Agents propose the architecture and task breakdown. You approve it before any code is written.",
+   "startWith": "Claude Code plan mode",
+   "tools": [
+    "Claude Code plan mode",
+    "Kiro design and tasks",
+    "BMAD architect agent",
+    "AWS Well-Architected lenses",
+    "Google Cloud Architecture Center",
+    "Azure Architecture Center",
+    "Mermaid diagrams"
+   ]
+  },
+  {
+   "name": "Build",
+   "phase": "Construction",
+   "does": "Coding agents write the code, guided by rules files, skills and MCP tools. Several can run in parallel in git worktrees.",
+   "startWith": "Claude Code with CLAUDE.md",
+   "tools": [
+    "Claude Code",
+    "Cursor",
+    "OpenAI Codex",
+    "GitHub Copilot agent",
+    "Windsurf",
+    "Kiro",
+    "Google Antigravity IDE",
+    "Aider",
+    "Cline",
+    "OpenCode",
+    "CLAUDE.md and AGENTS.md",
+    "Agent Skills",
+    "MCP servers",
+    "Git worktrees",
+    "Lovable",
+    "Bolt"
+   ]
+  },
+  {
+   "name": "Test",
+   "phase": "Construction",
+   "does": "Agents write unit and end-to-end tests from the spec. Linters, type checks and security scans give automatic feedback.",
+   "startWith": "pytest plus Playwright",
+   "tools": [
+    "pytest",
+    "Playwright",
+    "promptfoo",
+    "DeepEval",
+    "RAGAS",
+    "LLM-as-judge",
+    "k6",
+    "Linters",
+    "Type checkers",
+    "Secret scanners",
+    "garak"
+   ]
+  },
+  {
+   "name": "Review",
+   "phase": "Construction",
+   "does": "AI bots review every pull request. A person still approves the merge.",
+   "startWith": "An AI review bot plus your own approval",
+   "tools": [
+    "Cursor Bugbot",
+    "GitHub Copilot code review",
+    "Claude Code review",
+    "CodeRabbit",
+    "AI review bots",
+    "Branch protection",
+    "Required human approval"
+   ]
+  },
+  {
+   "name": "Deploy and operate",
+   "phase": "Operations",
+   "does": "CI/CD ships with AI help. Agents watch logs, costs and incidents and propose fixes.",
+   "startWith": "GitHub Actions plus Langfuse",
+   "tools": [
+    "GitHub Actions",
+    "Docker Compose",
+    "Terraform",
+    "Kubernetes",
+    "Argo CD",
+    "Gemini Cloud Assist",
+    "OpenTelemetry",
+    "Langfuse",
+    "Sentry",
+    "Grafana",
+    "Prometheus",
+    "Runbooks"
+   ]
+  }
+ ]
+}

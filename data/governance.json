@@ -1,0 +1,77 @@
+{
+ "reviewed": "2026-12-21",
+ "regulations": [
+  {
+   "name": "EU AI Act",
+   "region": "European Union",
+   "what": "Risk-based law. Bans some uses, sets duties for general-purpose models and strict rules for high-risk systems.",
+   "dates": "Bans since Feb 2025; general-purpose model rules since Aug 2025; transparency labels from Aug 2026; high-risk (Annex III) from 2 Dec 2027 and AI in products (Annex I) from 2 Aug 2028, after the 2026 Digital Omnibus delay.",
+   "source": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  },
+  {
+   "name": "DPDP Act 2023 and DPDP Rules 2025",
+   "region": "India",
+   "what": "Consent, notice, purpose limits, breach reporting and children's data for any personal data, including data in prompts and training sets.",
+   "dates": "Rules notified Nov 2025 and phased in; most duties apply from May 2027.",
+   "source": "https://www.meity.gov.in"
+  },
+  {
+   "name": "India AI Governance Guidelines",
+   "region": "India",
+   "what": "Voluntary, principle-based guidance from MeitY. No AI-specific law yet; existing IT, data and sector rules apply.",
+   "dates": "Published Nov 2025.",
+   "source": "https://www.meity.gov.in"
+  },
+  {
+   "name": "RBI FREE-AI framework",
+   "region": "India, finance",
+   "what": "Expectations for banks and NBFCs on AI governance, model risk, fairness and audit.",
+   "dates": "Published Aug 2025.",
+   "source": "https://www.rbi.org.in"
+  },
+  {
+   "name": "GDPR",
+   "region": "European Union",
+   "what": "Personal data in prompts and outputs, data protection impact assessments, rights around automated decisions.",
+   "dates": "In force since 2018.",
+   "source": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  },
+  {
+   "name": "NIST AI RMF",
+   "region": "United States",
+   "what": "Voluntary framework: govern, map, measure, manage. Widely used as a checklist worldwide.",
+   "dates": "Version 1.0 since 2023, with a generative AI profile.",
+   "source": "https://www.nist.gov/itl/ai-risk-management-framework"
+  },
+  {
+   "name": "ISO/IEC 42001",
+   "region": "Global",
+   "what": "Certifiable AI management system standard, like ISO 27001 for AI.",
+   "dates": "Published 2023.",
+   "source": "https://www.iso.org/standard/81230.html"
+  },
+  {
+   "name": "HIPAA",
+   "region": "United States, health",
+   "what": "Rules for patient data in any AI that touches health records.",
+   "dates": "In force.",
+   "source": "https://www.hhs.gov/hipaa/index.html"
+  }
+ ],
+ "checklist": [
+  "We know what data goes into every prompt and where it is processed",
+  "Personal data is masked or has consent and a lawful purpose",
+  "Vendors contractually do not train on our data",
+  "Each use case is classified by risk tier (EU AI Act, internal policy)",
+  "Red-team testing is done before launch",
+  "Guardrails are one layer among several (least privilege, isolating untrusted input, approvals, monitoring) against injection and jailbreaks",
+  "A person approves risky actions: payments, emails, production changes",
+  "Outputs are tested for bias across user groups",
+  "Users are told when they talk to AI, and AI content is labelled",
+  "Every AI system has a named owner",
+  "Prompts, tool calls and decisions are kept in an audit trail",
+  "Evals run in CI and quality is monitored after launch",
+  "There is an incident process for AI failures",
+  "Cost budgets and alerts are set per team"
+ ]
+}

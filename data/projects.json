@@ -1,0 +1,132 @@
+[
+ {
+  "stage": 1,
+  "level": "Beginner",
+  "name": "Chat API with your own front end",
+  "desc": "A FastAPI service that calls Claude and streams answers to a simple web page.",
+  "stack": [
+   "Python",
+   "FastAPI",
+   "Claude API",
+   "Pydantic"
+  ]
+ },
+ {
+  "stage": 2,
+  "level": "Beginner",
+  "name": "Invoice and resume extractor",
+  "desc": "Turn PDFs into typed JSON with validation and retries.",
+  "stack": [
+   "Claude",
+   "JSON schema output",
+   "Pydantic",
+   "Parse-and-retry"
+  ]
+ },
+ {
+  "stage": 3,
+  "level": "Beginner",
+  "name": "Ship a site with a coding agent",
+  "desc": "Write a spec, let a coding agent build it, deploy with CI.",
+  "stack": [
+   "GitHub Spec Kit",
+   "Claude Code",
+   "CLAUDE.md",
+   "GitHub Actions",
+   "GitHub Pages"
+  ]
+ },
+ {
+  "stage": 4,
+  "level": "Intermediate",
+  "name": "Personal research agent",
+  "desc": "An agent that searches the web, takes notes and remembers your preferences.",
+  "stack": [
+   "LangGraph",
+   "MCP",
+   "Tavily",
+   "Mem0",
+   "SQLite"
+  ]
+ },
+ {
+  "stage": 5,
+  "level": "Intermediate",
+  "name": "Chat with your documents",
+  "desc": "RAG over your PDFs with citations, hybrid search and a reranker.",
+  "stack": [
+   "Docling",
+   "pgvector",
+   "BM25",
+   "Cross-encoder rerankers",
+   "LlamaIndex"
+  ]
+ },
+ {
+  "stage": 6,
+  "level": "Intermediate",
+  "name": "Eval and guardrail harness",
+  "desc": "Score project 5, block injection, mask PII and run it in CI.",
+  "stack": [
+   "RAGAS",
+   "promptfoo",
+   "Presidio",
+   "NeMo Guardrails",
+   "garak"
+  ]
+ },
+ {
+  "stage": 7,
+  "level": "Advanced",
+  "name": "Production deploy with cost control",
+  "desc": "Ship project 5 with a gateway, tracing, budgets and backups.",
+  "stack": [
+   "Docker Compose",
+   "LiteLLM",
+   "Langfuse",
+   "OpenTelemetry",
+   "PostgreSQL backups"
+  ]
+ },
+ {
+  "stage": 8,
+  "level": "Advanced",
+  "name": "Own model, tuned and served",
+  "desc": "Fine-tune a small open model for one task and serve it next to an API model.",
+  "stack": [
+   "Qwen",
+   "Unsloth",
+   "QLoRA",
+   "vLLM",
+   "MLflow"
+  ]
+ },
+ {
+  "stage": 9,
+  "level": "Advanced",
+  "name": "Voice receptionist",
+  "desc": "Answers calls, books appointments and sends WhatsApp follow-ups.",
+  "stack": [
+   "Pipecat",
+   "Whisper",
+   "Sarvam AI",
+   "Twilio",
+   "WhatsApp Business API"
+  ]
+ },
+ {
+  "stage": 9,
+  "level": "Enterprise",
+  "name": "UniversalAIOS capstone",
+  "desc": "A multi-agent OS with MCP tools, human approvals, RBAC, audit trail and a dashboard.",
+  "stack": [
+   "LangGraph",
+   "MCP gateway",
+   "Keycloak",
+   "OPA",
+   "Langfuse",
+   "Tauri",
+   "Kubernetes"
+  ]
+ }
+]

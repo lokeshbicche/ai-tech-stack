@@ -1,7 +1,32 @@
 # AI Tech Stack
 
-An interactive map of the AI engineering tech stack, from first line of code to enterprise production: 9 learning stages, 56 categories, a 12-layer global AI stack and architecture references.
+An interactive guide to the AI engineering tech stack, from first line of code to enterprise production.
 
 **Live site:** https://lokeshbicche.github.io/ai-tech-stack/
 
-It is a single static `index.html`, served with GitHub Pages.
+## How it is built
+
+A static site served by GitHub Pages. Content and code are kept apart:
+
+```
+index.html          page structure and section headings
+css/site.css        look and layout
+js/app.js           loads the data and renders every section
+data/               all content, one JSON file per subject
+  technologies.json   master catalog: every tool and technique, with licence, hosting, cost and readiness where classified
+  categories.json     the 56 categories in 9 learning stages
+  stages.json, sdlc.json, roles.json, ai-types.json, projects.json,
+  architecture-patterns.json, industries.json, learning.json,
+  governance.json, pricing.json, glossary.json, global-stack.json,
+  references.json, changelog.json
+tests/validate.mjs  checks every data file and that each tool named anywhere exists in the catalog
+```
+
+## Editing content
+
+1. Edit the JSON file for the section you want to change.
+2. If you name a new tool anywhere, add it to `data/technologies.json` too.
+3. Run `node tests/validate.mjs` and fix anything it reports.
+4. Add a line to `data/changelog.json`.
+
+To preview locally, run `python3 -m http.server` in this folder and open http://localhost:8000 (the page loads its data with `fetch`, so opening the file directly won't work).

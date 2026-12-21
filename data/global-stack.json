@@ -1,0 +1,62 @@
+[
+ {
+  "name": "AI applications and Universal AI OS",
+  "examples": "ChatGPT, Claude, Copilot, vertical AI",
+  "universalAIOS": true
+ },
+ {
+  "name": "AI agents and workflow automation",
+  "examples": "LangGraph, CrewAI, Agents SDK, n8n",
+  "universalAIOS": true
+ },
+ {
+  "name": "Tool integration and protocols",
+  "examples": "MCP, A2A, REST APIs",
+  "universalAIOS": true
+ },
+ {
+  "name": "Context, memory and RAG",
+  "examples": "pgvector, Redis, Pinecone, LlamaIndex",
+  "universalAIOS": true
+ },
+ {
+  "name": "Evaluation, security and observability",
+  "examples": "LangSmith, RAGAS, Guardrails",
+  "universalAIOS": true
+ },
+ {
+  "name": "AI models and multimodal AI",
+  "examples": "GPT, Claude, Gemini, Llama, DeepSeek",
+  "universalAIOS": false
+ },
+ {
+  "name": "Training and fine-tuning",
+  "examples": "PyTorch, JAX, PEFT, LoRA",
+  "universalAIOS": false
+ },
+ {
+  "name": "Inference and model serving",
+  "examples": "vLLM, Ollama, TensorRT",
+  "universalAIOS": false
+ },
+ {
+  "name": "Data engineering and storage",
+  "examples": "Kafka, Spark, Iceberg, PostgreSQL",
+  "universalAIOS": false
+ },
+ {
+  "name": "Cloud and infrastructure",
+  "examples": "AWS, Azure, GCP, neoclouds (CoreWeave, Nebius, Lambda), Docker, Kubernetes",
+  "universalAIOS": false
+ },
+ {
+  "name": "Compute and semiconductors",
+  "examples": "NVIDIA, AMD, Google TPU, TSMC",
+  "universalAIOS": false
+ },
+ {
+  "name": "Physical infrastructure and energy",
+  "examples": "Data centres, networking, power, cooling",
+  "universalAIOS": false
+ }
+]

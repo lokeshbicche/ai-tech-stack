@@ -1,0 +1,126 @@
+[
+ {
+  "name": "Banking and fintech",
+  "useCases": "Fraud alerts, KYC document checks, customer service agents, credit memo drafting, regulatory reporting.",
+  "patterns": "RAG over policies, human-in-the-loop for decisions, document extraction.",
+  "tools": [
+   "Docling",
+   "pgvector",
+   "LangGraph",
+   "Presidio",
+   "AWS Bedrock",
+   "Audit trails"
+  ],
+  "watchOut": "RBI FREE-AI framework, DPDP Act, explainability of credit decisions."
+ },
+ {
+  "name": "Insurance",
+  "useCases": "Claims intake from photos and forms, underwriting summaries, policy Q&A.",
+  "patterns": "Document extraction, vision models, workflow agents.",
+  "tools": [
+   "Vision-language models",
+   "Docling",
+   "n8n",
+   "LangGraph"
+  ],
+  "watchOut": "Fair pricing, human review of claim denials."
+ },
+ {
+  "name": "Healthcare",
+  "useCases": "Clinical note drafting, discharge summaries, coding, patient triage chat.",
+  "patterns": "Voice to text, RAG over guidelines, human sign-off.",
+  "tools": [
+   "Whisper",
+   "RAG",
+   "Llama Guard",
+   "Presidio",
+   "Azure AI Foundry"
+  ],
+  "watchOut": "Patient privacy, HIPAA or DPDP, never unsupervised diagnosis."
+ },
+ {
+  "name": "Retail and e-commerce",
+  "useCases": "Product search, recommendations, catalogue writing, support chat, demand forecasts.",
+  "patterns": "Hybrid search, routing to small models, agents for orders.",
+  "tools": [
+   "Qdrant",
+   "Hybrid search",
+   "LiteLLM",
+   "WhatsApp Business API"
+  ],
+  "watchOut": "Hallucinated prices or stock, consumer protection rules."
+ },
+ {
+  "name": "Manufacturing",
+  "useCases": "Maintenance copilots over manuals, visual inspection, supply chain planning.",
+  "patterns": "RAG over manuals, vision models, edge inference.",
+  "tools": [
+   "ColPali",
+   "Edge AI devices",
+   "Kafka",
+   "Knowledge graphs"
+  ],
+  "watchOut": "Safety-critical decisions need human control; Annex I rules in the EU."
+ },
+ {
+  "name": "Telecom",
+  "useCases": "Network fault triage, customer care voice bots, plan recommendations.",
+  "patterns": "Voice agents, log analysis agents, routing.",
+  "tools": [
+   "Pipecat",
+   "Sarvam AI",
+   "OpenTelemetry",
+   "Kafka"
+  ],
+  "watchOut": "TRAI rules on calls and messages, call recording consent."
+ },
+ {
+  "name": "Education",
+  "useCases": "Tutors, grading help, lesson planning, regional-language content.",
+  "patterns": "RAG over syllabus, guardrails, multilingual models.",
+  "tools": [
+   "Sarvam AI",
+   "NeMo Guardrails",
+   "Streamlit",
+   "Gemini"
+  ],
+  "watchOut": "Children's data, cheating, EU AI Act high-risk for scoring."
+ },
+ {
+  "name": "Government and public sector",
+  "useCases": "Citizen service bots in local languages, document processing, scheme discovery.",
+  "patterns": "RAG with citations, multilingual voice, strict access control.",
+  "tools": [
+   "Sarvam AI",
+   "Docling",
+   "Keycloak",
+   "Self-hosted vLLM"
+  ],
+  "watchOut": "Data residency, public-authority rules, transparency to citizens."
+ },
+ {
+  "name": "Legal",
+  "useCases": "Contract review, clause search, case research, drafting.",
+  "patterns": "RAG with citations, GraphRAG, evaluator loops.",
+  "tools": [
+   "Docling",
+   "GraphRAG",
+   "Claude",
+   "LLM-as-judge"
+  ],
+  "watchOut": "Confidentiality, invented citations, lawyer sign-off."
+ },
+ {
+  "name": "IT services and BPO",
+  "useCases": "Coding agents on client projects, ticket automation, voice support at scale.",
+  "patterns": "Coding agents, workflow agents, voice agents.",
+  "tools": [
+   "Claude Code",
+   "n8n",
+   "Jira",
+   "Pipecat",
+   "Langfuse"
+  ],
+  "watchOut": "Client data rules, billing models shifting from hours to outcomes."
+ }
+]

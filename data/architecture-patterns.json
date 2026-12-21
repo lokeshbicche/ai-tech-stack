@@ -1,0 +1,134 @@
+[
+ {
+  "name": "Prompt plus structured output",
+  "what": "One model call returns typed JSON.",
+  "useWhen": "Extraction, classification, short tasks.",
+  "avoidWhen": "The answer needs fresh or private data.",
+  "tools": [
+   "Claude",
+   "Pydantic",
+   "JSON schema output"
+  ]
+ },
+ {
+  "name": "RAG",
+  "what": "Retrieve the most relevant chunks, then answer with citations.",
+  "useWhen": "Questions over documents that change.",
+  "avoidWhen": "The task needs several actions, not just an answer.",
+  "tools": [
+   "Docling",
+   "pgvector",
+   "Rerankers",
+   "LlamaIndex"
+  ]
+ },
+ {
+  "name": "Agentic RAG",
+  "what": "An agent decides where to search, rewrites queries and checks its answer.",
+  "useWhen": "Hard questions across many sources.",
+  "avoidWhen": "A simple FAQ: it is slower and costs more.",
+  "tools": [
+   "LangGraph",
+   "Hybrid search",
+   "Tavily"
+  ]
+ },
+ {
+  "name": "GraphRAG",
+  "what": "Combine a knowledge graph with vector search.",
+  "useWhen": "Relationships matter: owners, dependencies, people.",
+  "avoidWhen": "Flat document sets with no links.",
+  "tools": [
+   "Neo4j",
+   "GraphRAG",
+   "Graphiti"
+  ]
+ },
+ {
+  "name": "Tool-using agent",
+  "what": "The model loops: think, call a tool, read the result.",
+  "useWhen": "Tasks that need APIs, code or browsing.",
+  "avoidWhen": "The steps are fixed and known: use a workflow.",
+  "tools": [
+   "Claude Agent SDK",
+   "MCP",
+   "Function calling"
+  ]
+ },
+ {
+  "name": "Workflow or prompt chain",
+  "what": "Fixed steps in code with a model call at each step.",
+  "useWhen": "Repeatable business processes.",
+  "avoidWhen": "Open-ended problems.",
+  "tools": [
+   "LangGraph",
+   "n8n",
+   "Temporal"
+  ]
+ },
+ {
+  "name": "Router",
+  "what": "Classify each request and send it to the cheapest model or specialist that can handle it.",
+  "useWhen": "Mixed traffic where cost matters.",
+  "avoidWhen": "One narrow task.",
+  "tools": [
+   "LiteLLM",
+   "RouteLLM",
+   "Portkey"
+  ]
+ },
+ {
+  "name": "Multi-agent supervisor",
+  "what": "A supervisor splits work across specialist agents.",
+  "useWhen": "Broad tasks that split cleanly into parts.",
+  "avoidWhen": "Small tasks: every agent adds cost and failure points.",
+  "tools": [
+   "LangGraph supervisor",
+   "CrewAI",
+   "A2A protocol"
+  ]
+ },
+ {
+  "name": "Human-in-the-loop",
+  "what": "The agent pauses for a person to approve risky steps.",
+  "useWhen": "Payments, emails, production changes, regulated work.",
+  "avoidWhen": "Low-risk bulk tasks.",
+  "tools": [
+   "LangGraph interrupts",
+   "Approval queues",
+   "Audit trails"
+  ]
+ },
+ {
+  "name": "Evaluator and optimiser",
+  "what": "One model drafts, another critiques until it passes.",
+  "useWhen": "Quality-critical writing or code.",
+  "avoidWhen": "Latency-sensitive chat.",
+  "tools": [
+   "LLM-as-judge",
+   "promptfoo"
+  ]
+ },
+ {
+  "name": "Fine-tuned small model",
+  "what": "Train a small model on your own examples.",
+  "useWhen": "High-volume narrow tasks where cost or speed matters.",
+  "avoidWhen": "Knowledge that changes often: use RAG.",
+  "tools": [
+   "Unsloth",
+   "QLoRA",
+   "vLLM"
+  ]
+ },
+ {
+  "name": "Long-term memory",
+  "what": "Store facts and preferences across sessions.",
+  "useWhen": "Personal assistants and copilots.",
+  "avoidWhen": "Stateless APIs.",
+  "tools": [
+   "Mem0",
+   "Letta",
+   "Redis"
+  ]
+ }
+]

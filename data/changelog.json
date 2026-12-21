@@ -1,0 +1,31 @@
+[
+ {
+  "date": "2026-12-21",
+  "version": "2.1",
+  "changes": [
+   "Content moved into data files with one master technology catalog",
+   "Search now covers every section",
+   "Click any tool to see where it appears and how it is classified",
+   "Tool comparison generated from the catalog, with filters and CSV copy",
+   "What's new log added"
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "version": "2.0",
+  "changes": [
+   "Types of AI shown as three dimensions: technique, system type, capability",
+   "Official, dated sources for prices and regulations; GPT-6.1 Terra and cached-input prices added",
+   "Real licences in the tool comparison and a readiness methodology",
+   "Missing reference link fixed, guardrail wording corrected, role timing updated"
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "version": "1.x",
+  "changes": [
+   "AI-SDLC, tools by IT role, new AI roles, career paths, projects, patterns, industries, comparison, learning, governance, cost, glossary, types of AI, ANI to ASI and neoclouds added",
+   "Published on GitHub Pages"
+  ]
+ }
+]

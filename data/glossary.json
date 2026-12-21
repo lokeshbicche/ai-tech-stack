@@ -1,0 +1,174 @@
+[
+ {
+  "term": "Agent",
+  "definition": "An AI system that decides its own next steps and uses tools in a loop to reach a goal."
+ },
+ {
+  "term": "Agentic AI",
+  "definition": "Software where AI agents plan and act, not just answer."
+ },
+ {
+  "term": "A2A",
+  "definition": "Agent-to-agent protocol: a standard way for agents from different vendors to talk to each other."
+ },
+ {
+  "term": "Agent Skills",
+  "definition": "Folders of instructions and scripts an agent loads only when a task needs them."
+ },
+ {
+  "term": "Chunking",
+  "definition": "Splitting documents into pieces small enough to embed and retrieve."
+ },
+ {
+  "term": "Context window",
+  "definition": "How many tokens a model can read at once, including the prompt and its answer."
+ },
+ {
+  "term": "Context engineering",
+  "definition": "Choosing exactly what the model sees at each step: instructions, data, tools and history."
+ },
+ {
+  "term": "Distillation",
+  "definition": "Training a small model to copy a big model's answers."
+ },
+ {
+  "term": "DPO",
+  "definition": "Direct preference optimisation: tuning a model on pairs of better and worse answers."
+ },
+ {
+  "term": "Embedding",
+  "definition": "A list of numbers that captures meaning, so similar texts have similar numbers."
+ },
+ {
+  "term": "Eval",
+  "definition": "A repeatable test that scores model or agent output."
+ },
+ {
+  "term": "Few-shot",
+  "definition": "Putting a few worked examples in the prompt."
+ },
+ {
+  "term": "Fine-tuning",
+  "definition": "Further training a model on your own examples."
+ },
+ {
+  "term": "Guardrails",
+  "definition": "Checks that catch many unsafe, off-topic or leaking inputs and outputs. They reduce risk but are not a guarantee, so pair them with least privilege and monitoring."
+ },
+ {
+  "term": "Hallucination",
+  "definition": "A confident answer that is false or made up."
+ },
+ {
+  "term": "Human-in-the-loop",
+  "definition": "A person reviews or approves before the AI acts."
+ },
+ {
+  "term": "Hybrid search",
+  "definition": "Combining keyword search (BM25) with vector search."
+ },
+ {
+  "term": "Inference",
+  "definition": "Running a trained model to get an answer."
+ },
+ {
+  "term": "KV cache",
+  "definition": "Memory of already-processed tokens that makes generation faster."
+ },
+ {
+  "term": "LLM",
+  "definition": "Large language model: a model trained on huge text to predict the next token."
+ },
+ {
+  "term": "LLM-as-judge",
+  "definition": "Using a model to grade another model's output."
+ },
+ {
+  "term": "LoRA",
+  "definition": "Low-rank adaptation: fine-tuning a small add-on instead of the whole model."
+ },
+ {
+  "term": "QLoRA",
+  "definition": "LoRA on a quantised model, so tuning fits on one GPU."
+ },
+ {
+  "term": "MCP",
+  "definition": "Model Context Protocol: a standard plug for connecting AI apps to tools and data."
+ },
+ {
+  "term": "Mixture of experts",
+  "definition": "A model that routes each token to a few specialist sub-networks, saving compute."
+ },
+ {
+  "term": "Multimodal",
+  "definition": "Models that handle text plus images, audio or video."
+ },
+ {
+  "term": "Open weights",
+  "definition": "Models whose trained weights you can download and run yourself."
+ },
+ {
+  "term": "Prompt caching",
+  "definition": "Reusing an already-processed prompt prefix to cut cost and latency."
+ },
+ {
+  "term": "Prompt injection",
+  "definition": "Hidden instructions in data that try to hijack a model."
+ },
+ {
+  "term": "Quantisation",
+  "definition": "Storing model weights with fewer bits to save memory and speed up inference."
+ },
+ {
+  "term": "RAG",
+  "definition": "Retrieval-augmented generation: fetch relevant data, then let the model answer from it."
+ },
+ {
+  "term": "Agentic RAG",
+  "definition": "RAG where an agent decides what, where and how often to search."
+ },
+ {
+  "term": "Reranker",
+  "definition": "A model that re-orders search results by true relevance."
+ },
+ {
+  "term": "RLHF",
+  "definition": "Reinforcement learning from human feedback: tuning a model on human ratings."
+ },
+ {
+  "term": "Small language model",
+  "definition": "A compact model that runs cheaply, often on a laptop or phone."
+ },
+ {
+  "term": "Speculative decoding",
+  "definition": "A small model drafts tokens and a big model checks them, for faster answers."
+ },
+ {
+  "term": "Structured output",
+  "definition": "Forcing the model to answer in a fixed format such as JSON."
+ },
+ {
+  "term": "System prompt",
+  "definition": "Standing instructions that set a model's role and rules."
+ },
+ {
+  "term": "Temperature",
+  "definition": "A setting for randomness: low is focused, high is creative."
+ },
+ {
+  "term": "Token",
+  "definition": "A chunk of text, roughly three quarters of a word, that models read and are billed by."
+ },
+ {
+  "term": "Tool calling",
+  "definition": "The model asks your code to run a function and reads the result."
+ },
+ {
+  "term": "Vector database",
+  "definition": "A database that finds items by meaning using embeddings."
+ },
+ {
+  "term": "Knowledge graph",
+  "definition": "Data stored as things and their relationships."
+ }
+]

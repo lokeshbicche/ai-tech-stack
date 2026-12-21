@@ -1,0 +1,258 @@
+{
+ "types": [
+  {
+   "name": "AI and machine learning",
+   "when": "1950s onward",
+   "desc": "Systems that predict or decide from data: rules, classic machine learning and deep learning. They answer one narrow question, such as fraud or not, which product next, what is in this image.",
+   "usedFor": "Fraud scores, recommendations, demand forecasts, image and speech recognition, spam filters.",
+   "startWith": "Python and scikit-learn",
+   "stack": [
+    {
+     "layer": "Data",
+     "tools": [
+      "SQL",
+      "pandas",
+      "Apache Spark",
+      "Feature stores"
+     ]
+    },
+    {
+     "layer": "Models",
+     "tools": [
+      "scikit-learn",
+      "XGBoost",
+      "PyTorch",
+      "TensorFlow",
+      "Computer vision",
+      "NLP"
+     ]
+    },
+    {
+     "layer": "Ops",
+     "tools": [
+      "MLflow",
+      "Weights & Biases",
+      "Docker",
+      "AWS SageMaker",
+      "Vertex AI"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Generative AI",
+   "when": "Mainstream from 2022",
+   "desc": "Models that create new content: text, code, images, audio and video. You ask in plain language and get a draft back.",
+   "usedFor": "Chat assistants, writing and coding help, image and video generation, summarising documents, RAG over company data.",
+   "startWith": "Claude or another hosted model API",
+   "stack": [
+    {
+     "layer": "Models",
+     "tools": [
+      "Claude",
+      "OpenAI",
+      "Gemini",
+      "Llama",
+      "Qwen",
+      "DeepSeek",
+      "Image and video models"
+     ]
+    },
+    {
+     "layer": "Build",
+     "tools": [
+      "Prompting",
+      "Structured output",
+      "Context engineering",
+      "RAG",
+      "pgvector",
+      "LlamaIndex"
+     ]
+    },
+    {
+     "layer": "Tune and serve",
+     "tools": [
+      "LoRA",
+      "Unsloth",
+      "vLLM",
+      "Ollama",
+      "LiteLLM"
+     ]
+    },
+    {
+     "layer": "Quality and safety",
+     "tools": [
+      "promptfoo",
+      "RAGAS",
+      "Guardrails",
+      "Presidio"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Agentic AI",
+   "when": "Mainstream from 2025",
+   "desc": "Systems that plan, use tools, remember and act toward a goal, usually driven by generative models, with people approving risky steps. A system design rather than a model type.",
+   "usedFor": "Coding agents, research agents, customer service that resolves issues end to end, IT and back-office automation, an AI operating system.",
+   "startWith": "LangGraph or Claude Agent SDK, with MCP",
+   "stack": [
+    {
+     "layer": "Orchestration",
+     "tools": [
+      "LangGraph",
+      "Claude Agent SDK",
+      "OpenAI Agents SDK",
+      "Google ADK",
+      "CrewAI"
+     ]
+    },
+    {
+     "layer": "Tools and interop",
+     "tools": [
+      "MCP",
+      "A2A protocol",
+      "Function calling",
+      "Browser Use"
+     ]
+    },
+    {
+     "layer": "Memory and state",
+     "tools": [
+      "Mem0",
+      "Letta",
+      "Checkpoints",
+      "Temporal"
+     ]
+    },
+    {
+     "layer": "Control",
+     "tools": [
+      "Human approval",
+      "Sandboxes (E2B, Docker)",
+      "Scoped credentials",
+      "Langfuse",
+      "AgentOps"
+     ]
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "abbr": "ANI",
+   "name": "Artificial narrow intelligence",
+   "status": "Here today",
+   "desc": "Every AI system that exists today. Very good at specific tasks, including today's large models and agents, but not reliably capable across all human work.",
+   "stackSummary": "All of the stack on this page",
+   "stack": [
+    {
+     "layer": "Models",
+     "tools": [
+      "Claude",
+      "GPT",
+      "Gemini",
+      "Llama",
+      "Specialist ML models"
+     ]
+    },
+    {
+     "layer": "Systems",
+     "tools": [
+      "RAG",
+      "Agents",
+      "MCP",
+      "Fine-tuning"
+     ]
+    },
+    {
+     "layer": "Running it",
+     "tools": [
+      "vLLM",
+      "Cloud GPUs",
+      "Neoclouds",
+      "LiteLLM",
+      "Langfuse"
+     ]
+    }
+   ]
+  },
+  {
+   "abbr": "AGI",
+   "name": "Artificial general intelligence",
+   "status": "Not reached",
+   "desc": "A system that can learn and do most cognitive work a skilled person can, across domains, and adapt to new tasks without being rebuilt. There is no agreed test, labs define it differently, and when it might arrive is debated.",
+   "stackSummary": "Frontier research, mostly inside large AI labs",
+   "stack": [
+    {
+     "layer": "Research directions",
+     "tools": [
+      "Scaling laws",
+      "Reinforcement learning on reasoning",
+      "Long-horizon agents",
+      "World models",
+      "Continual learning",
+      "Multimodal models"
+     ]
+    },
+    {
+     "layer": "Compute",
+     "tools": [
+      "Frontier GPU and TPU clusters",
+      "NVIDIA B200 and successors",
+      "Google TPU",
+      "Hyperscalers and neoclouds",
+      "Power and cooling"
+     ]
+    },
+    {
+     "layer": "Measuring progress",
+     "tools": [
+      "ARC-AGI",
+      "Humanity's Last Exam",
+      "SWE-bench",
+      "METR task-length evals",
+      "GPQA"
+     ]
+    },
+    {
+     "layer": "Safety",
+     "tools": [
+      "Alignment research",
+      "Interpretability",
+      "Frontier safety frameworks",
+      "Red teaming",
+      "Model evaluations by AI safety institutes"
+     ]
+    }
+   ]
+  },
+  {
+   "abbr": "ASI",
+   "name": "Artificial superintelligence",
+   "status": "Hypothetical",
+   "desc": "A system far beyond the best humans in almost every field, including science and strategy. It exists only as a possibility discussed in research and policy.",
+   "stackSummary": "Safety and governance research",
+   "stack": [
+    {
+     "layer": "Safety research",
+     "tools": [
+      "Scalable oversight",
+      "Interpretability",
+      "Alignment",
+      "Control and containment"
+     ]
+    },
+    {
+     "layer": "Governance",
+     "tools": [
+      "International AI safety reports",
+      "Compute governance",
+      "Frontier AI safety commitments",
+      "EU AI Act GPAI systemic-risk rules"
+     ]
+    }
+   ]
+  }
+ ]
+}

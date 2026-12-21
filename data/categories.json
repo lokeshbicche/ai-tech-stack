@@ -1,0 +1,931 @@
+[
+ {
+  "id": "languages-and-runtimes",
+  "stage": 1,
+  "name": "Languages and runtimes",
+  "purpose": "Backend services, UI, enterprise services, concurrency",
+  "startWith": "Python and TypeScript",
+  "items": [
+   "Python (asyncio, OOP, ThreadPoolExecutor)",
+   "TypeScript (Next.js, React)",
+   "Java (Spring Boot, Quarkus)",
+   "Go",
+   "Rust",
+   "Julia",
+   "SQL"
+  ]
+ },
+ {
+  "id": "math-and-ml-foundations",
+  "stage": 1,
+  "name": "Math and ML foundations",
+  "purpose": "Understanding what models do under the hood",
+  "startWith": "Linear algebra and gradient descent by hand",
+  "items": [
+   "Linear algebra",
+   "Gradient descent",
+   "Tokenizers",
+   "Transformers from scratch",
+   "Machine learning",
+   "NLP",
+   "Computer vision",
+   "Reinforcement learning"
+  ]
+ },
+ {
+  "id": "linux-and-shell",
+  "stage": 1,
+  "name": "Linux and shell",
+  "purpose": "Running and debugging servers and agents",
+  "startWith": "Bash on your own machine",
+  "items": [
+   "Bash scripting",
+   "File system",
+   "Users and permissions",
+   "Process monitoring",
+   "Environment variables"
+  ]
+ },
+ {
+  "id": "api-development",
+  "stage": 1,
+  "name": "API development",
+  "purpose": "Exposing the OS and agents as clean APIs",
+  "startWith": "FastAPI with Pydantic",
+  "items": [
+   "FastAPI",
+   "Pydantic",
+   "Dependency injection",
+   "CORS",
+   "REST CRUD",
+   "GraphQL (Strawberry, Graphene)",
+   "N+1 fixes",
+   "API versioning"
+  ]
+ },
+ {
+  "id": "cloud-fundamentals-and-networking",
+  "stage": 1,
+  "name": "Cloud fundamentals and networking",
+  "purpose": "Hosting securely and keeping costs in check",
+  "startWith": "One AWS account with a budget alert",
+  "items": [
+   "AWS EC2",
+   "S3",
+   "RDS",
+   "Lambda",
+   "VPC and subnets",
+   "NAT",
+   "Security groups",
+   "IAM policies",
+   "Cross-account roles",
+   "AWS Budgets",
+   "GCP Cloud Run",
+   "Azure",
+   "Neoclouds (CoreWeave, Lambda, Nebius)",
+   "VPS hosting"
+  ]
+ },
+ {
+  "id": "hosted-model-apis",
+  "stage": 2,
+  "name": "Hosted model APIs",
+  "purpose": "Frontier and regional-language LLMs",
+  "startWith": "Claude plus one other",
+  "items": [
+   "Claude",
+   "OpenAI",
+   "Gemini",
+   "Mistral",
+   "Groq",
+   "Sarvam AI"
+  ]
+ },
+ {
+  "id": "open-and-small-models",
+  "stage": 2,
+  "name": "Open and small models",
+  "purpose": "Private, cheap or offline use",
+  "startWith": "Qwen or Llama on Ollama",
+  "items": [
+   "Llama",
+   "Qwen",
+   "DeepSeek",
+   "Gemma",
+   "Phi",
+   "Mistral open weights"
+  ]
+ },
+ {
+  "id": "prompting-and-structured-output",
+  "stage": 2,
+  "name": "Prompting and structured output",
+  "purpose": "Reliable, typed answers from models",
+  "startWith": "Pydantic with JSON schema output",
+  "items": [
+   "Few-shot",
+   "Chain of thought",
+   "Token counting",
+   "JSON schema output",
+   "Nested Pydantic models",
+   "Discriminated unions",
+   "Parse-and-retry",
+   "Prompt management and versioning"
+  ]
+ },
+ {
+  "id": "context-engineering",
+  "stage": 2,
+  "name": "Context engineering",
+  "purpose": "Giving the model exactly the right context at each step, within its window",
+  "startWith": "Prompt caching plus compaction",
+  "items": [
+   "RAG, embeddings, reranking",
+   "Context window budgeting",
+   "Sliding windows",
+   "Context compression",
+   "Compaction and summarisation",
+   "Prompt caching",
+   "Just-in-time retrieval",
+   "Tool result trimming",
+   "Sub-agent context isolation",
+   "CLAUDE.md and AGENTS.md",
+   "Agent Skills progressive loading"
+  ]
+ },
+ {
+  "id": "tool-calling",
+  "stage": 2,
+  "name": "Tool calling",
+  "purpose": "Letting models act safely",
+  "startWith": "Native tool calling in the Claude SDK",
+  "items": [
+   "Function schemas",
+   "Argument validation",
+   "Parallel tool calls",
+   "Tool results in history",
+   "Catching hallucinated calls"
+  ]
+ },
+ {
+  "id": "ai-native-sdlc-and-specs",
+  "stage": 3,
+  "name": "AI-native SDLC and specs",
+  "purpose": "Turning intent into specs agents can build from",
+  "startWith": "GitHub Spec Kit",
+  "items": [
+   "AWS AI-DLC",
+   "GitHub Spec Kit",
+   "Kiro specs",
+   "OpenSpec",
+   "BMAD",
+   "PRDs with acceptance criteria"
+  ]
+ },
+ {
+  "id": "agent-instructions-and-skills",
+  "stage": 3,
+  "name": "Agent instructions and skills",
+  "purpose": "Giving coding agents project rules and reusable know-how",
+  "startWith": "CLAUDE.md and AGENTS.md",
+  "items": [
+   "CLAUDE.md",
+   "AGENTS.md",
+   "Rules files",
+   "Agent Skills (SKILL.md)",
+   "Plugins",
+   "Hooks"
+  ]
+ },
+ {
+  "id": "ai-coding-agents",
+  "stage": 3,
+  "name": "AI coding agents",
+  "purpose": "Writing, refactoring and reviewing code",
+  "startWith": "Claude Code",
+  "items": [
+   "Claude Code",
+   "Cursor (Bugbot)",
+   "OpenAI Codex (CLI and cloud)",
+   "GitHub Copilot agent",
+   "Windsurf",
+   "JetBrains AI",
+   "Google Antigravity IDE",
+   "Kiro",
+   "Devin",
+   "OpenClaw",
+   "NemoClaw",
+   "Hermes Agent"
+  ]
+ },
+ {
+  "id": "open-source-coding-agents",
+  "stage": 3,
+  "name": "Open-source coding agents",
+  "purpose": "Model-agnostic, self-hosted coding help",
+  "startWith": "Aider",
+  "items": [
+   "Cline",
+   "OpenCode",
+   "Aider"
+  ]
+ },
+ {
+  "id": "app-builders-low-code-and-quick-uis",
+  "stage": 3,
+  "name": "App builders, low-code and quick UIs",
+  "purpose": "Fast prototypes, low-code agent workflows and approval screens",
+  "startWith": "Streamlit",
+  "items": [
+   "Lovable",
+   "Bolt",
+   "Replit",
+   "n8n",
+   "LangFlow",
+   "Streamlit",
+   "Gradio"
+  ]
+ },
+ {
+  "id": "code-quality-and-ci-cd",
+  "stage": 3,
+  "name": "Code quality and CI/CD",
+  "purpose": "Fast feedback and automatic deploys",
+  "startWith": "GitHub Actions",
+  "items": [
+   "Linters",
+   "Type checkers",
+   "Secret scanners",
+   "GitHub Actions",
+   "AI review bots",
+   "Git worktrees"
+  ]
+ },
+ {
+  "id": "agent-frameworks-and-patterns",
+  "stage": 4,
+  "name": "Agent frameworks and patterns",
+  "purpose": "Planning, multi-agent orchestration, state",
+  "startWith": "LangGraph or Claude Agent SDK",
+  "items": [
+   "LangGraph",
+   "Claude Agent SDK",
+   "OpenAI Agents SDK",
+   "Google ADK",
+   "AWS Strands",
+   "LangChain (LCEL)",
+   "LlamaIndex workflows",
+   "Haystack",
+   "CrewAI",
+   "Microsoft Agent Framework",
+   "Pydantic AI",
+   "Spring AI",
+   "LangChain4j",
+   "ReAct",
+   "Plan-and-execute",
+   "Supervisor, router, swarm"
+  ]
+ },
+ {
+  "id": "agent-reliability",
+  "stage": 4,
+  "name": "Agent reliability",
+  "purpose": "Agents that pause, resume and fail safely",
+  "startWith": "LangGraph checkpoints and interrupts",
+  "items": [
+   "Checkpoints",
+   "Interrupts and human approval",
+   "Loop detection",
+   "Self-correction",
+   "Idempotency keys",
+   "Exponential backoff"
+  ]
+ },
+ {
+  "id": "tools-and-agent-interop",
+  "stage": 4,
+  "name": "Tools and agent interop",
+  "purpose": "Connecting agents to tools, data and each other",
+  "startWith": "MCP",
+  "items": [
+   "MCP (host, client, server)",
+   "MCP SDKs",
+   "MCP gateway",
+   "Custom MCP servers",
+   "A2A protocol"
+  ]
+ },
+ {
+  "id": "agent-memory",
+  "stage": 4,
+  "name": "Agent memory",
+  "purpose": "Long-term memory and preferences",
+  "startWith": "Mem0 on SQLite",
+  "items": [
+   "Mem0",
+   "Letta",
+   "LlamaIndex Memory",
+   "LangGraph checkpointing",
+   "Graphiti",
+   "Redis"
+  ]
+ },
+ {
+  "id": "workflows-queues-and-triggers",
+  "stage": 4,
+  "name": "Workflows, queues and triggers",
+  "purpose": "Long-running, always-on and background work",
+  "startWith": "LangGraph checkpointer plus Redis",
+  "items": [
+   "Temporal",
+   "Inngest",
+   "Kafka",
+   "Redis",
+   "NATS",
+   "BullMQ",
+   "Celery",
+   "Schedules"
+  ]
+ },
+ {
+  "id": "sandboxes-and-computer-use",
+  "stage": 4,
+  "name": "Sandboxes and computer use",
+  "purpose": "Running agent code and browsers safely",
+  "startWith": "Docker plus Playwright",
+  "items": [
+   "Docker",
+   "E2B",
+   "Firecracker",
+   "gVisor",
+   "Daytona",
+   "Modal",
+   "Playwright",
+   "Browser Use"
+  ]
+ },
+ {
+  "id": "document-and-media-ingestion",
+  "stage": 5,
+  "name": "Document and media ingestion",
+  "purpose": "Turning PDFs, images, audio and video into searchable data",
+  "startWith": "Docling",
+  "items": [
+   "Docling",
+   "OCR pipelines",
+   "Layout and table extraction",
+   "Bounding-box alignment",
+   "Whisper transcripts",
+   "Chunking with ACL metadata"
+  ]
+ },
+ {
+  "id": "vision-and-multimodal",
+  "stage": 5,
+  "name": "Vision and multimodal",
+  "purpose": "Searching and reasoning over visual content",
+  "startWith": "ColPali with a vision model",
+  "items": [
+   "Vision-language models",
+   "CLIP",
+   "ColPali",
+   "ColQwen",
+   "Image similarity search",
+   "Chart reasoning"
+  ]
+ },
+ {
+  "id": "vector-search-and-retrieval",
+  "stage": 5,
+  "name": "Vector search and retrieval",
+  "purpose": "Finding the right context for each answer",
+  "startWith": "pgvector with hybrid search",
+  "items": [
+   "pgvector",
+   "sqlite-vec",
+   "FAISS",
+   "Qdrant",
+   "Milvus",
+   "Weaviate",
+   "Pinecone",
+   "Chroma",
+   "LanceDB",
+   "BM25",
+   "Hybrid search with RRF",
+   "Metadata filters",
+   "Cross-encoder rerankers",
+   "Agentic and adaptive RAG",
+   "Tavily"
+  ]
+ },
+ {
+  "id": "knowledge-graphs",
+  "stage": 5,
+  "name": "Knowledge graphs",
+  "purpose": "Relationship-aware retrieval",
+  "startWith": "Neo4j AuraDB free tier",
+  "items": [
+   "Neo4j",
+   "AuraDB",
+   "Cypher",
+   "Amazon Neptune",
+   "Graphiti",
+   "GraphRAG",
+   "Ontologies"
+  ]
+ },
+ {
+  "id": "enterprise-integrations",
+  "stage": 5,
+  "name": "Enterprise integrations",
+  "purpose": "Connecting agents to legacy and business systems",
+  "startWith": "Slack bot plus Jira MCP server",
+  "items": [
+   "Slack bots",
+   "Teams bots",
+   "Jira",
+   "SOAP with Zeep",
+   "XML to JSON",
+   "SQLAlchemy",
+   "pyodbc",
+   "oracledb",
+   "MS SQL"
+  ]
+ },
+ {
+  "id": "business-data-storage-and-text-to-sql",
+  "stage": 5,
+  "name": "Business data, storage and text-to-SQL",
+  "purpose": "Agents answering questions from company data",
+  "startWith": "Postgres with a read-only role",
+  "items": [
+   "PostgreSQL",
+   "S3-compatible object storage (MinIO)",
+   "Text-to-SQL",
+   "Parameterized queries",
+   "Read-only roles",
+   "Apollo API",
+   "Google Sheets",
+   "CRM sync"
+  ]
+ },
+ {
+  "id": "data-engineering-and-lakehouse",
+  "stage": 5,
+  "name": "Data engineering and lakehouse",
+  "purpose": "Moving and storing data at scale for AI",
+  "startWith": "Postgres, then Kafka",
+  "items": [
+   "Kafka",
+   "Apache Spark",
+   "Apache Iceberg",
+   "PostgreSQL",
+   "Data catalogs and governance",
+   "Data quality monitoring"
+  ]
+ },
+ {
+  "id": "data-sources-and-web-apis",
+  "stage": 5,
+  "name": "Data sources and web APIs",
+  "purpose": "Giving agents fresh outside data",
+  "startWith": "Tavily or SerpApi",
+  "items": [
+   "SerpApi",
+   "Tavily",
+   "Web search and crawl APIs",
+   "Company and people enrichment",
+   "Data marketplaces"
+  ]
+ },
+ {
+  "id": "testing-evals-and-load",
+  "stage": 6,
+  "name": "Testing, evals and load",
+  "purpose": "Proving quality, retrieval accuracy and capacity",
+  "startWith": "pytest plus RAGAS",
+  "items": [
+   "pytest",
+   "Playwright",
+   "promptfoo",
+   "DeepEval",
+   "LangSmith",
+   "Braintrust",
+   "RAGAS",
+   "Synthetic test sets",
+   "Agent trajectory evals",
+   "LLM-as-judge",
+   "k6",
+   "GuideLLM"
+  ]
+ },
+ {
+  "id": "red-teaming-and-guardrails",
+  "stage": 6,
+  "name": "Red teaming and guardrails",
+  "purpose": "Reducing injection, jailbreak and off-topic risk, as one layer of defence in depth",
+  "startWith": "NeMo Guardrails plus garak",
+  "items": [
+   "garak",
+   "PyRIT",
+   "NeMo Guardrails (Colang)",
+   "Llama Guard",
+   "Guardrails AI",
+   "AWS Bedrock Guardrails",
+   "OpenAI moderation API",
+   "OWASP LLM and Agentic Top 10"
+  ]
+ },
+ {
+  "id": "pii-protection",
+  "stage": 6,
+  "name": "PII protection",
+  "purpose": "Keeping personal data out of prompts and logs",
+  "startWith": "Presidio",
+  "items": [
+   "Microsoft Presidio",
+   "Custom regex recognizers",
+   "Reversible masking"
+  ]
+ },
+ {
+  "id": "identity-and-access",
+  "stage": 6,
+  "name": "Identity and access",
+  "purpose": "Who and which agent may see and do what",
+  "startWith": "OAuth with JWT and RBAC",
+  "items": [
+   "OAuth 2.0",
+   "OIDC",
+   "JWT",
+   "SAML",
+   "Entra ID (Azure AD)",
+   "Keycloak",
+   "Auth0",
+   "Zitadel",
+   "RBAC",
+   "Scoped agent credentials"
+  ]
+ },
+ {
+  "id": "secrets-and-policy",
+  "stage": 6,
+  "name": "Secrets and policy",
+  "purpose": "Protecting keys and enforcing rules as code",
+  "startWith": "Keychain, then OPA",
+  "items": [
+   "Vault",
+   "OpenBao",
+   "Infisical",
+   "OPA",
+   "Cedar"
+  ]
+ },
+ {
+  "id": "compliance-and-ai-governance",
+  "stage": 6,
+  "name": "Compliance and AI governance",
+  "purpose": "Legal, audit and policy readiness",
+  "startWith": "DPDP Act basics plus an audit trail",
+  "items": [
+   "Audit trails",
+   "Policy enforcement",
+   "SOC 2",
+   "ISO 27001",
+   "ISO 42001",
+   "GDPR",
+   "India DPDP Act",
+   "EU AI Act",
+   "NIST AI RMF",
+   "HIPAA",
+   "TRAI rules"
+  ]
+ },
+ {
+  "id": "containers-and-deployment",
+  "stage": 7,
+  "name": "Containers and deployment",
+  "purpose": "Packaging, shipping and scaling",
+  "startWith": "Docker Compose",
+  "items": [
+   "Docker Compose",
+   "Nginx",
+   "BentoML",
+   "AWS ECS and Fargate",
+   "Load balancers",
+   "Terraform",
+   "Kubernetes",
+   "Helm",
+   "Argo CD",
+   "KEDA",
+   "Karpenter",
+   "Gemini Cloud Assist"
+  ]
+ },
+ {
+  "id": "observability",
+  "stage": 7,
+  "name": "Observability",
+  "purpose": "Traces, cost per task, latency, alerts",
+  "startWith": "Langfuse",
+  "items": [
+   "OpenTelemetry",
+   "Langfuse",
+   "LangSmith",
+   "AgentOps",
+   "Opik",
+   "Logfire",
+   "Arize Phoenix",
+   "Prometheus",
+   "Grafana",
+   "Sentry"
+  ]
+ },
+ {
+  "id": "llm-gateway-and-routing",
+  "stage": 7,
+  "name": "LLM gateway and routing",
+  "purpose": "One endpoint for every provider, with budgets and fallbacks",
+  "startWith": "LiteLLM",
+  "items": [
+   "LiteLLM",
+   "Portkey",
+   "RouteLLM",
+   "Rate limits",
+   "Fallback routing",
+   "Semantic cache"
+  ]
+ },
+ {
+  "id": "api-gateway",
+  "stage": 7,
+  "name": "API gateway",
+  "purpose": "One secured front door for every API and agent",
+  "startWith": "NGINX, then Kong",
+  "items": [
+   "Kong",
+   "NGINX",
+   "Auth at the edge",
+   "Rate limits",
+   "Request routing"
+  ]
+ },
+ {
+  "id": "disaster-recovery",
+  "stage": 7,
+  "name": "Disaster recovery",
+  "purpose": "Staying up and losing no data when something breaks",
+  "startWith": "Automated Postgres backups with a tested restore",
+  "items": [
+   "Backups",
+   "Replication",
+   "Failover",
+   "Multi-region",
+   "RTO and RPO targets",
+   "Restore drills",
+   "Runbooks"
+  ]
+ },
+ {
+  "id": "cloud-ai-platforms",
+  "stage": 7,
+  "name": "Cloud AI platforms",
+  "purpose": "Managed models inside a company cloud",
+  "startWith": "Later, for enterprise",
+  "items": [
+   "AWS Bedrock",
+   "Google Vertex AI",
+   "Azure AI Foundry",
+   "Azure OpenAI",
+   "Neocloud inference APIs (Together AI, Fireworks AI, Groq)"
+  ]
+ },
+ {
+  "id": "neoclouds-ai-first-gpu-clouds",
+  "stage": 7,
+  "name": "Neoclouds (AI-first GPU clouds)",
+  "purpose": "Renting GPUs and model hosting from clouds built for AI, often cheaper and quicker to get than AWS, Azure or Google",
+  "startWith": "RunPod or Lambda for your first GPU",
+  "items": [
+   "CoreWeave",
+   "Nebius",
+   "Lambda",
+   "Crusoe",
+   "Together AI",
+   "RunPod",
+   "Vast.ai",
+   "Modal",
+   "Fireworks AI",
+   "Groq",
+   "Yotta Shakti Cloud (India)",
+   "E2E Networks (India)",
+   "NVIDIA DGX Cloud Lepton"
+  ]
+ },
+ {
+  "id": "inference-engines",
+  "stage": 8,
+  "name": "Inference engines",
+  "purpose": "Serving open models",
+  "startWith": "Ollama, then vLLM",
+  "items": [
+   "vLLM",
+   "SGLang",
+   "TensorRT-LLM",
+   "NVIDIA Triton",
+   "llama.cpp",
+   "Ollama",
+   "llm-d",
+   "NVIDIA Dynamo"
+  ]
+ },
+ {
+  "id": "inference-techniques",
+  "stage": 8,
+  "name": "Inference techniques",
+  "purpose": "Making serving fast and affordable",
+  "startWith": "GGUF quantised models",
+  "items": [
+   "Continuous batching",
+   "PagedAttention",
+   "KV and prefix caching",
+   "Speculative decoding",
+   "FP8",
+   "INT8",
+   "AWQ",
+   "GPTQ",
+   "GGUF",
+   "Multi-LoRA",
+   "Tensor parallelism"
+  ]
+ },
+ {
+  "id": "compute-and-semiconductors",
+  "stage": 8,
+  "name": "Compute and semiconductors",
+  "purpose": "Hardware for serving and training",
+  "startWith": "Your laptop, then one cloud GPU",
+  "items": [
+   "NVIDIA L4",
+   "A10G",
+   "L40S",
+   "H100",
+   "AMD Instinct",
+   "Google TPU",
+   "TSMC (chip manufacturing)"
+  ]
+ },
+ {
+  "id": "physical-infrastructure-and-energy",
+  "stage": 8,
+  "name": "Physical infrastructure and energy",
+  "purpose": "Where AI actually runs and what limits it",
+  "startWith": "Know the basics; rent from a cloud",
+  "items": [
+   "Data centres",
+   "High-speed networking (InfiniBand, Ethernet)",
+   "Power",
+   "Liquid and air cooling"
+  ]
+ },
+ {
+  "id": "fine-tuning-and-alignment",
+  "stage": 8,
+  "name": "Fine-tuning and alignment",
+  "purpose": "Adapting models to company data",
+  "startWith": "Unsloth with QLoRA",
+  "items": [
+   "PyTorch",
+   "JAX",
+   "Hugging Face Transformers",
+   "PEFT",
+   "Unsloth",
+   "TRL",
+   "LoRA",
+   "QLoRA",
+   "DPO",
+   "Synthetic data and labelling",
+   "MLflow",
+   "Weights & Biases"
+  ]
+ },
+ {
+  "id": "ai-applications",
+  "stage": 9,
+  "name": "AI applications",
+  "purpose": "Finished AI products people use, and what UniversalAIOS sits beside",
+  "startWith": "Use Claude and ChatGPT daily",
+  "items": [
+   "ChatGPT",
+   "Claude",
+   "Microsoft Copilot",
+   "Gemini app",
+   "Vertical AI (legal, health, finance)"
+  ]
+ },
+ {
+  "id": "voice-ai",
+  "stage": 9,
+  "name": "Voice AI",
+  "purpose": "Voice agents, receptionists, dictation",
+  "startWith": "Whisper plus Pipecat",
+  "items": [
+   "Vapi",
+   "Retell",
+   "LiveKit",
+   "Pipecat",
+   "Whisper",
+   "whisper.cpp",
+   "Moonshine",
+   "Sarvam AI"
+  ]
+ },
+ {
+  "id": "telephony-and-messaging",
+  "stage": 9,
+  "name": "Telephony and messaging",
+  "purpose": "Phone calls and message follow-ups",
+  "startWith": "Later",
+  "items": [
+   "Twilio",
+   "Exotel",
+   "Plivo",
+   "WhatsApp Business API",
+   "SMS"
+  ]
+ },
+ {
+  "id": "mobile-and-on-device-ai",
+  "stage": 9,
+  "name": "Mobile and on-device AI",
+  "purpose": "Running models on phones with cloud fallback",
+  "startWith": "Expo plus llama.rn",
+  "items": [
+   "React Native (Expo)",
+   "ExecuTorch",
+   "llama.rn",
+   "LiteRT",
+   "Apple Foundation Models",
+   "Edge AI devices",
+   "EAS Build",
+   "TestFlight"
+  ]
+ },
+ {
+  "id": "desktop-apps",
+  "stage": 9,
+  "name": "Desktop apps",
+  "purpose": "A native shell for the OS",
+  "startWith": "Tauri",
+  "items": [
+   "Tauri",
+   "Electron",
+   "Code signing",
+   "Notarization",
+   "Auto-updates"
+  ]
+ },
+ {
+  "id": "saas-billing",
+  "stage": 9,
+  "name": "SaaS billing",
+  "purpose": "Charging users in India and abroad",
+  "startWith": "Later",
+  "items": [
+   "Razorpay",
+   "Paddle",
+   "Dodo Payments",
+   "RevenueCat",
+   "Webhooks with idempotency"
+  ]
+ },
+ {
+  "id": "certifications",
+  "stage": 9,
+  "name": "Certifications",
+  "purpose": "Proving skills to employers and clients",
+  "startWith": "One cloud AI certification",
+  "items": [
+   "AWS AI certifications",
+   "Google Cloud ML certifications",
+   "Claude certification",
+   "MCPA"
+  ]
+ },
+ {
+  "id": "forward-deployed-delivery-skills",
+  "stage": 9,
+  "name": "Forward-deployed delivery skills",
+  "purpose": "Taking an AI system from client brief to sign-off",
+  "startWith": "A one-page SOW template",
+  "items": [
+   "Discovery workshops",
+   "Data classification",
+   "Architecture SOWs",
+   "ROI decks",
+   "SLAs",
+   "UAT runbooks",
+   "Handoff and training"
+  ]
+ }
+]

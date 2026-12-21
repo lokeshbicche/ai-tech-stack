@@ -1,0 +1,67 @@
+[
+ {
+  "name": "AWS Well-Architected Agentic AI Lens",
+  "url": "https://docs.aws.amazon.com/wellarchitected/latest/agentic-ai-lens/agentic-ai-lens.html",
+  "desc": "Production-grade agents: reliability, security, scalability"
+ },
+ {
+  "name": "AWS Prescriptive Guidance for agentic AI",
+  "url": "https://aws.amazon.com/prescriptive-guidance/agentic-ai",
+  "desc": "End-to-end enterprise reference architectures"
+ },
+ {
+  "name": "Google Cloud Architecture Center: AI and ML",
+  "url": "https://cloud.google.com/architecture/ai-ml",
+  "desc": "RAG, single-agent and multi-agent designs"
+ },
+ {
+  "name": "Azure Architecture Center: AI and ML",
+  "url": "https://learn.microsoft.com/azure/architecture/ai-ml/",
+  "desc": "Enterprise AI design and deployment"
+ },
+ {
+  "name": "LF AI & Data Landscape",
+  "url": "https://landscape.lfai.foundation",
+  "desc": "Open-source AI and data projects, for technology discovery and selection"
+ },
+ {
+  "name": "CNCF Landscape",
+  "url": "https://landscape.cncf.io",
+  "desc": "Production infrastructure and platform engineering"
+ },
+ {
+  "name": "AWS Well-Architected Generative AI Lens",
+  "url": "https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/generative-ai-lens.html",
+  "desc": "Operational excellence for generative AI"
+ },
+ {
+  "name": "MLflow for GenAI",
+  "url": "https://mlflow.org/docs/latest/genai/",
+  "desc": "Evaluation, tracing, monitoring, AI gateways"
+ },
+ {
+  "name": "OWASP GenAI Security Project",
+  "url": "https://genai.owasp.org",
+  "desc": "Threat modelling, Top 10 lists, guardrails"
+ },
+ {
+  "name": "Full Stack Deep Learning",
+  "url": "https://fullstackdeeplearning.com",
+  "desc": "End-to-end AI engineering"
+ },
+ {
+  "name": "AI Engineering from Scratch",
+  "url": "https://aiengineeringfromscratch.com/",
+  "desc": "Hands-on curriculum from math to agents"
+ },
+ {
+  "name": "FirstMark MAD Landscape",
+  "url": "https://mad.firstmark.com/",
+  "desc": "Market map of ML, AI and data companies"
+ },
+ {
+  "name": "roadmap.sh AI Engineer",
+  "url": "https://roadmap.sh/ai-engineer",
+  "desc": "Step-by-step AI engineer learning roadmap"
+ }
+]

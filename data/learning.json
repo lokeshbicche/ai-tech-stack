@@ -1,0 +1,101 @@
+[
+ {
+  "track": "Everyone starting out",
+  "courses": [
+   "Google AI Essentials (Coursera)",
+   "Generative AI for Everyone (DeepLearning.AI)",
+   "Anthropic Academy courses"
+  ],
+  "books": [
+   "Co-Intelligence (Ethan Mollick)"
+  ],
+  "certifications": [
+   "AWS Certified AI Practitioner (AIF-C01)",
+   "Microsoft Azure AI Fundamentals",
+   "Google Cloud Generative AI Leader"
+  ]
+ },
+ {
+  "track": "Developers and AI engineers",
+  "courses": [
+   "DeepLearning.AI short courses",
+   "Hugging Face LLM and Agents courses",
+   "Full Stack Deep Learning",
+   "roadmap.sh AI Engineer"
+  ],
+  "books": [
+   "AI Engineering (Chip Huyen)",
+   "Build a Large Language Model from Scratch (Sebastian Raschka)",
+   "Hands-On Large Language Models (Alammar and Grootendorst)"
+  ],
+  "certifications": [
+   "AWS Certified Generative AI Developer – Professional",
+   "Azure AI apps and agents developer (successor to AI-102)",
+   "Claude Certified Architect – Foundations",
+   "NVIDIA Generative AI LLMs Associate"
+  ]
+ },
+ {
+  "track": "ML engineers and data scientists",
+  "courses": [
+   "Machine Learning Specialization (Andrew Ng)",
+   "Deep Learning Specialization",
+   "fast.ai",
+   "Stanford CS336 Language Modeling from Scratch"
+  ],
+  "books": [
+   "Designing Machine Learning Systems (Chip Huyen)",
+   "Hands-On Machine Learning (Aurélien Géron)"
+  ],
+  "certifications": [
+   "Google Cloud Professional Machine Learning Engineer",
+   "AWS Certified Machine Learning Engineer – Associate"
+  ]
+ },
+ {
+  "track": "Ops, platform and cloud",
+  "courses": [
+   "vLLM and Kubernetes docs",
+   "Hugging Face inference guides",
+   "CNCF landscape"
+  ],
+  "books": [
+   "Designing Data-Intensive Applications (Martin Kleppmann)"
+  ],
+  "certifications": [
+   "Certified Kubernetes Administrator (CKA)",
+   "HashiCorp Terraform Associate",
+   "NVIDIA Agentic AI Professional"
+  ]
+ },
+ {
+  "track": "Security, risk and governance",
+  "courses": [
+   "OWASP GenAI Security Project",
+   "NIST AI RMF playbook"
+  ],
+  "books": [
+   "The Alignment Problem (Brian Christian)"
+  ],
+  "certifications": [
+   "IAPP AI Governance Professional (AIGP)",
+   "ISACA Advanced in AI Audit (AAIA)",
+   "ISO/IEC 42001 Lead Implementer"
+  ]
+ },
+ {
+  "track": "Product managers and leaders",
+  "courses": [
+   "Generative AI for Everyone",
+   "AWS and Google AI leader learning paths"
+  ],
+  "books": [
+   "Prediction Machines (Agrawal, Gans and Goldfarb)",
+   "Co-Intelligence"
+  ],
+  "certifications": [
+   "Google Cloud Generative AI Leader",
+   "AWS Certified AI Practitioner"
+  ]
+ }
+]
